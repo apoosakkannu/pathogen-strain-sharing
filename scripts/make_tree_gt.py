@@ -97,7 +97,7 @@ def panel(ax,sel,lw,ms,label_species):
         for s_,a,b in runs_:
             if b-a+1<4:continue
             m=(th[a]+th[b])/2
-            lvl=lvl+1 if m-prev<0.45 and lvl<3 else 0
+            lvl=lvl+1 if m-prev<0.7 and lvl<4 else 0
             prev=m;r=1.2+0.13*lvl
             ax.text(m,r,s_,ha="center",va="center",fontsize=6.5,style="italic",clip_on=False)
             ax.plot([m,m],[1.1,r-0.05],color="#555",lw=.4,clip_on=False)
@@ -105,14 +105,14 @@ def panel(ax,sel,lw,ms,label_species):
     ax.set_theta_zero_location("N");ax.set_theta_direction(-1)
     return L
 
-fig=plt.figure(figsize=(7.2,4.9))
-axa=fig.add_axes([.02,.16,.46,.62],projection="polar")
-axb=fig.add_axes([.52,.16,.46,.62],projection="polar")
+fig=plt.figure(figsize=(7.8,4.9))
+axa=fig.add_axes([.02,.16,.42,.62],projection="polar")
+axb=fig.add_axes([.47,.16,.42,.62],projection="polar")
 La=panel(axa,set(range(len(ids))),.12,1.6,False)
 tsel=set(k for k,t in enumerate(tg) if t)
 Lb=panel(axb,tsel,.35,2.6,True)
 fig.text(.03,.975,f"a  All genomes ({La:,})",fontsize=8,weight="bold")
-fig.text(.53,.975,f"b  Target species ({Lb})",fontsize=8,weight="bold")
+fig.text(.48,.975,f"b  Target species ({Lb})",fontsize=8,weight="bold")
 Lg=[Patch(color=GC[g],label=GL[g]) for g in GC]+[Patch(color="#222",label="Target species"),Patch(color="#e3e3e3",label="Other species"),Line2D([],[],marker="v",ls="",color="k",ms=3.5,label="Genome from the Nissle study"),Line2D([],[],marker="o",ls="",mfc="none",mec="k",ms=4,label="Match in another host group at 99.5% ANI or higher")]
 fig.legend(handles=Lg,loc="lower center",ncol=3,frameon=False,fontsize=6.5,bbox_to_anchor=(.5,.0))
 for e in("png","pdf"):fig.savefig(f"{OUT}/Fig2_gtdb_tree.{e}",dpi=300)
