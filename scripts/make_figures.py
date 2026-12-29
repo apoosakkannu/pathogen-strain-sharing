@@ -78,7 +78,7 @@ axs[0].set_yticks(range(len(order))); axs[0].set_yticklabels([ital(x) for x in o
 axs[0].legend(handles=[Patch(color=C["same"], label="Within a host group, same study"), Patch(color=C["diff"], label="Within a host group, different studies"),
     Patch(color=C["between"], label="Between host groups"), Patch(facecolor=C["nissle"], edgecolor="#f47230", hatch="////", label="Between groups, Nissle 1917 study")],
     frameon=False, fontsize=6.2, loc="lower center", bbox_to_anchor=(1.7, -.3), ncol=2)
-save(fig, "Fig2")
+save(fig, "Fig3")
 
 # ---------- Fig 3
 mk = rd("S06b_marker_genes_closest"); mk = mk[mk.species == "E. coli"]

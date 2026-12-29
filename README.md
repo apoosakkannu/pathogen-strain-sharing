@@ -27,8 +27,8 @@ Status: manuscript in preparation. Citation and archive DOI: to be added.
 | File | Content |
 | --- | --- |
 | `Fig1` | Runs and studies by host group and setting; genomes per target species |
-| `Fig2` | Near-identical genome pairs within and between host groups |
-| `Fig3` | Tree of all 6,437 refined genomes (ANI-based; marker-gene version added when finished) |
+| `Fig2` | Tree of all 6,437 refined genomes (ANI-based; marker-gene version added when finished) |
+| `Fig3` | Near-identical genome pairs within and between host groups |
 | `Fig4` | The closest pairs between host groups, with pathotype marker genes |
 | `Fig5` | Matches to public complete genomes |
 | `Fig6` | Resistance genes per genome; shared gene variants |
