@@ -1,0 +1,5 @@
+std__SRR24154949__bin.19
+std__SRR24154973__bin.12
+std__SRR24155025__bin.14
+std__SRR24155033__bin.19
+std__SRR24155040__bin.7
