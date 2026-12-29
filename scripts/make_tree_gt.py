@@ -1,4 +1,5 @@
-"""Draw the marker-gene tree (GTDB-Tk infer, FastTree) of all genomes.
+"""Draw the marker-gene tree (GTDB-Tk infer, FastTree): (a) all genomes, (b) target species only.
+The tree is drawn as a cladogram (all tips on the ring); branch lengths are not shown.
 python3 make_tree_gt.py TREE.nwk DATA_ANI_DIR TABLES_DIR OUT_DIR"""
 import sys
 sys.setrecursionlimit(100000)
@@ -21,30 +22,14 @@ def key(s):
     if s in TARGET:return TARGET[s]
     if s.startswith("Campylobacter"):return "Campylobacter"
 tree=Phylo.read(TREE,"newick")
-# iterative walk: node list in pre-order, parent index, branch length
 nodes=[];par=[];st=[(tree.root,-1)]
 while st:
     c,p=st.pop();idx=len(nodes);nodes.append(c);par.append(p)
     for ch in reversed(c.clades):st.append((ch,idx))
-n=len(nodes);bl=np.array([(c.branch_length or 0.0) for c in nodes]);bl[0]=0
+n=len(nodes)
 kids=[[] for _ in range(n)]
 for i in range(1,n):kids[par[i]].append(i)
-dist=np.zeros(n)
-for i in range(1,n):dist[i]=dist[par[i]]+bl[i]
 leaves=[i for i in range(n) if not kids[i]]
-pos={l:k for k,l in enumerate(leaves)};L=len(leaves)
-ang=np.zeros(n)
-for l in leaves:ang[l]=2*np.pi*pos[l]/L
-for i in range(n-1,-1,-1):
-    if kids[i]:ang[i]=np.mean([ang[k] for k in kids[i]])
-R=dist.max();rad=lambda d:0.08+0.80*d/R
-segs=[]
-for i in range(1,n):
-    p=par[i];segs.append([(ang[i],rad(dist[p])),(ang[i],rad(dist[i]))])
-for i in range(n):
-    if len(kids[i])>1:
-        a0,a1=min(ang[k] for k in kids[i]),max(ang[k] for k in kids[i])
-        tt=np.linspace(a0,a1,max(2,int((a1-a0)/.01)+2));segs.append(list(zip(tt,[rad(dist[i])]*len(tt))))
 ids=[nodes[l].name for l in leaves]
 G=["wild" if runs[g.split("__")[0]][0].startswith("wild") else runs[g.split("__")[0]][0] for g in ids]
 N=[runs[g.split("__")[0]][1]==NISSLE for g in ids]
@@ -55,25 +40,80 @@ for r in csv.DictReader(gzip.open(f"{ANI}/ani_pairs_all.tsv.gz","rt"),delimiter=
     a,b=ix.get(r["genome1"]),ix.get(r["genome2"])
     if a is None or b is None or float(r["ANI"])<99.5 or G[a]==G[b] or N[a] or N[b] or not tg[a] or not tg[b]:continue
     pts.add(a);pts.add(b)
-fig=plt.figure(figsize=(6.7,6.2));ax=fig.add_axes([.08,.12,.55,.78],projection="polar")
-ax.add_collection(LineCollection(segs,colors="#777",linewidths=.15))
-th=2*np.pi*np.arange(L)/L;w=2*np.pi/L*1.3
-ax.bar(th,[.05]*L,width=w,bottom=.95,color=[GC[g] for g in G],lw=0)
-ax.bar(th,[.03]*L,width=w,bottom=.915,color=["#222" if t else "#e3e3e3" for t in tg],lw=0)
-for k in range(L):
-    if N[k]:ax.plot([th[k]],[1.04],marker="v",ms=2,color="k",mew=0)
-for k in pts:ax.plot([th[k]],[1.0],marker="o",ms=2.2,mfc="none",mec="k",mew=.4)
-pos2={}
-for k,t in enumerate(tg):
-    if t:pos2.setdefault(t,[]).append(k)
-small=0
-for s,ks in sorted(pos2.items(),key=lambda x:-len(x[1])):
-    r=1.12
-    if len(ks)<30:r=1.12+0.1*small;small+=1
-    ax.text(np.angle(np.mean(np.exp(1j*th[ks])))%(2*np.pi),r,s,ha="center",va="center",fontsize=6.3,style="italic",clip_on=False)
-ax.set_ylim(0,1.0);ax.set_yticks([]);ax.set_xticks([]);ax.spines["polar"].set_visible(False)
-ax.set_theta_zero_location("N");ax.set_theta_direction(-1)
-Lg=[Patch(color=GC[g],label=GL[g]) for g in GC]+[Patch(color="#222",label="Target species (labelled)"),Patch(color="#e3e3e3",label="Other species"),Line2D([],[],marker="v",ls="",color="k",ms=3.5,label="Genome from the Nissle study"),Line2D([],[],marker="o",ls="",mfc="none",mec="k",ms=4,label="Match in another host group\nat 99.5% ANI or higher")]
-fig.legend(handles=Lg,loc="center left",bbox_to_anchor=(.72,.5),frameon=False,fontsize=6.8)
+leafpos={l:k for k,l in enumerate(leaves)}  # leaf node index -> index in ids
+
+def layout(sel):
+    """sel: set of kept indices into ids. Returns segs, ordered list of ids-indices, angles."""
+    keepleaf=set(leaves[k] for k in sel)
+    kept=[False]*n
+    for i in range(n-1,-1,-1):
+        kept[i]=(i in keepleaf) or any(kept[k] for k in kids[i])
+    kk=[[k for k in kids[i] if kept[k]] for i in range(n)]
+    def down(i):
+        while len(kk[i])==1:i=kk[i][0]
+        return i
+    root=down(0)
+    h={};ech={};peff={}
+    for i in range(n-1,-1,-1):
+        if not kept[i]:continue
+        if not kk[i]:h[i]=0;continue
+        if len(kk[i])>=2 or i==root:
+            ech[i]=[down(k) for k in kk[i]]
+            for e in ech[i]:peff[e]=i
+            h[i]=1+max(h[e] for e in ech[i])
+    order=[l for l in leaves if l in keepleaf];L=len(order)
+    ang={l:2*np.pi*k/L for k,l in enumerate(order)}
+    for i in range(n-1,-1,-1):
+        if i in ech:ang[i]=np.mean([ang[e] for e in ech[i]])
+    H=h[root]
+    rad=lambda i:0.06+0.86*(1-h[i]/H)
+    segs=[]
+    for e,p in peff.items():
+        segs.append([(ang[e],rad(p)),(ang[e],rad(e) if e in ech else 0.92)])
+    for i,es in ech.items():
+        a0,a1=min(ang[e] for e in es),max(ang[e] for e in es)
+        tt=np.linspace(a0,a1,max(2,int((a1-a0)/.01)+2));segs.append(list(zip(tt,[rad(i)]*len(tt))))
+    return segs,[leafpos[l] for l in order],L
+
+def panel(ax,sel,lw,ms,label_species):
+    segs,order,L=layout(sel)
+    ax.add_collection(LineCollection(segs,colors="#777",linewidths=lw))
+    th=2*np.pi*np.arange(L)/L;w=2*np.pi/L*1.25
+    Gp=[G[k] for k in order];Np=[N[k] for k in order];Tp=[tg[k] for k in order]
+    ax.bar(th,[.05]*L,width=w,bottom=.95,color=[GC[g] for g in Gp],lw=0)
+    ax.bar(th,[.03]*L,width=w,bottom=.915,color=["#222" if t else "#e3e3e3" for t in Tp],lw=0)
+    for j,k in enumerate(order):
+        if N[k]:ax.plot([th[j]],[1.045],marker="v",ms=ms,color="k",mew=0,clip_on=False)
+        if k in pts:ax.plot([th[j]],[1.012],marker="o",ms=ms*1.1,mfc="none",mec="k",mew=.5,clip_on=False)
+    if label_species:
+        runs_=[];j=0
+        while j<L:
+            if Tp[j]:
+                s=Tp[j];e=j
+                while e+1<L and Tp[e+1]==s:e+=1
+                runs_.append((s,j,e));j=e+1
+            else:j+=1
+        prev=-9;lvl=0
+        for s_,a,b in runs_:
+            if b-a+1<4:continue
+            m=(th[a]+th[b])/2
+            lvl=lvl+1 if m-prev<0.45 and lvl<3 else 0
+            prev=m;r=1.2+0.13*lvl
+            ax.text(m,r,s_,ha="center",va="center",fontsize=6.5,style="italic",clip_on=False)
+            ax.plot([m,m],[1.1,r-0.05],color="#555",lw=.4,clip_on=False)
+    ax.set_ylim(0,1.0);ax.set_yticks([]);ax.set_xticks([]);ax.spines["polar"].set_visible(False)
+    ax.set_theta_zero_location("N");ax.set_theta_direction(-1)
+    return L
+
+fig=plt.figure(figsize=(7.2,4.9))
+axa=fig.add_axes([.02,.16,.46,.62],projection="polar")
+axb=fig.add_axes([.52,.16,.46,.62],projection="polar")
+La=panel(axa,set(range(len(ids))),.12,1.6,False)
+tsel=set(k for k,t in enumerate(tg) if t)
+Lb=panel(axb,tsel,.35,2.6,True)
+fig.text(.03,.975,f"a  All genomes ({La:,})",fontsize=8,weight="bold")
+fig.text(.53,.975,f"b  Target species ({Lb})",fontsize=8,weight="bold")
+Lg=[Patch(color=GC[g],label=GL[g]) for g in GC]+[Patch(color="#222",label="Target species"),Patch(color="#e3e3e3",label="Other species"),Line2D([],[],marker="v",ls="",color="k",ms=3.5,label="Genome from the Nissle study"),Line2D([],[],marker="o",ls="",mfc="none",mec="k",ms=4,label="Match in another host group at 99.5% ANI or higher")]
+fig.legend(handles=Lg,loc="lower center",ncol=3,frameon=False,fontsize=6.5,bbox_to_anchor=(.5,.0))
 for e in("png","pdf"):fig.savefig(f"{OUT}/Fig2_gtdb_tree.{e}",dpi=300)
-print(L,"leaves;",len(pts),"genomes with cross-group match")
+print(La,"leaves;",Lb,"target genomes;",len(pts),"genomes with cross-group match")
