@@ -52,7 +52,7 @@ for g in G:
     b.barh(range(len(ct)), ct[g], left=left, color=GC[g], height=.62, edgecolor="white", linewidth=.8); left += ct[g].values
 for i, (sp, tot) in enumerate(zip(ct.index, ct.sum(1))): b.text(tot + 4, i, str(int(tot)), va="center", fontsize=6.8)
 b.set_yticks(range(len(ct))); b.set_yticklabels([ital(x) if x != "Campylobacter" and x != "Salmonella" else (ital(x)) for x in ct.index]); b.invert_yaxis()
-b.set_xlim(0, 285); b.set_xlabel("Genomes (at least 90% complete, at most 5% contaminated)"); lab(b, "b")
+b.set_xlim(0, 285); b.set_xlabel("Genomes with at least 90% completeness\nand at most 5% contamination"); lab(b, "b")
 save(fig, "Fig1")
 
 # ---------- Fig 2
