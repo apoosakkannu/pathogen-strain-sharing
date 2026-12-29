@@ -9,7 +9,7 @@ Status: manuscript in preparation. Citation and archive DOI: to be added.
 
 ## Contents
 - `scripts/`  analysis, table, figure and tree scripts (see the list below)
-- `tables/`   result tables, Additional file 1: Tables S1 to S14
+- `tables/`   result tables, Supplementary Tables S1 to S14
 - `figures/`  Figures 1 to 7 and Figure S1, as PNG and PDF
 - `data/`     small input lists and the ANI tables behind the trees
 - `data/ani/` pairwise ANI (at 90% or more) as `ani_pairs_<species>.tsv.gz` for each target species and `ani_pairs_all.tsv.gz` for all 6,437 refined genomes; genome lists are `genomes_*.txt` and `genomes_all.tsv` (genome id, species). Genome ids are `RUN__bin.N`.

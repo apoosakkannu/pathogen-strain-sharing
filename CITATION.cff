@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this code or these tables, please cite the archive."
+title: "Code, tables and figures for: Near-identical genomes of gut pathogens in metagenomes from humans, domestic animals and wild animals"
+authors:
+  - family-names: Poosakkannu
+    given-names: Anbu
+    orcid: "https://orcid.org/0000-0003-2579-150X"
+    affiliation: "University of Helsinki; Resistomap Oy"
+license: MIT
+repository-code: "https://github.com/apoosakkannu/pathogen-strain-sharing"
+version: "1.0.0"
+date-released: "2026-12-29"
