@@ -5,7 +5,7 @@ Code, result tables and figures for a study of whether near-identical genomes of
 host group. The analysis uses 533 public US gut metagenome runs from 47 studies. Author: Anbu Poosakkannu
 (University of Helsinki, Department of Microbiology; Resistomap Oy).
 
-Status: manuscript in preparation. Citation and archive DOI: to be added.
+Status: manuscript in preparation. Archive: https://doi.org/10.5281/zenodo.25770027
 
 ## Contents
 - `scripts/`  analysis, table, figure and tree scripts (see the list below)
