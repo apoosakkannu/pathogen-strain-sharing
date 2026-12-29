@@ -1,0 +1,13 @@
+*.fastq
+*.fastq.gz
+*.fq.gz
+*.fa
+*.fna
+*.fasta
+*.bam
+*.sam
+*.gz
+*.out
+*.err
+slurm-*
+__pycache__/

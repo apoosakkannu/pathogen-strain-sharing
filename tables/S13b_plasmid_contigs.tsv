@@ -1,0 +1,650 @@
+species	gene	allele	group	study	genome	contig	length	topology	plasmid_score	conjugation_genes	amr_genes
+C. perfringens	tetA(P)	8c1c0d06d28d	wild_or_zoo	PRJNA739024	SRR14860697__bin.2	k141_54190	not_plasmid				
+K. pneumoniae	oqxB20	5b9272c2cd66	wild_or_zoo	PRJNA739024	SRR14860697__bin.4	k141_60564	not_plasmid				
+K. pneumoniae	oqxA10	3885731360fb	wild_or_zoo	PRJNA739024	SRR14860697__bin.4	k141_60564	not_plasmid				
+K. pneumoniae	blaSHV-98	5c0c098b42ad	wild_or_zoo	PRJNA739024	SRR14860697__bin.4	k141_61194	232457	No terminal repeats	0.9873	NA	NF033135;NF000493;NF033135
+K. pneumoniae	fosA6	3584d4cf606f	wild_or_zoo	PRJNA739024	SRR14860697__bin.4	k141_10790	not_plasmid				
+E. coli	blaEC-18	7b51d9bf3bf0	human	PRJNA637878	SRR15123555__bin.15	k141_6467	not_plasmid				
+K. pneumoniae	oqxB20	7618b81f1637	human	PRJNA637878	SRR15123555__bin.2	k141_30329	not_plasmid				
+K. pneumoniae	oqxA9	7aa33cd1cbf0	human	PRJNA637878	SRR15123555__bin.2	k141_30329	not_plasmid				
+K. pneumoniae	blaSHV-65	bcfa0958ab2d	human	PRJNA637878	SRR15123555__bin.2	k141_6212	130613	No terminal repeats	0.9775	NA	NF033135
+E. coli	blaEC-19	3d5ffd94351f	human	PRJNA955235	SRR24154951__bin.23	k141_10186	not_plasmid				
+K. pneumoniae	oqxB25	cfd06c55c578	human	PRJNA955235	SRR24154953__bin.4	k141_9685	59028	No terminal repeats	0.9569	NA	NA
+K. pneumoniae	oqxA9	faaae09b1a27	human	PRJNA955235	SRR24154953__bin.4	k141_9685	59028	No terminal repeats	0.9569	NA	NA
+K. pneumoniae	blaSHV-99	ae47b84d5890	human	PRJNA955235	SRR24154953__bin.4	k141_25894	not_plasmid				
+K. pneumoniae	fosA10	dbb28d020c5b	human	PRJNA955235	SRR24154953__bin.4	k141_21883	17814	No terminal repeats	0.8568	NA	NF000496
+C. difficile	blaCDD-1	b370bbf3778a	human	PRJNA955235	SRR24154961__bin.16	k141_11650	not_plasmid				
+C. difficile	blaAHM-1	2fb36624b6c0	human	PRJNA955235	SRR24154961__bin.16	k141_19601	not_plasmid				
+E. coli	blaEC-15	bd2c01e2fadf	human	PRJNA955235	SRR24154961__bin.4	k141_5187	not_plasmid				
+E. coli	blaEC-19	a7e8bba24948	human	PRJNA955235	SRR24154990__bin.8	k141_3708	not_plasmid				
+C. perfringens	tetB(P)	464443f84c9f	human	PRJNA955235	SRR24154995__bin.4	k141_16101	not_plasmid				
+E. faecium	msr(C)	6517cd14992f	human	PRJNA955235	SRR24155062__bin.14	k141_8465	not_plasmid				
+E. faecium	aacA-ENT1	1c20e749a585	human	PRJNA955235	SRR24155062__bin.14	k141_11869	not_plasmid				
+C. difficile	blaCDD-1	b370bbf3778a	human	PRJNA955235	SRR24155079__bin.5	k141_3843	not_plasmid				
+C. difficile	blaAHM-1	2fb36624b6c0	human	PRJNA955235	SRR24155079__bin.5	k141_31385	not_plasmid				
+E. coli	blaEC-18	8149a70ae566	human	PRJNA1177009	SRR31120325__bin.36	k141_195923	not_plasmid				
+C. perfringens	tet(44)	40255b7f6c1d	domestic	PRJNA1209098	SRR31960089__bin.10	k141_1300	not_plasmid				
+C. perfringens	ant(6)-Ib	a05b06f49c5e	domestic	PRJNA1209098	SRR31960089__bin.10	k141_1300	not_plasmid				
+C. perfringens	aad9	51bdf0e43116	domestic	PRJNA1209098	SRR31960089__bin.10	k141_51096	not_plasmid				
+E. coli	blaEC-18	7b51d9bf3bf0	domestic	PRJNA1131137	SRR35744840__bin.40	k141_122341	not_plasmid				
+C. difficile	blaCDD-1	5a7093bf4721	domestic	PRJNA1131137	SRR35744840__bin.9	k141_23333	not_plasmid				
+C. difficile	blaAHM-1	4a392f3ba5a6	domestic	PRJNA1131137	SRR35744840__bin.9	k141_20693	not_plasmid				
+C. perfringens	tetB(P)	e19a72a8e099	domestic	PRJNA1131137	SRR35744846__bin.10	k141_88509	not_plasmid				
+C. perfringens	tetA(P)	ffce2e03cfdf	domestic	PRJNA1131137	SRR35744846__bin.10	k141_88509	not_plasmid				
+C. perfringens	tetB(P)	e19a72a8e099	domestic	PRJNA1131137	SRR35744856__bin.29	k141_44043	not_plasmid				
+C. perfringens	tetA(P)	ffce2e03cfdf	domestic	PRJNA1131137	SRR35744856__bin.29	k141_44043	not_plasmid				
+C. difficile	blaCDD-1	5a7093bf4721	domestic	PRJNA1131137	SRR35744865__bin.5	k141_19186	not_plasmid				
+C. difficile	blaAHM-1	4a392f3ba5a6	domestic	PRJNA1131137	SRR35744865__bin.5	k141_88918	not_plasmid				
+E. coli	blaEC-19	27868bbdf6f1	wild_or_zoo	PRJNA1337465	SRR36290885__bin.3	k141_4464	not_plasmid				
+E. coli	blaTEM-1	9949b6967179	wild_or_zoo	PRJNA1337465	SRR36290885__bin.3	k141_2854	not_plasmid				
+E. coli	blaEC-18	44ed9c1c63ac	wild_or_zoo	PRJNA1337465	SRR36290895__bin.1	k141_270	not_plasmid				
+C. perfringens	tetA(P)	8c1c0d06d28d	domestic	PRJEB125160	ERR17795867__bin.3	k141_63462	not_plasmid				
+C. perfringens	blaOXA-85	c0edeac7aec9	domestic	PRJEB125160	ERR17795867__bin.3	k141_13336	11563	No terminal repeats	0.9915	NA	NF040806
+C. perfringens	tetA(P)	8c1c0d06d28d	domestic	PRJEB125160	ERR17795877__bin.9	k141_64233	not_plasmid				
+C. perfringens	lnu(P)	d0d13f3d0eb1	domestic	PRJEB125160	ERR17795877__bin.9	k141_49559	not_plasmid				
+C. perfringens	tetA(P)	8c1c0d06d28d	domestic	PRJEB125160	ERR17796446__bin.34	k141_91635	not_plasmid				
+C. perfringens	lnu(P)	d0d13f3d0eb1	domestic	PRJEB125160	ERR17796446__bin.34	k141_109467	8638	No terminal repeats	0.9675	NA	NF000153;NF012174
+C. perfringens	lnu(P)	d0d13f3d0eb1	domestic	PRJEB125160	ERR17842821__bin.24	k141_96561	4754	No terminal repeats	0.9616	NA	NF000153
+C. perfringens	lnu(P)	d0d13f3d0eb1	domestic	PRJEB125160	ERR17842931__bin.19	k141_35078	not_plasmid				
+E. coli	blaEC-18	5bb63a331ecb	wild_or_zoo	PRJEB77033	ERR17979170__bin.13	k141_381450	not_plasmid				
+Campylobacter	aph(3')-IIIa	3f322e96938a	wild_or_zoo	PRJEB77033	ERR17979173__bin.12	k141_403826	not_plasmid				
+E. coli	blaEC-18	091b2a26cf9f	wild_or_zoo	PRJEB77033	ERR17979173__bin.8	k141_274500	not_plasmid				
+Campylobacter	aph(3')-IIIa	3f322e96938a	wild_or_zoo	PRJEB77033	ERR17979177__bin.13	k141_166564	not_plasmid				
+E. coli	blaEC-18	091b2a26cf9f	wild_or_zoo	PRJEB77033	ERR17979177__bin.2	k141_285420	not_plasmid				
+E. coli	blaEC-19	a8a70f6a2bf5	wild_or_zoo	PRJEB77033	ERR17979226__bin.1	k141_375718	not_plasmid				
+E. coli	blaEC-19	a8a70f6a2bf5	wild_or_zoo	PRJEB77033	ERR17979230__bin.6	k141_667776	not_plasmid				
+E. coli	blaEC-18	e175e1744aec	wild_or_zoo	PRJEB77033	ERR17979280__bin.13	k141_371760	not_plasmid				
+E. coli	blaEC-19	02250194957b	wild_or_zoo	PRJEB77033	ERR17979456__bin.1	k141_239889	not_plasmid				
+E. coli	blaEC-19	4abe2703759d	human	PRJNA589622	SRR10484407__bin.7	k119_42663	not_plasmid				
+E. coli	blaEC-19	639f1d940761	human	PRJNA613834	SRR11363022__bin.18	k141_35014	not_plasmid				
+E. coli	blaEC-16	cd74720709d1	domestic	PRJNA616045	SRR11450175__bin.33	k141_55314	not_plasmid				
+E. coli	blaEC-16	cd74720709d1	domestic	PRJNA616045	SRR11450209__bin.10	k141_109620	not_plasmid				
+K. pneumoniae	oqxB20	e307751a5120	domestic	PRJNA616045	SRR11450215__bin.2	k141_78016	8774	No terminal repeats	0.7845	NA	NA
+K. pneumoniae	oqxA	d84ebceb594f	domestic	PRJNA616045	SRR11450215__bin.2	k141_78016	8774	No terminal repeats	0.7845	NA	NA
+K. pneumoniae	blaSHV-187	8cceeb412117	domestic	PRJNA616045	SRR11450215__bin.2	k141_93727	34760	No terminal repeats	0.9740	NA	NA
+E. coli	tet(B)	b33c5b6192b0	domestic	PRJNA616045	SRR11450216__bin.19	k141_96558	11307	No terminal repeats	0.9914	NA	NF012171
+E. coli	blaEC-19	1220254cb0fe	domestic	PRJNA616045	SRR11450216__bin.19	k141_7944	not_plasmid				
+E. coli	aph(6)-Id	273b446deea5	domestic	PRJNA616045	SRR11450216__bin.19	k141_96558	11307	No terminal repeats	0.9914	NA	NF012171
+E. coli	aph(3'')-Ib	1c48b26af962	domestic	PRJNA616045	SRR11450216__bin.19	k141_96558	11307	No terminal repeats	0.9914	NA	NF012171
+E. coli	blaTEM-260	85b2cd0b61b6	domestic	PRJNA616045	SRR11450216__bin.19	k141_74107	15854	No terminal repeats	0.9928	NA	NA
+E. coli	blaEC-18	19a53792c08b	domestic	PRJNA645414	SRR12217738__bin.19	k141_41684	not_plasmid				
+E. coli	blaEC-15	53c4eeb5a62e	domestic	PRJNA645414	SRR12217742__bin.38	k141_238688	not_plasmid				
+E. coli	blaEC-15	59243d2e5e73	domestic	PRJNA645414	SRR12217747__bin.37	k141_5843	not_plasmid				
+E. coli	blaEC-15	4954f6dbe874	domestic	PRJNA645414	SRR12217748__bin.28	k141_60181	not_plasmid				
+E. coli	blaTEM-1	9949b6967179	domestic	PRJNA645414	SRR12217748__bin.28	k141_33911	27279	No terminal repeats	0.9826	NA	NA
+E. coli	aph(3')-Ia	937a8376bce1	domestic	PRJNA645414	SRR12217748__bin.28	k141_13961	4831	No terminal repeats	0.9947	MOBP1	NA
+E. coli	aadA1	626c5395e672	domestic	PRJNA645414	SRR12217748__bin.28	k141_25259	17761	No terminal repeats	0.9605	NA	NA
+E. coli	sat2_fam	ee0e2d5833e0	domestic	PRJNA645414	SRR12217748__bin.28	k141_25259	17761	No terminal repeats	0.9605	NA	NA
+E. coli	dfrA1	1a616399a4ae	domestic	PRJNA645414	SRR12217748__bin.28	k141_25259	17761	No terminal repeats	0.9605	NA	NA
+E. coli	blaEC-19	997169f463e0	domestic	PRJNA645414	SRR12217749__bin.5	k141_15596	not_plasmid				
+E. coli	blaEC-16	b74c6fb8ab2b	domestic	PRJNA645414	SRR12217750__bin.14	k141_65223	not_plasmid				
+E. coli	blaTEM-1	9949b6967179	domestic	PRJNA645414	SRR12217750__bin.14	k141_722	17082	No terminal repeats	0.9956	T_virB9;T_virB8;T_virB6;T_virB5;T_virB5;virb4;T_virB3;T_virB1	NA
+C. perfringens	tetB(P)	29919014bfb9	domestic	PRJNA645414	SRR12217750__bin.6	k141_29846	10918	No terminal repeats	0.9702	NA	NA
+C. perfringens	tetA(P)	703733ce6581	domestic	PRJNA645414	SRR12217750__bin.6	k141_29846	10918	No terminal repeats	0.9702	NA	NA
+C. perfringens	tetA(P)	2baca6e133f8	domestic	PRJNA645414	SRR12217750__bin.6	k141_52815	not_plasmid				
+E. coli	blaEC-16	cd74720709d1	wild_or_zoo	PRJNA739024	SRR14860641__bin.4	k141_3004	not_plasmid				
+K. pneumoniae	oqxB12	d4157db6901d	wild_or_zoo	PRJNA739024	SRR14860641__bin.6	k141_4236	not_plasmid				
+K. pneumoniae	oqxA9	6a32c7d9c58b	wild_or_zoo	PRJNA739024	SRR14860641__bin.6	k141_4236	not_plasmid				
+K. pneumoniae	blaSHV-26	012fa922ef59	wild_or_zoo	PRJNA739024	SRR14860641__bin.6	k141_4073	136745	No terminal repeats	0.9808	NA	NF000493;NF033135
+K. pneumoniae	fosA6	4ef9ac24e872	wild_or_zoo	PRJNA739024	SRR14860641__bin.6	k141_731	not_plasmid				
+C. perfringens	tetA(P)	8c1c0d06d28d	wild_or_zoo	PRJNA739024	SRR14860642__bin.2	k141_1090620	not_plasmid				
+K. pneumoniae	oqxB5	f6c322345f0d	wild_or_zoo	PRJNA739024	SRR14860645__bin.4	k141_43277	not_plasmid				
+K. pneumoniae	oqxA3	09349e381800	wild_or_zoo	PRJNA739024	SRR14860645__bin.4	k141_43277	not_plasmid				
+K. pneumoniae	blaSHV-69	7c49197a24ce	wild_or_zoo	PRJNA739024	SRR14860645__bin.4	k141_64999	263589	No terminal repeats	0.9881	NA	NF033135;NF033105;NF033135
+K. pneumoniae	fosA6	1ca90774944e	wild_or_zoo	PRJNA739024	SRR14860645__bin.4	k141_8831	not_plasmid				
+E. coli	blaEC-16	cd74720709d1	wild_or_zoo	PRJNA739024	SRR14860647__bin.3	k141_161445	not_plasmid				
+K. pneumoniae	oqxB12	d4157db6901d	wild_or_zoo	PRJNA739024	SRR14860652__bin.1	k141_10016	not_plasmid				
+K. pneumoniae	oqxA9	6a32c7d9c58b	wild_or_zoo	PRJNA739024	SRR14860652__bin.1	k141_10016	not_plasmid				
+K. pneumoniae	blaSHV-26	012fa922ef59	wild_or_zoo	PRJNA739024	SRR14860652__bin.1	k141_8660	136745	No terminal repeats	0.9808	NA	NF000493;NF033135
+K. pneumoniae	fosA6	4ef9ac24e872	wild_or_zoo	PRJNA739024	SRR14860652__bin.1	k141_1620	not_plasmid				
+C. perfringens	tetB(P)	7cb5d6446645	wild_or_zoo	PRJNA739024	SRR14860652__bin.3	k141_48	68552	DTR	0.9812	NA	NA
+E. coli	blaEC-16	cd74720709d1	wild_or_zoo	PRJNA739024	SRR14860652__bin.4	k141_3502	not_plasmid				
+E. coli	blaEC-19	4abe2703759d	wild_or_zoo	PRJNA739024	SRR14860695__bin.2	k141_10373	not_plasmid				
+K. pneumoniae	oqxB20	5b9272c2cd66	wild_or_zoo	PRJNA739024	SRR14860696__bin.1	k141_7470	not_plasmid				
+K. pneumoniae	oqxA10	3885731360fb	wild_or_zoo	PRJNA739024	SRR14860696__bin.1	k141_7470	not_plasmid				
+K. pneumoniae	blaSHV-98	5c0c098b42ad	wild_or_zoo	PRJNA739024	SRR14860696__bin.1	k141_10425	409345	No terminal repeats	0.9876	NA	NF033135;NF000493;NF033135
+K. pneumoniae	fosA6	3584d4cf606f	wild_or_zoo	PRJNA739024	SRR14860696__bin.1	k141_1204	not_plasmid				
+C. perfringens	tetA(P)	8c1c0d06d28d	wild_or_zoo	PRJNA739024	SRR14860696__bin.5	k141_5119	not_plasmid				
+E. coli	blaEC-19	0a1a64f9cdd1	human	PRJNA637878	SRR15123484__bin.1	k141_238262	not_plasmid				
+E. faecium	msr(C)	2c718874e665	human	PRJNA637878	SRR15123505__bin.11	k141_9481	not_plasmid				
+E. faecium	aacA-ENT1	21d494a6d390	human	PRJNA637878	SRR15123505__bin.11	k141_6373	13855	No terminal repeats	0.7152	NA	NA
+C. difficile	blaAHM-1	b6a1400dd8d7	human	PRJNA637878	SRR15123505__bin.18	k141_15287	not_plasmid				
+C. difficile	blaCDD-2	202e0e3605e6	human	PRJNA637878	SRR15123505__bin.18	k141_9952	7568	No terminal repeats	0.7123	NA	NF040806
+E. coli	blaEC-18	7b51d9bf3bf0	human	PRJNA637878	SRR15123505__bin.4	k141_1088	not_plasmid				
+K. pneumoniae	oqxB25	6f9a520d90cf	human	PRJNA637878	SRR15123505__bin.6	k141_9106	not_plasmid				
+K. pneumoniae	oqxA6	42b670604ebb	human	PRJNA637878	SRR15123505__bin.6	k141_9106	not_plasmid				
+K. pneumoniae	blaSHV-27	eed27db0a48e	human	PRJNA637878	SRR15123505__bin.6	k141_8850	70532	No terminal repeats	0.8877	NA	NF033135
+K. pneumoniae	fosA6	1ca90774944e	human	PRJNA637878	SRR15123505__bin.6	k141_9365	36378	No terminal repeats	0.9470	NA	NF000496
+K. pneumoniae	oqxB17	746bfd367121	human	PRJNA637878	SRR15123559__bin.7	k141_5205	not_plasmid				
+K. pneumoniae	oqxA8	9aefac5f610c	human	PRJNA637878	SRR15123559__bin.7	k141_5205	not_plasmid				
+K. pneumoniae	blaSHV-89	3dacc00cd0de	human	PRJNA637878	SRR15123559__bin.7	k141_20623	207930	No terminal repeats	0.9872	NA	NF000493;NF033135
+K. pneumoniae	fosA5_fam	de0d8bb219e6	human	PRJNA637878	SRR15123559__bin.7	k141_3503	81421	No terminal repeats	0.9776	NA	NF000496
+E. faecium	tet(M)	559cda92d615	human	PRJNA637878	SRR15123559__bin.9	k141_10154	not_plasmid				
+E. faecium	msr(C)	2c718874e665	human	PRJNA637878	SRR15123559__bin.9	k141_6675	not_plasmid				
+E. faecium	erm(B)	fd81d4c652c9	human	PRJNA637878	SRR15123559__bin.9	k141_21934	3453	No terminal repeats	0.8897	NA	NA
+E. faecium	aacA-ENT1	b0c13c18cd85	human	PRJNA637878	SRR15123559__bin.9	k141_4728	not_plasmid				
+E. coli	blaEC-18	14f1abee93ea	human	PRJNA637878	SRR15123562__bin.12	k141_88510	not_plasmid				
+E. faecium	msr(C)	f5fff842785c	human	PRJNA695539	SRR15215157__bin.1	k141_10017	not_plasmid				
+E. faecium	aacA-ENT1	f2d7da54046a	human	PRJNA695539	SRR15215157__bin.1	k141_15954	not_plasmid				
+E. faecium	msr(C)	be7a97658fc4	human	PRJNA695539	SRR15215179__bin.2	k141_7134	not_plasmid				
+E. faecium	mef(H)	d00c32fe3d15	human	PRJNA695539	SRR15215179__bin.2	k141_6996	not_plasmid				
+E. faecium	vanS-A	0c81b65535f2	human	PRJNA695539	SRR15215179__bin.2	k141_11269	not_plasmid				
+E. faecium	vanY-A	b70040daea68	human	PRJNA695539	SRR15215179__bin.2	k141_13109	5070	No terminal repeats	0.9850	NA	NA
+E. faecium	ant(6)-Ia	a8bb55ff4882	human	PRJNA695539	SRR15215179__bin.2	k141_5653	13984	No terminal repeats	0.9767	NA	NF033068
+E. faecium	aph(3')-IIIa	3f322e96938a	human	PRJNA695539	SRR15215179__bin.2	k141_5653	13984	No terminal repeats	0.9767	NA	NF033068
+E. faecium	erm(B)	fb4f161990af	human	PRJNA695539	SRR15215179__bin.2	k141_5653	13984	No terminal repeats	0.9767	NA	NF033068
+E. faecium	vanR-A	c908ede58158	human	PRJNA695539	SRR15215179__bin.2	k141_11269	not_plasmid				
+E. faecium	aacA-ENT1	b0c13c18cd85	human	PRJNA695539	SRR15215179__bin.2	k141_17805	not_plasmid				
+E. faecium	sat4	59205887bfe2	human	PRJNA695539	SRR15215179__bin.2	k141_5653	13984	No terminal repeats	0.9767	NA	NF033068
+E. faecium	vanZ-A	9b3c594aa373	human	PRJNA695539	SRR15215179__bin.2	k141_13109	5070	No terminal repeats	0.9850	NA	NA
+E. coli	blaEC-19	40408acfcd4d	human	PRJNA762360	SRR16168904__bin.19	k141_37925	not_plasmid				
+K. pneumoniae	oqxB19	02ad7f2b618c	human	PRJNA762360	SRR16168907__bin.51	k141_52007	not_plasmid				
+K. pneumoniae	oqxA9	fbf759a3b6af	human	PRJNA762360	SRR16168907__bin.51	k141_52007	not_plasmid				
+K. pneumoniae	blaSHV-74	f0762a876c84	human	PRJNA762360	SRR16168907__bin.51	k141_2713	151750	No terminal repeats	0.9821	NA	NF033135;NF033105;NF000493;NF033135
+K. pneumoniae	fosA6	e5328a3895d8	human	PRJNA762360	SRR16168907__bin.51	k141_97335	not_plasmid				
+E. coli	blaEC-19	997169f463e0	human	PRJNA762360	SRR16168933__bin.72	k141_209960	not_plasmid				
+K. pneumoniae	oqxB17	fd872053d0e7	human	PRJNA762360	SRR16168933__bin.81	k141_198913	not_plasmid				
+K. pneumoniae	oqxA6	c396d37dbfed	human	PRJNA762360	SRR16168933__bin.81	k141_198913	not_plasmid				
+K. pneumoniae	blaSHV-1	4f6f1fc7e467	human	PRJNA762360	SRR16168933__bin.81	k141_72564	not_plasmid				
+K. pneumoniae	fosA5_fam	695daba2be4c	human	PRJNA762360	SRR16168933__bin.81	k141_36724	60160	No terminal repeats	0.9475	NA	NF000496
+E. coli	blaEC-19	0f921c8ab9d3	human	PRJNA762360	SRR16168939__bin.3	k141_162254	not_plasmid				
+E. coli	blaEC-19	0f921c8ab9d3	human	PRJNA762360	SRR16168940__bin.16	k141_155102	not_plasmid				
+E. coli	blaEC-19	0f921c8ab9d3	human	PRJNA762360	SRR16168944__bin.4	k141_9475	not_plasmid				
+E. coli	blaTEM-90	0702fe1c16c9	human	PRJNA762360	SRR16168944__bin.4	k141_105954	12784	No terminal repeats	0.9948	NA	NA
+K. pneumoniae	oqxB32	d1da30660d21	human	PRJNA762360	SRR16168948__bin.36	k141_26097	not_plasmid				
+K. pneumoniae	oqxA7	3ef6117a9e46	human	PRJNA762360	SRR16168948__bin.36	k141_26097	not_plasmid				
+K. pneumoniae	blaSHV-89	021c5a12e780	human	PRJNA762360	SRR16168948__bin.36	k141_26699	113322	No terminal repeats	0.9811	NA	NF033135
+K. pneumoniae	fosA10	497ed33b01bd	human	PRJNA762360	SRR16168948__bin.36	k141_69301	46390	No terminal repeats	0.9754	NA	NF000496
+E. coli	blaEC-19	3d5ffd94351f	human	PRJNA762360	SRR16168949__bin.2	k141_17240	not_plasmid				
+E. coli	blaEC-19	0f921c8ab9d3	human	PRJNA762360	SRR16168965__bin.14	k141_14353	not_plasmid				
+E. coli	blaEC-19	9b4b5cb1e872	human	PRJNA762360	SRR16168967__bin.7	k141_39432	not_plasmid				
+E. coli	blaEC-19	e44e32522bac	human	PRJNA762360	SRR16168968__bin.13	k141_22138	not_plasmid				
+E. coli	blaEC-18	7b51d9bf3bf0	human	PRJNA762360	SRR16168970__bin.49	k141_173770	not_plasmid				
+K. pneumoniae	oqxB	345493a0db37	human	PRJNA762360	SRR16168973__bin.11	k141_15124	not_plasmid				
+K. pneumoniae	oqxA	98277b1ac337	human	PRJNA762360	SRR16168973__bin.11	k141_15124	not_plasmid				
+K. pneumoniae	blaSHV-229	a154a2b7d24c	human	PRJNA762360	SRR16168973__bin.11	k141_8721	326882	No terminal repeats	0.9885	NA	NF033135;NF033105;NF000493;NF033135
+K. pneumoniae	fosA6	52a2eba77397	human	PRJNA762360	SRR16168973__bin.11	k141_38580	not_plasmid				
+E. coli	blaEC-19	c94d8ed75bfe	human	PRJNA762360	SRR16168973__bin.14	k141_71906	not_plasmid				
+E. coli	blaEC-18	7b51d9bf3bf0	human	PRJNA762360	SRR16168978__bin.33	k141_55955	not_plasmid				
+E. coli	blaEC-18	14f1abee93ea	human	PRJNA762360	SRR16168984__bin.20	k141_168345	not_plasmid				
+E. coli	blaEC-15	cc0ec029d41e	human	PRJNA866654	SRR20881986__bin.5	k141_37356	not_plasmid				
+E. coli	blaEC-15	d5f89a577540	human	PRJNA866654	SRR20881987__bin.2	k141_39318	not_plasmid				
+E. coli	blaEC-19	3ab92436a223	human	PRJNA866654	SRR20881988__bin.7	k141_8607	not_plasmid				
+K. pneumoniae	oqxB32	e894bd4cccdf	human	PRJNA873083	SRR21205123__bin.3	k141_2576	not_plasmid				
+K. pneumoniae	oqxA7	ae5504c4cfca	human	PRJNA873083	SRR21205123__bin.3	k141_2576	not_plasmid				
+K. pneumoniae	blaSHV-187	9d1b88b172cb	human	PRJNA873083	SRR21205123__bin.3	k141_11982	526989	No terminal repeats	0.9872	NA	NF000125;NF000496;NF033135;NF033105;NF000493;NF033135
+K. pneumoniae	fosA10	1a52c5484ca7	human	PRJNA873083	SRR21205123__bin.3	k141_12626	not_plasmid				
+E. coli	blaEC-18	1f6203ef19db	human	PRJNA884103	SRR21701181__bin.1	k141_3998	not_plasmid				
+C. difficile	aadE	0887467db26a	human	PRJNA884103	SRR21701181__bin.3	k141_7447	not_plasmid				
+C. difficile	blaCDD-1	e5c955aacd1e	human	PRJNA884103	SRR21701181__bin.3	k141_990	not_plasmid				
+C. difficile	blaAHM-1	4a81b59aac99	human	PRJNA884103	SRR21701181__bin.3	k141_10626	not_plasmid				
+K. pneumoniae	oqxB	345493a0db37	human	PRJNA884103	SRR21701181__bin.4	k141_1659	not_plasmid				
+K. pneumoniae	oqxA	8aad1a04c73e	human	PRJNA884103	SRR21701181__bin.4	k141_1659	not_plasmid				
+K. pneumoniae	blaSHV-229	a154a2b7d24c	human	PRJNA884103	SRR21701181__bin.4	k141_988	53219	No terminal repeats	0.9476	NA	NF033135
+K. pneumoniae	oqxB19	285572696533	human	PRJNA884103	SRR21701249__bin.1	k141_1210	not_plasmid				
+K. pneumoniae	oqxA7	936de29f17a4	human	PRJNA884103	SRR21701249__bin.1	k141_1210	not_plasmid				
+K. pneumoniae	blaSHV-98	5c0c098b42ad	human	PRJNA884103	SRR21701249__bin.1	k141_1329	403455	No terminal repeats	0.9873	NA	NF033135;NF033105;NF000493;NF033135
+K. pneumoniae	fosA5_fam	a4aae459882e	human	PRJNA884103	SRR21701249__bin.1	k141_1058	not_plasmid				
+E. faecium	msr(C)	a273a6f50960	human	PRJNA884103	SRR21701249__bin.2	k141_676	not_plasmid				
+E. faecium	aacA-ENT1	7071d000cffd	human	PRJNA884103	SRR21701249__bin.2	k141_798	not_plasmid				
+E. coli	blaEC-15	cc0ec029d41e	human	PRJNA528511	SRR21858472__bin.21	k141_12212	not_plasmid				
+K. pneumoniae	oqxB26	0de044a5090e	human	PRJNA528511	SRR21858476__bin.1	k141_149093	25671	No terminal repeats	0.9818	NA	NA
+K. pneumoniae	oqxA6	2fb8abcfdcf9	human	PRJNA528511	SRR21858476__bin.1	k141_149093	25671	No terminal repeats	0.9818	NA	NA
+K. pneumoniae	blaSHV-65	b388a7fab90b	human	PRJNA528511	SRR21858476__bin.1	k141_19579	85080	No terminal repeats	0.9823	NA	NF033135
+K. pneumoniae	fosA5_fam	32aba955ba35	human	PRJNA528511	SRR21858476__bin.1	k141_29943	26879	No terminal repeats	0.9688	NA	NF000496
+E. coli	blaEC-19	1220254cb0fe	human	PRJNA528511	SRR21858476__bin.10	k141_9921	not_plasmid				
+K. pneumoniae	oqxB12	65fd231b14b8	human	PRJNA528511	SRR21858477__bin.19	k141_7554	not_plasmid				
+K. pneumoniae	oqxA3	3dde846a26b5	human	PRJNA528511	SRR21858477__bin.19	k141_7554	not_plasmid				
+K. pneumoniae	blaSHV-33	afa3d17800b9	human	PRJNA528511	SRR21858477__bin.19	k141_48444	71061	No terminal repeats	0.9166	NA	NF033135
+K. pneumoniae	fosA6	3584d4cf606f	human	PRJNA528511	SRR21858477__bin.19	k141_91679	not_plasmid				
+E. coli	blaEC-15	60aa829ebe69	human	PRJNA528511	SRR21858477__bin.26	k141_60878	not_plasmid				
+E. coli	blaEC-18	014925cdac5b	human	PRJNA528511	SRR21858508__bin.29	k141_62522	not_plasmid				
+E. coli	blaEC-19	5f61a3142a40	human	PRJNA528511	SRR21858526__bin.4	k141_21396	not_plasmid				
+E. coli	blaEC-19	997169f463e0	human	PRJNA528511	SRR21858550__bin.11	k141_12212	not_plasmid				
+E. coli	blaEC-15	10f533c78889	human	PRJNA528511	SRR21858573__bin.24	k141_12447	not_plasmid				
+E. coli	qnrB19	5f5de96030f3	human	PRJNA528511	SRR21858573__bin.24	k141_186050	3188	DTR	0.9899	NA	NA
+E. coli	blaEC-18	4c89702614d1	human	PRJNA528511	SRR21858585__bin.27	k141_14258	not_plasmid				
+E. coli	aadA1	c8595b5a7460	human	PRJNA528511	SRR21858585__bin.27	k141_64678	not_plasmid				
+E. coli	sat2_fam	ee0e2d5833e0	human	PRJNA528511	SRR21858585__bin.27	k141_64678	not_plasmid				
+E. coli	dfrA1	1a616399a4ae	human	PRJNA528511	SRR21858585__bin.27	k141_64678	not_plasmid				
+E. coli	blaEC-19	27868bbdf6f1	human	PRJNA528511	SRR21858644__bin.23	k141_92608	not_plasmid				
+E. coli	blaEC-18	7b51d9bf3bf0	human	PRJNA528511	SRR21858648__bin.12	k141_92951	not_plasmid				
+E. coli	blaEC-19	e44e32522bac	human	PRJNA528511	SRR21858649__bin.17	k141_56824	not_plasmid				
+K. pneumoniae	oqxB12	a27acd10947d	human	PRJNA528511	SRR21858686__bin.22	k141_38643	not_plasmid				
+K. pneumoniae	oqxA5	5fa205e81e75	human	PRJNA528511	SRR21858686__bin.22	k141_38643	not_plasmid				
+K. pneumoniae	blaSHV-101	01a458784c18	human	PRJNA528511	SRR21858686__bin.22	k141_82534	139336	No terminal repeats	0.9820	NA	NF000493;NF033135
+K. pneumoniae	fosA6	720db5bbc9e6	human	PRJNA528511	SRR21858686__bin.22	k141_56666	not_plasmid				
+E. coli	blaEC-19	1220254cb0fe	human	PRJNA528511	SRR21858693__bin.25	k141_53294	not_plasmid				
+E. coli	blaCTX-M-14	7913467c814e	human	PRJNA528511	SRR21858693__bin.25	k141_90501	not_plasmid				
+E. coli	blaEC-19	0f921c8ab9d3	human	PRJNA528511	SRR21858792__bin.11	k141_8031	not_plasmid				
+E. coli	oqxB	345493a0db37	human	PRJNA528511	SRR21858845__bin.28	k141_8108	5483	No terminal repeats	0.9206	NA	NA
+E. coli	oqxA	10a8826f3d55	human	PRJNA528511	SRR21858845__bin.28	k141_8108	5483	No terminal repeats	0.9206	NA	NA
+E. coli	blaEC-19	5ba838df3409	human	PRJNA528511	SRR21858845__bin.28	k141_24135	not_plasmid				
+E. coli	bleO	04eefaa88b96	human	PRJNA528511	SRR21858845__bin.28	k141_59832	24104	No terminal repeats	0.9822	NA	NF000027
+E. coli	blaEC-19	79dbfc616675	human	PRJNA528511	SRR21858957__bin.37	k141_119670	not_plasmid				
+E. coli	blaEC-15	61fb76b69774	human	PRJNA872116	SRR21974917__bin.28	k141_73272	not_plasmid				
+E. coli	blaEC-15	61317cdf0cdd	human	PRJNA872116	SRR21974918__bin.20	k141_35330	not_plasmid				
+E. coli	blaEC-18	12b626e9b977	human	PRJNA872116	SRR21974921__bin.1	k141_521	not_plasmid				
+E. coli	floR	bf3baa44953f	human	PRJNA872116	SRR21974922__bin.3	k141_519	6879	DTR	0.9846	NA	NA
+E. coli	tet(A)	12d4203b9746	human	PRJNA872116	SRR21974922__bin.3	k141_513	58246	No terminal repeats	0.9956	MOBF;F_traG;F_traH;F_traF;F_traN;F_traU;F_traW;virb4;F_traV;F_traK;F_traE;F_traL	NF012174
+E. coli	blaEC-18	12b626e9b977	human	PRJNA872116	SRR21974922__bin.3	k141_309	not_plasmid				
+E. coli	sul1	9839029c526a	human	PRJNA872116	SRR21974922__bin.3	k141_269	3616	No terminal repeats	0.8541	NA	NA
+E. coli	aph(6)-Id	273b446deea5	human	PRJNA872116	SRR21974922__bin.3	k141_687	3090	No terminal repeats	0.9664	NA	NF012171
+E. coli	estX-3	c91aea627569	human	PRJNA872116	SRR21974922__bin.3	k141_308	not_plasmid				
+E. coli	aph(3'')-Ib	165bd59053cd	human	PRJNA872116	SRR21974922__bin.3	k141_687	3090	No terminal repeats	0.9664	NA	NF012171
+E. coli	aadA2	b3d0e8c7a6f7	human	PRJNA872116	SRR21974922__bin.3	k141_24	not_plasmid				
+E. coli	dfrA12	42277b2d581e	human	PRJNA872116	SRR21974922__bin.3	k141_24	not_plasmid				
+E. coli	tet(A)	12d4203b9746	human	PRJNA872116	SRR21974923__bin.17	k141_22061	58246	No terminal repeats	0.9956	MOBF;F_traG;F_traH;F_traF;F_traN;F_traU;F_traW;virb4;F_traV;F_traK;F_traE;F_traL	NF012174
+E. coli	blaEC-18	12b626e9b977	human	PRJNA872116	SRR21974923__bin.17	k141_19054	not_plasmid				
+E. coli	aph(6)-Id	273b446deea5	human	PRJNA872116	SRR21974923__bin.17	k141_23925	5153	No terminal repeats	0.9722	NA	NF012171
+E. coli	aph(3')-Ia	229e0feb8d6e	human	PRJNA872116	SRR21974923__bin.17	k141_23925	5153	No terminal repeats	0.9722	NA	NF012171
+E. coli	aph(3'')-Ib	165bd59053cd	human	PRJNA872116	SRR21974923__bin.17	k141_23925	5153	No terminal repeats	0.9722	NA	NF012171
+E. coli	tet(A)	12d4203b9746	human	PRJNA872116	SRR21974924__bin.13	k141_37	55242	No terminal repeats	0.9956	F_traL;F_traE;F_traK;F_traV;virb4;F_traW;F_traU;F_traN;F_traF;F_traH;F_traG;MOBF	NF012174
+E. coli	blaEC-18	12b626e9b977	human	PRJNA872116	SRR21974924__bin.13	k141_20829	not_plasmid				
+E. coli	aph(6)-Id	273b446deea5	human	PRJNA872116	SRR21974924__bin.13	k141_23456	5154	No terminal repeats	0.9742	NA	NF012171
+E. coli	aph(3')-Ia	229e0feb8d6e	human	PRJNA872116	SRR21974924__bin.13	k141_23456	5154	No terminal repeats	0.9742	NA	NF012171
+E. coli	aph(3'')-Ib	165bd59053cd	human	PRJNA872116	SRR21974924__bin.13	k141_23456	5154	No terminal repeats	0.9742	NA	NF012171
+E. coli	blaEC-18	7b51d9bf3bf0	human	PRJNA872116	SRR21974927__bin.24	k141_45770	not_plasmid				
+E. coli	blaEC-18	7b51d9bf3bf0	human	PRJNA872116	SRR21974928__bin.31	k141_47484	not_plasmid				
+E. coli	blaEC-16	941a005dabfd	human	PRJNA872116	SRR21974933__bin.19	k141_15533	not_plasmid				
+E. coli	blaEC-16	941a005dabfd	human	PRJNA872116	SRR21974934__bin.2	k141_52608	not_plasmid				
+E. coli	blaEC-16	941a005dabfd	human	PRJNA872116	SRR21974935__bin.9	k141_34717	not_plasmid				
+E. coli	blaEC-16	941a005dabfd	human	PRJNA872116	SRR21974936__bin.10	k141_8413	not_plasmid				
+E. coli	blaEC-18	12b626e9b977	human	PRJNA872116	SRR21974945__bin.1	k141_224	not_plasmid				
+E. coli	blaEC-18	12b626e9b977	human	PRJNA872116	SRR21974946__bin.2	k141_206	not_plasmid				
+E. coli	tet(A)	12d4203b9746	human	PRJNA948536	SRR23959026__bin.18	k141_55691	not_plasmid				
+E. coli	blaEC-19	369aa749f987	human	PRJNA948536	SRR23959026__bin.18	k141_16216	not_plasmid				
+E. coli	blaCTX-M-15	e58c9c88383d	human	PRJNA948536	SRR23959026__bin.18	k141_25229	not_plasmid				
+E. coli	blaEC-19	3c4cb22407e0	human	PRJNA948536	SRR23959034__bin.10	k141_22502	not_plasmid				
+E. faecium	tet(M)	4e1da91aca35	human	PRJNA948536	SRR23959055__bin.1	k141_5366	22676	No terminal repeats	0.9772	NA	NF012176
+E. faecium	lsa(E)	7f657d9e4500	human	PRJNA948536	SRR23959055__bin.1	k141_2101	7399	No terminal repeats	0.9819	NA	NA
+E. faecium	msr(C)	6517cd14992f	human	PRJNA948536	SRR23959055__bin.1	k141_11773	not_plasmid				
+E. faecium	tet(L)	4302ef451f3c	human	PRJNA948536	SRR23959055__bin.1	k141_5366	22676	No terminal repeats	0.9772	NA	NF012176
+E. faecium	ant(6)-Ia	6065cbfcdada	human	PRJNA948536	SRR23959055__bin.1	k141_9794	not_plasmid				
+E. faecium	spw	8a9254e4fb4c	human	PRJNA948536	SRR23959055__bin.1	k141_2101	7399	No terminal repeats	0.9819	NA	NA
+E. faecium	lnu(B)	9343b9bd130a	human	PRJNA948536	SRR23959055__bin.1	k141_2101	7399	No terminal repeats	0.9819	NA	NA
+E. faecium	ant(9)-Ia	84ef54aac8cf	human	PRJNA948536	SRR23959055__bin.1	k141_11361	not_plasmid				
+E. faecium	erm(A)	a99ae5b3a900	human	PRJNA948536	SRR23959055__bin.1	k141_11361	not_plasmid				
+E. faecium	aacA-ENT1	4ff6315ece55	human	PRJNA948536	SRR23959055__bin.1	k141_7866	not_plasmid				
+E. faecium	dfrG	e577f856dade	human	PRJNA948536	SRR23959055__bin.1	k141_5645	not_plasmid				
+E. coli	blaEC-19	0f921c8ab9d3	human	PRJNA948536	SRR23959056__bin.4	k141_35559	not_plasmid				
+E. coli	blaEC-15	cc0ec029d41e	human	PRJNA948536	SRR23959063__bin.12	k141_21719	not_plasmid				
+E. coli	blaEC-19	9ffd630706c5	human	PRJNA948536	SRR23959069__bin.23	k141_6918	not_plasmid				
+E. coli	blaEC-19	4eb22c078a2d	human	PRJNA948536	SRR23959086__bin.16	k141_16423	not_plasmid				
+E. coli	blaEC-19	997169f463e0	human	PRJNA948536	SRR23959108__bin.11	k141_6260	not_plasmid				
+K. pneumoniae	oqxB19	a5d3eb62befb	human	PRJNA948536	SRR23959116__bin.3	k141_22902	not_plasmid				
+K. pneumoniae	tet(A)	837761d69af7	human	PRJNA948536	SRR23959116__bin.3	k141_2225	4060	No terminal repeats	0.9647	NA	NA
+K. pneumoniae	oqxA6	caef9e2f434f	human	PRJNA948536	SRR23959116__bin.3	k141_22902	not_plasmid				
+K. pneumoniae	blaSHV-229	a154a2b7d24c	human	PRJNA948536	SRR23959116__bin.3	k141_24861	327506	No terminal repeats	0.9873	NA	NF033135;NF000493;NF033105;NF033135
+K. pneumoniae	fosA6	f5e595e65415	human	PRJNA948536	SRR23959116__bin.3	k141_15745	not_plasmid				
+E. faecium	msr(C)	2c718874e665	human	PRJNA948536	SRR23959126__bin.8	k141_20491	not_plasmid				
+E. faecium	erm(B)	fd81d4c652c9	human	PRJNA948536	SRR23959126__bin.8	k141_10232	2696	No terminal repeats	0.9893	NA	NA
+E. faecium	aacA-ENT1	b0c13c18cd85	human	PRJNA948536	SRR23959126__bin.8	k141_26804	not_plasmid				
+C. difficile	tetB(P)	29919014bfb9	human	PRJNA948536	SRR23959128__bin.3	k141_5397	not_plasmid				
+C. difficile	tetA(P)	b2c3fd697e5b	human	PRJNA948536	SRR23959128__bin.3	k141_5397	not_plasmid				
+C. difficile	blaAHM-1	b6a1400dd8d7	human	PRJNA948536	SRR23959128__bin.3	k141_7109	not_plasmid				
+C. difficile	blaCDD-2	9da1fbdbc630	human	PRJNA948536	SRR23959128__bin.3	k141_7255	not_plasmid				
+E. coli	blaEC-19	0f921c8ab9d3	human	PRJNA948536	SRR23959128__bin.8	k141_22015	not_plasmid				
+E. coli	blaCTX-M-14	7913467c814e	human	PRJNA948536	SRR23959128__bin.8	k141_17608	not_plasmid				
+E. coli	blaEC-19	4abe2703759d	human	PRJNA955235	SRR24154949__bin.5	k141_11922	not_plasmid				
+E. coli	blaEC-19	639f1d940761	human	PRJNA955235	SRR24154950__bin.10	k141_5208	not_plasmid				
+C. perfringens	tetB(P)	29919014bfb9	human	PRJNA955235	SRR24154952__bin.5	k141_11432	not_plasmid				
+C. perfringens	tetA(P)	b2c3fd697e5b	human	PRJNA955235	SRR24154952__bin.5	k141_11432	not_plasmid				
+C. perfringens	tetA(P)	98750332948c	human	PRJNA955235	SRR24154952__bin.5	k141_14226	not_plasmid				
+C. perfringens	lnu(P)	1dfc67a9de2a	human	PRJNA955235	SRR24154952__bin.5	k141_30511	not_plasmid				
+E. coli	blaEC-19	78cc67b467b6	human	PRJNA955235	SRR24154955__bin.21	k141_35222	not_plasmid				
+E. coli	blaEC-19	0f921c8ab9d3	human	PRJNA955235	SRR24154956__bin.14	k141_43447	not_plasmid				
+E. coli	blaEC-19	e44e32522bac	human	PRJNA955235	SRR24154958__bin.13	k141_2128	not_plasmid				
+E. coli	blaEC-19	789926574372	human	PRJNA955235	SRR24154959__bin.4	k141_26252	not_plasmid				
+E. faecium	msr(C)	2c718874e665	human	PRJNA955235	SRR24154960__bin.26	k141_23917	not_plasmid				
+E. faecium	aacA-ENT1	e0927013da2d	human	PRJNA955235	SRR24154960__bin.26	k141_44017	13903	No terminal repeats	0.7537	NA	NA
+E. coli	blaEC-19	d27219fa217b	human	PRJNA955235	SRR24154960__bin.29	k141_33216	not_plasmid				
+E. coli	blaEC-19	4abe2703759d	human	PRJNA955235	SRR24154962__bin.9	k141_8944	not_plasmid				
+E. faecium	msr(C)	2ae3b64abff4	human	PRJNA955235	SRR24154963__bin.10	k141_15726	not_plasmid				
+E. faecium	aacA-ENT1	a06c5a3864d0	human	PRJNA955235	SRR24154963__bin.10	k141_16078	not_plasmid				
+K. pneumoniae	oqxB25	f561d8ac855d	human	PRJNA955235	SRR24154963__bin.12	k141_17809	not_plasmid				
+K. pneumoniae	oqxA10	09f331d72677	human	PRJNA955235	SRR24154963__bin.12	k141_17809	not_plasmid				
+K. pneumoniae	blaSHV-26	012fa922ef59	human	PRJNA955235	SRR24154963__bin.12	k141_13950	46726	No terminal repeats	0.9596	NA	NA
+K. pneumoniae	fosA5	eb6209b0fb8e	human	PRJNA955235	SRR24154963__bin.12	k141_13433	not_plasmid				
+C. perfringens	tetA(P)	8c1c0d06d28d	human	PRJNA955235	SRR24154963__bin.7	k141_22335	not_plasmid				
+E. faecium	msr(C)	6517cd14992f	human	PRJNA955235	SRR24154969__bin.1	k141_1389	not_plasmid				
+E. faecium	aacA-ENT1	34969e785ead	human	PRJNA955235	SRR24154969__bin.1	k141_34639	not_plasmid				
+E. coli	blaEC-19	e44e32522bac	human	PRJNA955235	SRR24154969__bin.21	k141_3205	not_plasmid				
+S. aureus	blaR1	9957ae5ea672	human	PRJNA955235	SRR24154973__bin.12	k141_2318	not_plasmid				
+S. aureus	blaPC1	ca087e94c4de	human	PRJNA955235	SRR24154973__bin.12	k141_2318	not_plasmid				
+S. aureus	ant(9)-Ia	84ef54aac8cf	human	PRJNA955235	SRR24154973__bin.12	k141_14723	not_plasmid				
+S. aureus	erm(A)	a99ae5b3a900	human	PRJNA955235	SRR24154973__bin.12	k141_14723	not_plasmid				
+S. aureus	fosB_gen	7de8a9a1cdd2	human	PRJNA955235	SRR24154973__bin.12	k141_713	not_plasmid				
+S. aureus	blaI_of_Z	f4e2dbfeeb85	human	PRJNA955235	SRR24154973__bin.12	k141_2318	not_plasmid				
+E. coli	blaEC-19	a4dde51803a7	human	PRJNA955235	SRR24154973__bin.8	k141_15352	not_plasmid				
+E. coli	blaEC-19	e44e32522bac	human	PRJNA955235	SRR24154975__bin.14	k141_9231	not_plasmid				
+E. faecium	msr(C)	2c718874e665	human	PRJNA955235	SRR24154975__bin.3	k141_31551	not_plasmid				
+E. faecium	aacA-ENT1	b0c13c18cd85	human	PRJNA955235	SRR24154975__bin.3	k141_19575	not_plasmid				
+E. coli	blaEC-19	639f1d940761	human	PRJNA955235	SRR24154977__bin.14	k141_3224	not_plasmid				
+E. coli	blaEC-19	e44e32522bac	human	PRJNA955235	SRR24154979__bin.26	k141_21649	not_plasmid				
+E. faecium	msr(C)	2c718874e665	human	PRJNA955235	SRR24154980__bin.18	k141_26794	not_plasmid				
+E. faecium	aacA-ENT1	b0c13c18cd85	human	PRJNA955235	SRR24154980__bin.18	k141_19386	not_plasmid				
+E. coli	blaEC-19	27868bbdf6f1	human	PRJNA955235	SRR24154981__bin.10	k141_8764	not_plasmid				
+E. coli	blaEC-19	54aab887f349	human	PRJNA955235	SRR24154982__bin.3	k141_21134	not_plasmid				
+C. perfringens	tetB(P)	7cb5d6446645	human	PRJNA955235	SRR24154983__bin.3	k141_28348	46948	No terminal repeats	0.9685	NA	NA
+C. perfringens	tetA(P)	ffce2e03cfdf	human	PRJNA955235	SRR24154983__bin.3	k141_28348	46948	No terminal repeats	0.9685	NA	NA
+E. faecium	msr(C)	5a3301bdbba5	human	PRJNA955235	SRR24154983__bin.8	k141_16560	not_plasmid				
+E. faecium	aacA-ENT1	8045009f8f29	human	PRJNA955235	SRR24154983__bin.8	k141_6045	not_plasmid				
+E. coli	blaEC-19	0f921c8ab9d3	human	PRJNA955235	SRR24154985__bin.6	k141_17118	not_plasmid				
+E. coli	blaEC-19	0f921c8ab9d3	human	PRJNA955235	SRR24154987__bin.8	k141_13564	not_plasmid				
+K. pneumoniae	oqxB24	6a7f56ce90fb	human	PRJNA955235	SRR24154988__bin.15	k141_12995	not_plasmid				
+K. pneumoniae	oqxA6	570a3e6644ee	human	PRJNA955235	SRR24154988__bin.15	k141_12995	not_plasmid				
+K. pneumoniae	blaSHV-187	98c1b0a9159a	human	PRJNA955235	SRR24154988__bin.15	k141_36450	145356	No terminal repeats	0.9835	NA	NF000493;NF033135
+K. pneumoniae	fosA10	92e2d6b6828f	human	PRJNA955235	SRR24154988__bin.15	k141_23153	not_plasmid				
+E. coli	blaEC-19	4abe2703759d	human	PRJNA955235	SRR24154991__bin.23	k141_15337	not_plasmid				
+C. difficile	blaCDD-1	b370bbf3778a	human	PRJNA955235	SRR24154992__bin.21	k141_22771	not_plasmid				
+C. difficile	blaAHM-1	2fb36624b6c0	human	PRJNA955235	SRR24154992__bin.21	k141_5079	not_plasmid				
+E. coli	blaEC-18	144f24bd422d	human	PRJNA955235	SRR24154992__bin.5	k141_17825	not_plasmid				
+E. coli	dfrA14	7c157038b6f7	human	PRJNA955235	SRR24154992__bin.5	k141_28560	not_plasmid				
+E. coli	blaEC-19	0f921c8ab9d3	human	PRJNA955235	SRR24154993__bin.9	k141_25515	not_plasmid				
+E. coli	blaEC-19	e44e32522bac	human	PRJNA955235	SRR24154994__bin.12	k141_11183	not_plasmid				
+K. pneumoniae	oqxB21	408488f6fc89	human	PRJNA955235	SRR24154994__bin.7	k141_3594	not_plasmid				
+K. pneumoniae	oqxA8	995a074cedc9	human	PRJNA955235	SRR24154994__bin.7	k141_3594	not_plasmid				
+K. pneumoniae	blaSHV-89	46dae99e7745	human	PRJNA955235	SRR24154994__bin.7	k141_10252	169346	No terminal repeats	0.9871	NA	NF000493;NF033135
+K. pneumoniae	fosA6	65108cf48266	human	PRJNA955235	SRR24154994__bin.7	k141_5987	not_plasmid				
+E. coli	blaEC-19	4abe2703759d	human	PRJNA955235	SRR24154998__bin.1	k141_14201	not_plasmid				
+C. difficile	tet(M)	a9ec24256c89	human	PRJNA955235	SRR24155002__bin.3	k141_65642	not_plasmid				
+C. difficile	blaAHM-1	b6a1400dd8d7	human	PRJNA955235	SRR24155002__bin.3	k141_18163	not_plasmid				
+C. difficile	blaCDD-2	202e0e3605e6	human	PRJNA955235	SRR24155002__bin.3	k141_47683	not_plasmid				
+E. coli	blaEC-15	5e271b6bee5b	human	PRJNA955235	SRR24155002__bin.7	k141_64001	not_plasmid				
+K. pneumoniae	oqxB4	40d607d18c2a	human	PRJNA955235	SRR24155005__bin.10	k141_24314	7548	No terminal repeats	0.9783	NA	NA
+K. pneumoniae	oqxA11	033532ae3025	human	PRJNA955235	SRR24155005__bin.10	k141_24314	7548	No terminal repeats	0.9783	NA	NA
+K. pneumoniae	blaSHV-36	8c1bd414fa5b	human	PRJNA955235	SRR24155005__bin.10	k141_26372	93770	No terminal repeats	0.9805	NA	NF033135
+K. pneumoniae	fosA10	93d3730279ff	human	PRJNA955235	SRR24155005__bin.10	k141_12624	57428	No terminal repeats	0.9721	NA	NF000496
+E. coli	blaEC-19	639f1d940761	human	PRJNA955235	SRR24155005__bin.12	k141_3833	not_plasmid				
+C. perfringens	tetB(P)	7cb5d6446645	human	PRJNA955235	SRR24155009__bin.3	k141_35746	70152	DTR	0.9809	NA	NA
+C. perfringens	tetA(P)	ffce2e03cfdf	human	PRJNA955235	SRR24155009__bin.3	k141_35746	70152	DTR	0.9809	NA	NA
+E. coli	blaEC-19	4abe2703759d	human	PRJNA955235	SRR24155010__bin.10	k141_27756	not_plasmid				
+C. difficile	blaCDD-1	b370bbf3778a	human	PRJNA955235	SRR24155012__bin.10	k141_17044	not_plasmid				
+C. difficile	blaAHM-1	2fb36624b6c0	human	PRJNA955235	SRR24155012__bin.10	k141_14921	not_plasmid				
+E. coli	blaEC-16	941a005dabfd	human	PRJNA955235	SRR24155012__bin.14	k141_2717	not_plasmid				
+E. coli	blaEC-19	c19f70c9bb4b	human	PRJNA955235	SRR24155017__bin.3	k141_32797	not_plasmid				
+E. coli	blaEC-19	e44e32522bac	human	PRJNA955235	SRR24155018__bin.10	k141_2356	not_plasmid				
+K. pneumoniae	oqxB25	832b4171f273	human	PRJNA955235	SRR24155018__bin.11	k141_6079	not_plasmid				
+K. pneumoniae	oqxA10	bd1621a7aab6	human	PRJNA955235	SRR24155018__bin.11	k141_6079	not_plasmid				
+K. pneumoniae	blaSHV-27	00ae7f584625	human	PRJNA955235	SRR24155018__bin.11	k141_6666	not_plasmid				
+K. pneumoniae	fosA6	720db5bbc9e6	human	PRJNA955235	SRR24155018__bin.11	k141_1050	not_plasmid				
+E. faecium	msr(C)	bbf8777eebf9	human	PRJNA955235	SRR24155018__bin.5	k141_715	not_plasmid				
+E. faecium	aacA-ENT1	e0927013da2d	human	PRJNA955235	SRR24155018__bin.5	k141_22653	not_plasmid				
+E. coli	blaEC-19	997169f463e0	human	PRJNA955235	SRR24155020__bin.10	k141_14114	not_plasmid				
+E. faecium	msr(C)	2c718874e665	human	PRJNA955235	SRR24155021__bin.1	k141_1907	not_plasmid				
+E. faecium	aacA-ENT1	b0c13c18cd85	human	PRJNA955235	SRR24155021__bin.1	k141_4265	not_plasmid				
+E. faecium	dfrF	41da7be57a0e	human	PRJNA955235	SRR24155021__bin.1	k141_4576	8860	No terminal repeats	0.9414	NA	NA
+C. perfringens	tetB(P)	7cb5d6446645	human	PRJNA955235	SRR24155023__bin.8	k141_22400	72383	No terminal repeats	0.9806	NA	NA
+C. perfringens	tetA(P)	ffce2e03cfdf	human	PRJNA955235	SRR24155023__bin.8	k141_22400	72383	No terminal repeats	0.9806	NA	NA
+E. faecium	msr(C)	2c718874e665	human	PRJNA955235	SRR24155025__bin.11	k141_12663	not_plasmid				
+E. faecium	aacA-ENT1	b0c13c18cd85	human	PRJNA955235	SRR24155025__bin.11	k141_14032	not_plasmid				
+S. aureus	msr(D)	6f627bcf6951	human	PRJNA955235	SRR24155025__bin.14	k141_16057	not_plasmid				
+S. aureus	mef(A)	8162fa2e9f57	human	PRJNA955235	SRR24155025__bin.14	k141_16057	not_plasmid				
+S. aureus	blaI_of_Z	e0909a2dfb03	human	PRJNA955235	SRR24155025__bin.14	k141_17087	not_plasmid				
+C. perfringens	tetB(P)	7cb5d6446645	human	PRJNA955235	SRR24155025__bin.9	k141_21651	70161	No terminal repeats	0.9806	NA	NA
+C. perfringens	tetA(P)	ffce2e03cfdf	human	PRJNA955235	SRR24155025__bin.9	k141_21651	70161	No terminal repeats	0.9806	NA	NA
+E. coli	blaEC-19	e44e32522bac	human	PRJNA955235	SRR24155026__bin.24	k141_3121	not_plasmid				
+E. coli	blaEC-19	4abe2703759d	human	PRJNA955235	SRR24155029__bin.6	k141_9316	not_plasmid				
+E. coli	blaEC-19	0f921c8ab9d3	human	PRJNA955235	SRR24155031__bin.9	k141_26384	not_plasmid				
+C. perfringens	tetB(P)	e19a72a8e099	human	PRJNA955235	SRR24155032__bin.21	k141_51480	49881	DTR	0.9841	NA	NA
+C. perfringens	tetA(P)	ffce2e03cfdf	human	PRJNA955235	SRR24155032__bin.21	k141_51480	49881	DTR	0.9841	NA	NA
+E. coli	blaEC-19	0f921c8ab9d3	human	PRJNA955235	SRR24155033__bin.17	k141_36843	not_plasmid				
+C. difficile	blaCDD-1	9476feb41bee	human	PRJNA955235	SRR24155033__bin.6	k141_14973	not_plasmid				
+C. difficile	blaAHM-1	f4bca2bbfdbe	human	PRJNA955235	SRR24155033__bin.6	k141_34598	not_plasmid				
+E. coli	blaEC-19	0f921c8ab9d3	human	PRJNA955235	SRR24155034__bin.2	k141_7359	not_plasmid				
+E. coli	blaEC-19	b5fe95546112	human	PRJNA955235	SRR24155038__bin.8	k141_22178	not_plasmid				
+C. perfringens	tetB(P)	7cb5d6446645	human	PRJNA955235	SRR24155040__bin.10	k141_367	46600	No terminal repeats	0.9842	NA	NA
+S. aureus	ant(9)-Ia	84ef54aac8cf	human	PRJNA955235	SRR24155040__bin.7	k141_10725	not_plasmid				
+S. aureus	erm(A)	a99ae5b3a900	human	PRJNA955235	SRR24155040__bin.7	k141_10725	not_plasmid				
+S. aureus	fosB_gen	c57624f5d0d2	human	PRJNA955235	SRR24155040__bin.7	k141_12689	not_plasmid				
+C. perfringens	tetA(P)	8c1c0d06d28d	human	PRJNA955235	SRR24155041__bin.15	k141_15440	not_plasmid				
+E. coli	blaEC-19	0f921c8ab9d3	human	PRJNA955235	SRR24155042__bin.2	k141_10	not_plasmid				
+E. coli	aac(3)-IId	fd61e1e7bb1e	human	PRJNA955235	SRR24155042__bin.2	k141_2174	not_plasmid				
+E. coli	blaTEM-1	9949b6967179	human	PRJNA955235	SRR24155042__bin.2	k141_2174	not_plasmid				
+K. pneumoniae	oqxB32	2bd82aeb7c1d	human	PRJNA955235	SRR24155043__bin.4	k141_1355	not_plasmid				
+K. pneumoniae	oqxA10	7a805e247206	human	PRJNA955235	SRR24155043__bin.4	k141_1355	not_plasmid				
+K. pneumoniae	blaSHV-41	c871b518a6e3	human	PRJNA955235	SRR24155043__bin.4	k141_9045	71048	No terminal repeats	0.9201	NA	NF033135
+K. pneumoniae	fosA6	4ba631bc1d33	human	PRJNA955235	SRR24155043__bin.4	k141_1069	not_plasmid				
+C. perfringens	tetB(P)	9bee50315b65	human	PRJNA955235	SRR24155044__bin.7	k141_9613	70152	DTR	0.9791	NA	NA
+C. perfringens	tetA(P)	ffce2e03cfdf	human	PRJNA955235	SRR24155044__bin.7	k141_9613	70152	DTR	0.9791	NA	NA
+E. coli	blaEC-19	f2f2e1a79f57	human	PRJNA955235	SRR24155047__bin.4	k141_31828	not_plasmid				
+E. coli	blaEC-15	d5f89a577540	human	PRJNA955235	SRR24155049__bin.12	k141_5469	not_plasmid				
+E. coli	blaEC-19	639f1d940761	human	PRJNA955235	SRR24155050__bin.5	k141_3663	not_plasmid				
+E. coli	blaEC-19	0f921c8ab9d3	human	PRJNA955235	SRR24155052__bin.8	k141_18930	45947	No terminal repeats	0.9891	NA	NA
+E. coli	blaTEM-1	9949b6967179	human	PRJNA955235	SRR24155052__bin.8	k141_12309	not_plasmid				
+E. coli	aac(3)-IId	fd61e1e7bb1e	human	PRJNA955235	SRR24155052__bin.8	k141_12309	not_plasmid				
+K. pneumoniae	oqxB32	d08b0d59fd6d	human	PRJNA955235	SRR24155054__bin.4	k141_12125	43581	No terminal repeats	0.9342	NA	NA
+K. pneumoniae	oqxA	197a2fa66b44	human	PRJNA955235	SRR24155054__bin.4	k141_12125	43581	No terminal repeats	0.9342	NA	NA
+K. pneumoniae	blaSHV-187	45f47cb2db35	human	PRJNA955235	SRR24155054__bin.4	k141_12996	141575	No terminal repeats	0.9760	NA	NF000493;NF033135
+K. pneumoniae	fosA10	f550f0f3e5fe	human	PRJNA955235	SRR24155054__bin.4	k141_23004	87198	No terminal repeats	0.9698	NA	NF000496
+E. faecium	msr(C)	f5fff842785c	human	PRJNA955235	SRR24155054__bin.7	k141_25042	not_plasmid				
+E. faecium	aacA-ENT1	f2d7da54046a	human	PRJNA955235	SRR24155054__bin.7	k141_25648	not_plasmid				
+C. perfringens	tetA(P)	6b092b2203c3	human	PRJNA955235	SRR24155059__bin.16	k141_26927	not_plasmid				
+E. coli	blaEC-19	4abe2703759d	human	PRJNA955235	SRR24155059__bin.23	k141_24552	not_plasmid				
+E. coli	blaEC-19	b5fe95546112	human	PRJNA955235	SRR24155060__bin.8	k141_14560	not_plasmid				
+E. coli	blaEC-19	639f1d940761	human	PRJNA955235	SRR24155061__bin.16	k141_2845	not_plasmid				
+E. coli	blaEC-19	997169f463e0	human	PRJNA955235	SRR24155063__bin.10	k141_722	not_plasmid				
+C. perfringens	tetB(P)	7cb5d6446645	human	PRJNA955235	SRR24155065__bin.1	k141_7295	67248	No terminal repeats	0.9818	NA	NA
+C. perfringens	tetA(P)	11eeb80efc08	human	PRJNA955235	SRR24155065__bin.1	k141_393	not_plasmid				
+C. difficile	blaCDD-1	b370bbf3778a	human	PRJNA955235	SRR24155069__bin.8	k141_4859	not_plasmid				
+C. difficile	blaAHM-1	2fb36624b6c0	human	PRJNA955235	SRR24155069__bin.8	k141_22065	not_plasmid				
+K. pneumoniae	blaSHV-36	8c1bd414fa5b	human	PRJNA955235	SRR24155072__bin.17	k141_16815	85164	No terminal repeats	0.9850	NA	NF033135
+K. pneumoniae	fosA10	a6b29630df19	human	PRJNA955235	SRR24155072__bin.17	k141_10375	15549	No terminal repeats	0.8035	NA	NF000496
+E. coli	blaEC-19	e44e32522bac	human	PRJNA955235	SRR24155072__bin.19	k141_14916	not_plasmid				
+C. perfringens	tetB(P)	7cb5d6446645	human	PRJNA955235	SRR24155072__bin.25	k141_7148	14248	No terminal repeats	0.9849	NA	NA
+C. perfringens	tetA(P)	ffce2e03cfdf	human	PRJNA955235	SRR24155072__bin.25	k141_7148	14248	No terminal repeats	0.9849	NA	NA
+E. coli	blaEC-19	4abe2703759d	human	PRJNA955235	SRR24155073__bin.12	k141_13690	not_plasmid				
+E. coli	blaEC-19	7e64ae97fcc6	human	PRJNA955235	SRR24155075__bin.1	k141_5361	not_plasmid				
+C. perfringens	tetB(P)	7cb5d6446645	human	PRJNA955235	SRR24155075__bin.9	k141_24721	48721	DTR	0.9843	NA	NA
+C. perfringens	tetA(P)	ffce2e03cfdf	human	PRJNA955235	SRR24155075__bin.9	k141_24721	48721	DTR	0.9843	NA	NA
+E. coli	blaEC-19	0f921c8ab9d3	human	PRJNA955235	SRR24155076__bin.11	k141_222	not_plasmid				
+E. coli	blaEC-19	639f1d940761	human	PRJNA955235	SRR24155078__bin.1	k141_4780	not_plasmid				
+E. coli	blaEC-19	997169f463e0	human	PRJNA955235	SRR24155082__bin.20	k141_6993	not_plasmid				
+E. coli	blaEC-19	639f1d940761	human	PRJNA955235	SRR24155085__bin.18	k141_28676	not_plasmid				
+E. coli	blaEC-19	0f921c8ab9d3	human	PRJNA955235	SRR24155086__bin.12	k141_2324	not_plasmid				
+E. coli	blaEC-19	e44e32522bac	human	PRJNA955235	SRR24155087__bin.3	k141_6390	not_plasmid				
+E. coli	blaEC-15	cc0ec029d41e	human	PRJNA955235	SRR24155088__bin.4	k141_7726	not_plasmid				
+E. coli	blaEC-19	997169f463e0	human	PRJNA955235	SRR24155092__bin.7	k141_21491	not_plasmid				
+E. faecium	tet(M)	373af1f944ce	human	PRJNA955235	SRR24155093__bin.1	k141_12769	39650	No terminal repeats	0.9882	NA	NA
+E. faecium	msr(C)	2c718874e665	human	PRJNA955235	SRR24155093__bin.1	k141_9778	not_plasmid				
+E. faecium	aacA-ENT1	e0927013da2d	human	PRJNA955235	SRR24155093__bin.1	k141_25579	not_plasmid				
+E. coli	blaEC-19	54aab887f349	human	PRJNA955235	SRR24155094__bin.1	k141_17547	not_plasmid				
+C. perfringens	tetA(P)	8c1c0d06d28d	human	PRJNA955235	SRR24155095__bin.12	k141_36727	not_plasmid				
+E. coli	blaEC-19	b5fe95546112	human	PRJNA955235	SRR24155095__bin.9	k141_3475	not_plasmid				
+E. coli	blaEC-19	0f921c8ab9d3	human	PRJNA955235	SRR24155096__bin.8	k141_13337	not_plasmid				
+E. coli	blaEC-19	4abe2703759d	human	PRJNA955235	SRR24155098__bin.10	k141_24696	not_plasmid				
+E. faecium	msr(C)	2c718874e665	human	PRJNA955235	SRR24155099__bin.1	k141_18649	not_plasmid				
+E. faecium	aacA-ENT1	e0927013da2d	human	PRJNA955235	SRR24155099__bin.1	k141_22931	not_plasmid				
+E. coli	blaEC-19	d27219fa217b	human	PRJNA955235	SRR24155099__bin.4	k141_17039	not_plasmid				
+C. perfringens	tetA(P)	8c1c0d06d28d	human	PRJNA955235	SRR24155100__bin.1	k141_24792	not_plasmid				
+E. coli	blaEC-18	7b51d9bf3bf0	human	PRJNA955235	SRR24155100__bin.12	k141_12338	not_plasmid				
+E. coli	blaEC-19	4abe2703759d	human	PRJNA955235	SRR24155101__bin.6	k141_19271	not_plasmid				
+E. coli	blaTEM-1	9949b6967179	human	PRJNA955235	SRR24155101__bin.6	k141_28590	89512	No terminal repeats	0.9954	I_traE;I_traI;I_traK;I_traL;I_traN;I_traO;I_traP;I_traQ;I_traR;I_traT;traU;I_traV;I_traW;I_traY;I_trbA;I_trbB;MOBP1	NF012171;NF012171
+E. coli	sul2	1f02a5b73c65	human	PRJNA955235	SRR24155101__bin.6	k141_28590	89512	No terminal repeats	0.9954	I_traE;I_traI;I_traK;I_traL;I_traN;I_traO;I_traP;I_traQ;I_traR;I_traT;traU;I_traV;I_traW;I_traY;I_trbA;I_trbB;MOBP1	NF012171;NF012171
+E. coli	aph(3'')-Ib	165bd59053cd	human	PRJNA955235	SRR24155101__bin.6	k141_28590	89512	No terminal repeats	0.9954	I_traE;I_traI;I_traK;I_traL;I_traN;I_traO;I_traP;I_traQ;I_traR;I_traT;traU;I_traV;I_traW;I_traY;I_trbA;I_trbB;MOBP1	NF012171;NF012171
+E. coli	blaEC-19	959d9c77321b	human	PRJNA955235	SRR24155102__bin.2	k141_16209	not_plasmid				
+C. perfringens	tetB(P)	7cb5d6446645	human	PRJNA955235	SRR24155102__bin.5	k141_16689	70152	DTR	0.9805	NA	NA
+C. perfringens	tetA(P)	ffce2e03cfdf	human	PRJNA955235	SRR24155102__bin.5	k141_16689	70152	DTR	0.9805	NA	NA
+E. coli	blaEC-19	0f921c8ab9d3	human	PRJNA955235	SRR24155103__bin.29	k141_12085	not_plasmid				
+E. coli	blaTEM-1	9949b6967179	human	PRJNA955235	SRR24155103__bin.29	k141_32247	15842	No terminal repeats	0.9947	NA	NA
+E. coli	blaEC-19	0f921c8ab9d3	human	PRJNA955235	SRR24155104__bin.2	k141_18811	not_plasmid				
+E. coli	blaCTX-M-27	ce7feb213a3c	human	PRJNA955235	SRR24155104__bin.2	k141_1013	3867	No terminal repeats	0.9107	NA	NA
+E. coli	blaEC-19	4abe2703759d	human	PRJNA955235	SRR24155105__bin.8	k141_11733	not_plasmid				
+E. coli	blaTEM-1	9949b6967179	human	PRJNA955235	SRR24155105__bin.8	k141_10855	14939	No terminal repeats	0.8530	NA	NA
+E. coli	blaEC-19	0f921c8ab9d3	human	PRJNA955235	SRR24155106__bin.2	k141_17324	not_plasmid				
+E. coli	blaEC-19	0f921c8ab9d3	human	PRJNA955235	SRR24155107__bin.6	k141_28446	not_plasmid				
+E. coli	blaEC-19	e44e32522bac	human	PRJNA955235	SRR24155111__bin.4	k141_8526	not_plasmid				
+E. coli	blaEC-19	0f921c8ab9d3	human	PRJNA955235	SRR24155115__bin.1	k141_14368	not_plasmid				
+E. coli	blaEC-19	d27219fa217b	human	PRJNA955235	SRR24155118__bin.4	k141_15790	not_plasmid				
+E. coli	blaEC-19	0f921c8ab9d3	human	PRJNA955235	SRR24155120__bin.6	k141_1900	not_plasmid				
+E. coli	blaEC-18	7b51d9bf3bf0	human	PRJNA955235	SRR24155121__bin.4	k141_9649	not_plasmid				
+E. coli	blaEC-18	14f1abee93ea	human	PRJNA955235	SRR24155122__bin.13	k141_28510	not_plasmid				
+E. coli	blaEC-19	54aab887f349	human	PRJNA955235	SRR24155124__bin.16	k141_11842	not_plasmid				
+E. faecium	msr(C)	6517cd14992f	human	PRJNA955235	SRR24155126__bin.11	k141_13619	not_plasmid				
+E. faecium	aacA-ENT1	34969e785ead	human	PRJNA955235	SRR24155126__bin.11	k141_15954	not_plasmid				
+E. coli	blaEC-19	4abe2703759d	human	PRJNA955235	SRR24155126__bin.8	k141_12855	not_plasmid				
+E. coli	blaTEM-1	9949b6967179	human	PRJNA955235	SRR24155126__bin.8	k141_14069	115972	No terminal repeats	0.9938	MOBP1;I_trbB;I_trbA;I_traY;I_traW;I_traV;traU;I_traT;I_traR;I_traQ;I_traP;I_traO;I_traN;I_traL;I_traK;I_traI;I_traE	NA
+E. coli	blaEC-19	d27219fa217b	human	PRJNA955235	SRR24155132__bin.3	k141_14973	not_plasmid				
+E. coli	blaEC-19	639f1d940761	human	PRJNA955235	SRR24155133__bin.9	k141_42134	not_plasmid				
+E. faecium	msr(C)	2c718874e665	human	PRJNA955235	SRR24155134__bin.12	k141_16298	not_plasmid				
+E. faecium	aacA-ENT1	e0927013da2d	human	PRJNA955235	SRR24155134__bin.12	k141_32604	not_plasmid				
+E. coli	blaEC-19	4abe2703759d	human	PRJNA955235	SRR24155134__bin.7	k141_33363	not_plasmid				
+E. coli	blaEC-19	4abe2703759d	human	PRJNA955235	SRR24155137__bin.10	k141_28342	not_plasmid				
+C. difficile	blaCDD-1	9476feb41bee	human	PRJNA955235	SRR24155137__bin.28	k141_57865	not_plasmid				
+C. difficile	blaAHM-1	f4bca2bbfdbe	human	PRJNA955235	SRR24155137__bin.28	k141_41547	not_plasmid				
+E. coli	blaEC-19	4abe2703759d	human	PRJNA955235	SRR24155138__bin.3	k141_21165	not_plasmid				
+E. coli	blaEC-19	369aa749f987	domestic	PRJNA988023	SRR25052189__bin.26	k141_62538	not_plasmid				
+E. coli	blaEC-19	369aa749f987	domestic	PRJNA988023	SRR25052219__bin.4	k141_155469	not_plasmid				
+E. coli	blaEC-19	369aa749f987	domestic	PRJNA988023	SRR25052234__bin.18	k141_41149	not_plasmid				
+E. coli	blaEC-19	369aa749f987	domestic	PRJNA988023	SRR25052255__bin.1	k141_51108	not_plasmid				
+E. coli	blaEC-19	369aa749f987	domestic	PRJNA988023	SRR25052256__bin.12	k141_119940	not_plasmid				
+E. coli	tet(A)	12d4203b9746	domestic	PRJNA988023	SRR25052259__bin.53	k141_21217	8713	No terminal repeats	0.9952	NA	NF012174
+E. coli	blaEC-19	369aa749f987	domestic	PRJNA988023	SRR25052259__bin.53	k141_4627	not_plasmid				
+E. coli	blaEC-19	369aa749f987	domestic	PRJNA988023	SRR25052261__bin.28	k141_182453	not_plasmid				
+E. coli	blaEC-19	369aa749f987	domestic	PRJNA988023	SRR25052263__bin.40	k141_192792	not_plasmid				
+E. coli	blaEC-19	369aa749f987	domestic	PRJNA988023	SRR25052266__bin.6	k141_197737	not_plasmid				
+E. coli	tet(B)	b33c5b6192b0	domestic	PRJNA988023	SRR25052267__bin.3	k141_292713	14848	No terminal repeats	0.9943	NA	NA
+E. coli	blaEC-19	369aa749f987	domestic	PRJNA988023	SRR25052267__bin.3	k141_32799	not_plasmid				
+E. coli	aph(6)-Id	273b446deea5	domestic	PRJNA988023	SRR25052267__bin.3	k141_246761	14263	No terminal repeats	0.9936	NA	NF012171
+E. coli	aph(3'')-Ib	1c48b26af962	domestic	PRJNA988023	SRR25052267__bin.3	k141_246761	14263	No terminal repeats	0.9936	NA	NF012171
+E. coli	blaEC-19	369aa749f987	domestic	PRJNA988023	SRR25052268__bin.9	k141_169760	not_plasmid				
+E. coli	blaEC-19	369aa749f987	domestic	PRJNA988023	SRR25052271__bin.5	k141_193016	not_plasmid				
+E. coli	blaEC-19	cb670b8894a1	domestic	PRJNA988023	SRR25052272__bin.13	k141_82601	not_plasmid				
+E. coli	blaEC-18	c003a970c198	domestic	PRJNA988023	SRR25052273__bin.11	k141_342811	not_plasmid				
+E. coli	blaEC-19	369aa749f987	domestic	PRJNA988023	SRR25052274__bin.8	k141_3510	not_plasmid				
+E. coli	blaEC-19	369aa749f987	domestic	PRJNA988023	SRR25052275__bin.31	k141_66016	not_plasmid				
+E. coli	blaEC-19	369aa749f987	domestic	PRJNA988023	SRR25052276__bin.58	k141_337027	not_plasmid				
+E. coli	blaEC-19	997169f463e0	human	PRJNA803517	SRR25203868__bin.30	k141_46742	not_plasmid				
+E. coli	blaEC-19	e44e32522bac	human	PRJNA1026631	SRR26419594__bin.2	k141_592	not_plasmid				
+E. faecium	msr(C)	2c718874e665	human	PRJNA1016439	SRR27891786__bin.4	k141_2353	not_plasmid				
+E. faecium	tet(L)	b5a0122f6aeb	human	PRJNA1016439	SRR27891786__bin.4	k141_700	5088	No terminal repeats	0.9942	NA	NF012176
+E. faecium	aacA-ENT1	b0c13c18cd85	human	PRJNA1016439	SRR27891786__bin.4	k141_6	not_plasmid				
+E. faecium	msr(C)	2c718874e665	human	PRJNA1016439	SRR27891787__bin.5	k141_12959	not_plasmid				
+E. faecium	aacA-ENT1	b0c13c18cd85	human	PRJNA1016439	SRR27891787__bin.5	k141_10563	not_plasmid				
+E. faecium	msr(C)	2c718874e665	human	PRJNA1016439	SRR27891798__bin.5	k141_30918	not_plasmid				
+E. faecium	vanA	9d5626518bf6	human	PRJNA1016439	SRR27891798__bin.5	k141_2847	8029	No terminal repeats	0.9902	NA	NF033115
+E. faecium	vanH-A	07e148f5254d	human	PRJNA1016439	SRR27891798__bin.5	k141_2847	8029	No terminal repeats	0.9902	NA	NF033115
+E. faecium	vanY-A	78c196dcdecb	human	PRJNA1016439	SRR27891798__bin.5	k141_2847	8029	No terminal repeats	0.9902	NA	NF033115
+E. faecium	ant(6)-Ia	07b60032b804	human	PRJNA1016439	SRR27891798__bin.5	k141_31806	6996	No terminal repeats	0.9572	NA	NF033068
+E. faecium	aph(3')-IIIa	51c35c29b683	human	PRJNA1016439	SRR27891798__bin.5	k141_31806	6996	No terminal repeats	0.9572	NA	NF033068
+E. faecium	erm(B)	fd81d4c652c9	human	PRJNA1016439	SRR27891798__bin.5	k141_31806	6996	No terminal repeats	0.9572	NA	NF033068
+E. faecium	vanX-A	a919d3b03c65	human	PRJNA1016439	SRR27891798__bin.5	k141_2847	8029	No terminal repeats	0.9902	NA	NF033115
+E. faecium	aacA-ENT1	b0c13c18cd85	human	PRJNA1016439	SRR27891798__bin.5	k141_34968	not_plasmid				
+E. faecium	sat4	59205887bfe2	human	PRJNA1016439	SRR27891798__bin.5	k141_31806	6996	No terminal repeats	0.9572	NA	NF033068
+E. faecium	vanZ-A	9b3c594aa373	human	PRJNA1016439	SRR27891798__bin.5	k141_2847	8029	No terminal repeats	0.9902	NA	NF033115
+E. coli	blaEC-19	4eb22c078a2d	human	PRJNA1016439	SRR27891810__bin.7	k141_53806	not_plasmid				
+E. coli	blaEC-15	cc0ec029d41e	human	PRJNA528511	SRR29321842__bin.9	k141_103440	not_plasmid				
+E. coli	blaEC-19	78cc67b467b6	human	PRJNA528511	SRR29321857__bin.33	k141_19473	not_plasmid				
+E. coli	blaEC-19	3c622ae7e9de	human	PRJNA528511	SRR29321914__bin.4	k141_109871	not_plasmid				
+E. coli	blaEC-19	369aa749f987	human	PRJNA528511	SRR29321917__bin.14	k141_24769	not_plasmid				
+E. coli	blaCTX-M-15	e58c9c88383d	human	PRJNA528511	SRR29321917__bin.14	k141_73094	not_plasmid				
+E. coli	blaEC-19	4eb22c078a2d	human	PRJNA528511	SRR29321939__bin.21	k141_98292	not_plasmid				
+E. coli	blaEC-15	4424253198f3	human	PRJNA528511	SRR29321949__bin.18	k141_66220	not_plasmid				
+E. coli	ere(A)	d0a84966dc60	human	PRJNA528511	SRR29321960__bin.12	k141_10183	51646	No terminal repeats	0.9880	NA	NA
+E. coli	blaEC-15	0cfa4225c467	human	PRJNA528511	SRR29321960__bin.12	k141_19640	not_plasmid				
+E. coli	blaCTX-M-15	e58c9c88383d	human	PRJNA528511	SRR29321960__bin.12	k141_49800	6645	No terminal repeats	0.9889	NA	NA
+E. coli	sul1	9839029c526a	human	PRJNA528511	SRR29321960__bin.12	k141_10183	51646	No terminal repeats	0.9880	NA	NA
+E. coli	catA1	bfc92121943b	human	PRJNA528511	SRR29321960__bin.12	k141_10183	51646	No terminal repeats	0.9880	NA	NA
+E. coli	dfrA5	8927b46e68a7	human	PRJNA528511	SRR29321960__bin.12	k141_10183	51646	No terminal repeats	0.9880	NA	NA
+E. coli	blaEC-18	7b51d9bf3bf0	human	PRJNA1177009	SRR31120014__bin.30	k141_37959	not_plasmid				
+E. coli	blaEC-19	c7558023676f	human	PRJNA1177009	SRR31120015__bin.15	k141_23237	not_plasmid				
+E. coli	blaEC-19	d8f43ceabd65	human	PRJNA1177009	SRR31120154__bin.4	k141_16398	not_plasmid				
+K. pneumoniae	oqxB32	833d383bc8d9	human	PRJNA1177009	SRR31120180__bin.3	k141_69885	not_plasmid				
+K. pneumoniae	oqxA10	7a805e247206	human	PRJNA1177009	SRR31120180__bin.3	k141_69885	not_plasmid				
+K. pneumoniae	blaSHV-41	c871b518a6e3	human	PRJNA1177009	SRR31120180__bin.3	k141_64868	70937	No terminal repeats	0.9115	NA	NF033135
+K. pneumoniae	fosA6	4ba631bc1d33	human	PRJNA1177009	SRR31120180__bin.3	k141_20307	not_plasmid				
+K. pneumoniae	oqxB26	f95db0b9a448	human	PRJNA1177009	SRR31120181__bin.14	k141_76509	20021	No terminal repeats	0.8862	NA	NA
+K. pneumoniae	oqxA10	852863e7c29c	human	PRJNA1177009	SRR31120181__bin.14	k141_76509	20021	No terminal repeats	0.8862	NA	NA
+K. pneumoniae	blaSHV-32	f682d6d5d8eb	human	PRJNA1177009	SRR31120181__bin.14	k141_93470	52980	No terminal repeats	0.9486	NA	NF033135
+K. pneumoniae	fosA10	9247b5b59202	human	PRJNA1177009	SRR31120181__bin.14	k141_54942	not_plasmid				
+E. coli	blaEC-19	d8f43ceabd65	human	PRJNA1177009	SRR31120221__bin.5	k141_19050	not_plasmid				
+E. coli	blaEC-19	d8f43ceabd65	human	PRJNA1177009	SRR31120232__bin.26	k141_21336	not_plasmid				
+E. coli	blaEC-19	80070935123c	human	PRJNA1177009	SRR31120287__bin.4	k141_16738	not_plasmid				
+E. coli	blaEC-19	80070935123c	human	PRJNA1177009	SRR31120289__bin.32	k141_11769	not_plasmid				
+E. coli	blaEC-15	d5f89a577540	human	PRJNA1177009	SRR31120301__bin.19	k141_30083	not_plasmid				
+E. coli	blaEC-19	e44e32522bac	human	PRJNA1203651	SRR31841344__bin.29	k141_254535	not_plasmid				
+C. perfringens	tet(44)	e38c545bdf29	domestic	PRJNA1209098	SRR31960032__bin.12	k141_34606	not_plasmid				
+C. perfringens	ant(6)-Ib	a05b06f49c5e	domestic	PRJNA1209098	SRR31960032__bin.12	k141_34606	not_plasmid				
+C. perfringens	aad9	51bdf0e43116	domestic	PRJNA1209098	SRR31960032__bin.12	k141_38329	not_plasmid				
+E. coli	blaEC-15	d11e4d8bc42a	domestic	PRJNA1209098	SRR31960032__bin.9	k141_23812	not_plasmid				
+E. coli	blaEC-19	a4722daa8fca	human	PRJNA1261967	SRR33533006__bin.10	k141_34839	not_plasmid				
+E. coli	blaEC-18	7b51d9bf3bf0	human	PRJNA1261967	SRR33533016__bin.28	k141_119110	not_plasmid				
+E. coli	blaEC-19	3c4cb22407e0	human	PRJNA1261967	SRR33533046__bin.1	k141_7255	not_plasmid				
+E. coli	blaEC-18	014925cdac5b	human	PRJNA1261967	SRR33533053__bin.15	k141_43446	not_plasmid				
+E. coli	blaEC-19	d27219fa217b	human	PRJNA1261967	SRR33533054__bin.51	k141_102237	not_plasmid				
+E. coli	blaEC-19	0f921c8ab9d3	human	PRJNA1261967	SRR33533061__bin.29	k141_20115	not_plasmid				
+E. coli	blaEC-19	8bd9a215dd98	human	PRJNA1261967	SRR33533065__bin.23	k141_51054	not_plasmid				
+E. coli	blaEC-19	4eb22c078a2d	human	PRJNA1261967	SRR33533112__bin.22	k141_83854	not_plasmid				
+E. coli	blaEC-19	3c4cb22407e0	human	PRJNA1261967	SRR33533149__bin.28	k141_6605	not_plasmid				
+E. faecium	msr(C)	f5fff842785c	domestic	PRJNA1328827	SRR35428326__bin.13	k141_77321	not_plasmid				
+C. perfringens	tetB(P)	e19a72a8e099	domestic	PRJNA1131137	SRR35744838__bin.30	k141_54237	not_plasmid				
+C. perfringens	tetA(P)	ffce2e03cfdf	domestic	PRJNA1131137	SRR35744838__bin.30	k141_54237	not_plasmid				
+E. coli	blaCMY-2	e78281134a6f	domestic	PRJNA1131137	SRR35744838__bin.9	k141_27890	7114	No terminal repeats	0.9930	NA	NF033085
+E. coli	blaEC-15	b9e2f41a31c2	domestic	PRJNA1131137	SRR35744838__bin.9	k141_26451	not_plasmid				
+E. coli	blaEC-18	c29e9412c2ba	domestic	PRJNA1131137	SRR35744839__bin.30	k141_84795	not_plasmid				
+C. perfringens	tetB(P)	e19a72a8e099	domestic	PRJNA1131137	SRR35744841__bin.44	k141_53212	not_plasmid				
+C. perfringens	tetA(P)	ffce2e03cfdf	domestic	PRJNA1131137	SRR35744841__bin.44	k141_53212	not_plasmid				
+C. perfringens	tetB(P)	e19a72a8e099	domestic	PRJNA1131137	SRR35744848__bin.43	k141_63744	10172	No terminal repeats	0.9838	NA	NA
+C. perfringens	tetA(P)	ffce2e03cfdf	domestic	PRJNA1131137	SRR35744848__bin.43	k141_63744	10172	No terminal repeats	0.9838	NA	NA
+C. perfringens	tetB(P)	e19a72a8e099	domestic	PRJNA1131137	SRR35744850__bin.52	k141_86873	not_plasmid				
+C. perfringens	tetA(P)	ffce2e03cfdf	domestic	PRJNA1131137	SRR35744850__bin.52	k141_86873	not_plasmid				
+C. difficile	tetA(P)	18371b71f7ac	domestic	PRJNA1131137	SRR35744857__bin.37	k141_75669	not_plasmid				
+C. difficile	blaCDD-1	5a7093bf4721	domestic	PRJNA1131137	SRR35744857__bin.37	k141_32495	not_plasmid				
+C. difficile	blaAHM-1	4a392f3ba5a6	domestic	PRJNA1131137	SRR35744857__bin.37	k141_43818	not_plasmid				
+E. faecium	msr(C)	be7a97658fc4	human	PRJNA1353171	SRR35888364__bin.2	k141_9747	not_plasmid				
+E. faecium	vanA	9d5626518bf6	human	PRJNA1353171	SRR35888364__bin.2	k141_6893	11463	No terminal repeats	0.9857	NA	NF033115
+E. faecium	vanH-A	07e148f5254d	human	PRJNA1353171	SRR35888364__bin.2	k141_6893	11463	No terminal repeats	0.9857	NA	NF033115
+E. faecium	vanY-A	78c196dcdecb	human	PRJNA1353171	SRR35888364__bin.2	k141_6893	11463	No terminal repeats	0.9857	NA	NF033115
+E. faecium	vanX-A	a919d3b03c65	human	PRJNA1353171	SRR35888364__bin.2	k141_6893	11463	No terminal repeats	0.9857	NA	NF033115
+E. faecium	vanZ-A	9b3c594aa373	human	PRJNA1353171	SRR35888364__bin.2	k141_6893	11463	No terminal repeats	0.9857	NA	NF033115
+K. pneumoniae	oqxB20	04f01a57f38b	human	PRJNA1353171	SRR35888364__bin.8	k141_16625	not_plasmid				
+K. pneumoniae	oqxA11	94c58da212b7	human	PRJNA1353171	SRR35888364__bin.8	k141_16625	not_plasmid				
+K. pneumoniae	blaSHV-27	028c9cfbe220	human	PRJNA1353171	SRR35888364__bin.8	k141_10152	232585	No terminal repeats	0.9883	NA	NF000493;NF033135
+K. pneumoniae	fosA9	639ec42f300a	human	PRJNA1353171	SRR35888364__bin.8	k141_25202	not_plasmid				
+E. coli	blaEC-18	12b626e9b977	human	PRJNA1353171	SRR35888370__bin.6	k141_15997	not_plasmid				
+E. coli	blaEC-18	091b2a26cf9f	wild_or_zoo	PRJNA1337465	SRR36290869__bin.1	k141_3477	not_plasmid				
+E. coli	blaEC-18	091b2a26cf9f	wild_or_zoo	PRJNA1337465	SRR36290874__bin.5	k141_12763	not_plasmid				
+C. perfringens	tetA(P)	8c1c0d06d28d	wild_or_zoo	PRJNA1337465	SRR36290879__bin.3	k141_1062	not_plasmid				
+E. coli	blaEC-19	0665763ccb3a	wild_or_zoo	PRJNA1337465	SRR36290879__bin.7	k141_8073	not_plasmid				
+E. coli	blaTEM-1	9949b6967179	wild_or_zoo	PRJNA1337465	SRR36290879__bin.7	k141_1169	not_plasmid				
+E. coli	blaEC-19	1220254cb0fe	wild_or_zoo	PRJNA1337465	SRR36290886__bin.10	k141_1587	not_plasmid				
+E. coli	blaEC-18	85f131901907	wild_or_zoo	PRJNA1337465	SRR36290894__bin.5	k141_36187	not_plasmid				
+E. coli	blaEC-18	44ed9c1c63ac	wild_or_zoo	PRJNA1337465	SRR36290898__bin.1	k141_13926	not_plasmid				
+C. perfringens	erm(Q)	a2f382d7194f	wild_or_zoo	PRJNA1337465	SRR36290898__bin.6	k141_11745	not_plasmid				
+E. coli	blaEC-19	0665763ccb3a	wild_or_zoo	PRJNA1337465	SRR36290902__bin.8	k141_4246	not_plasmid				
+E. coli	blaTEM-1	9949b6967179	wild_or_zoo	PRJNA1337465	SRR36290902__bin.8	k141_2174	not_plasmid				
+E. coli	blaEC-18	44ed9c1c63ac	wild_or_zoo	PRJNA1337465	SRR36290914__bin.1	k141_9712	not_plasmid				
+E. coli	blaEC-18	44ed9c1c63ac	wild_or_zoo	PRJNA1337465	SRR36290924__bin.10	k141_5759	not_plasmid				
+E. coli	blaEC-19	d27219fa217b	wild_or_zoo	PRJNA1337465	SRR36290927__bin.6	k141_640945	not_plasmid				
+C. perfringens	tetA(P)	8c1c0d06d28d	wild_or_zoo	PRJNA1337465	SRR36290928__bin.14	k141_2183	not_plasmid				
+E. coli	blaEC-19	1220254cb0fe	wild_or_zoo	PRJNA1337465	SRR36290928__bin.17	k141_57341	not_plasmid				
+E. coli	blaTEM-1	9949b6967179	wild_or_zoo	PRJNA1337465	SRR36290928__bin.17	k141_4198	6900	No terminal repeats	0.9933	NA	NA
+E. coli	blaEC-18	44ed9c1c63ac	wild_or_zoo	PRJNA1337465	SRR36290930__bin.3	k141_93453	not_plasmid				
+E. coli	blaTEM-1	9949b6967179	wild_or_zoo	PRJNA1337465	SRR36290934__bin.2	k141_28090	6901	No terminal repeats	0.9933	NA	NA
+C. perfringens	erm(Q)	a2f382d7194f	wild_or_zoo	PRJNA1337465	SRR36290934__bin.4	k141_28348	not_plasmid				
+E. coli	blaEC-19	d27219fa217b	wild_or_zoo	PRJNA1337465	SRR36290935__bin.1	k141_277209	not_plasmid				
+C. perfringens	lnu(P)	1dfc67a9de2a	wild_or_zoo	PRJNA1337465	SRR36290935__bin.2	k141_959435	9727	No terminal repeats	0.9920	NA	NF000153
+E. coli	blaEC-19	0f921c8ab9d3	human	PRJNA1404669	SRR36931863__bin.20	k141_6534	not_plasmid				
+K. pneumoniae	oqxB32	e5c9861273fb	human	PRJNA1404669	SRR36931878__bin.9	k141_5045	18769	No terminal repeats	0.8947	NA	NA
+K. pneumoniae	oqxA10	a21745f49bdb	human	PRJNA1404669	SRR36931878__bin.9	k141_5045	18769	No terminal repeats	0.8947	NA	NA
+K. pneumoniae	blaSHV-98	5c0c098b42ad	human	PRJNA1404669	SRR36931878__bin.9	k141_67050	121449	No terminal repeats	0.9687	NA	NF033135;NF000493
+K. pneumoniae	fosA5_fam	45c0e6693efb	human	PRJNA1404669	SRR36931878__bin.9	k141_70702	not_plasmid				
+K. pneumoniae	oqxB13	c8597030780c	human	PRJNA1404669	SRR36931904__bin.14	k141_1786	not_plasmid				
+K. pneumoniae	oqxA10	bec10b5cf995	human	PRJNA1404669	SRR36931904__bin.14	k141_1786	not_plasmid				
+K. pneumoniae	blaSHV-98	5c0c098b42ad	human	PRJNA1404669	SRR36931904__bin.14	k141_49450	137964	No terminal repeats	0.9713	NA	NF033135
+K. pneumoniae	fosA5_fam	f97faa978b6c	human	PRJNA1404669	SRR36931904__bin.14	k141_102316	not_plasmid				
+K. pneumoniae	oqxB25	832b4171f273	human	PRJNA1404669	SRR36931907__bin.17	k141_97826	75972	No terminal repeats	0.9815	NA	NA
+K. pneumoniae	oqxA10	bd1621a7aab6	human	PRJNA1404669	SRR36931907__bin.17	k141_97826	75972	No terminal repeats	0.9815	NA	NA
+K. pneumoniae	blaSHV-27	00ae7f584625	human	PRJNA1404669	SRR36931907__bin.17	k141_44748	121496	No terminal repeats	0.9821	NA	NF033135
+K. pneumoniae	fosA6	b19495138ffc	human	PRJNA1404669	SRR36931907__bin.17	k141_41875	79638	No terminal repeats	0.9853	NA	NF000496
+E. coli	blaEC-19	639f1d940761	human	PRJNA1404669	SRR36931912__bin.12	k141_4960	not_plasmid				
+E. coli	blaEC-15	10f533c78889	human	PRJNA1404669	SRR36931929__bin.19	k141_58556	not_plasmid				
+E. coli	blaEC-19	3c4cb22407e0	human	PRJNA1404669	SRR36931934__bin.3	k141_5179	not_plasmid				
+E. coli	blaEC-18	7b51d9bf3bf0	domestic	PRJNA1544148	SRR41192477__bin.40	k141_165365	not_plasmid				
+C. perfringens	tetB(P)	a5b588131e33	human	PRJNA489693	SRR7803153__bin.1	k141_1919	50030	ITR	0.9829	NA	NA
+C. perfringens	tetA(P)	ffce2e03cfdf	human	PRJNA489693	SRR7803153__bin.1	k141_1919	50030	ITR	0.9829	NA	NA
+C. perfringens	tetA(P)	8c1c0d06d28d	human	PRJNA489693	SRR7803303__bin.6	k141_3387	not_plasmid				
+E. coli	blaEC-19	0f921c8ab9d3	human	PRJNA489693	SRR7803312__bin.1	k141_3341	not_plasmid				
+E. coli	aac(3)-IId	fd61e1e7bb1e	human	PRJNA489693	SRR7803312__bin.1	k141_1894	6249	No terminal repeats	0.9946	NA	NA
+E. coli	blaTEM-1	9949b6967179	human	PRJNA489693	SRR7803312__bin.1	k141_1894	6249	No terminal repeats	0.9946	NA	NA
