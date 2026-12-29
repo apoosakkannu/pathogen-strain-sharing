@@ -63,5 +63,5 @@ ax.set_ylim(0,1.0);ax.set_yticks([]);ax.set_xticks([]);ax.spines["polar"].set_vi
 ax.set_theta_zero_location("N");ax.set_theta_direction(-1)
 L=[Patch(color=GC[g],label=GL[g]) for g in GC]+[Patch(color="#222",label="Target species (labelled)"),Patch(color="#e3e3e3",label="Other species"),Line2D([],[],marker="v",ls="",color="k",ms=3.5,label="Genome from the Nissle study"),Line2D([],[],marker="o",ls="",mfc="none",mec="k",ms=4,label="Match in another host group\nat 99.5% ANI or higher")]
 fig.legend(handles=L,loc="center left",bbox_to_anchor=(.72,.5),frameon=False,fontsize=6.8)
-for e in("png","pdf"):fig.savefig(f"{OUT}/Fig3_tree_all.{e}",dpi=300)
+for e in("png","pdf"):fig.savefig(f"{OUT}/Fig3.{e}",dpi=300)
 print(n,len(pts))

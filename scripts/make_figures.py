@@ -108,7 +108,7 @@ ax.set_xlim(-6, 10); ax.set_ylim(6.2, -2.0); ax.axis("off")
 ax.legend(handles=[Patch(color=GC[g], label=GL[g]) for g in G], frameon=False, fontsize=6.2, loc="upper left", bbox_to_anchor=(0.0, 1.13), ncol=3, columnspacing=1.2, labelspacing=.25, handlelength=1.2)
 ax.text(5.0, 5.55, "Number = genes found; + = found; \u2013 = not found", ha="center", fontsize=6.2, color=GREY)
 ax.text(5.0, 5.95, "A third turkey genome (SRR25052189) also matched the Pittsburgh genome at 99.87% ANI and is not shown.", ha="center", fontsize=5.8, color=GREY)
-save(fig, "Fig3")
+save(fig, "Fig4")
 
 # ---------- Fig 4
 s7 = rd("S07_best_public_hit"); s7 = s7[s7.study != NISSLE].copy()
@@ -140,7 +140,7 @@ for k, c in zip(co, CC):
     left += c2[k].values
 b.set_yticks(range(3)); b.set_yticklabels([f"{GL[g]}\n(n = {int(c2.loc[g].sum())})" for g in G]); b.invert_yaxis()
 b.set_xlabel("Genomes with a match at 99.9% or more"); b.legend(title="Source of the public genome", frameon=False, fontsize=6.2, title_fontsize=6.4, loc="upper center", bbox_to_anchor=(.5, -.28), ncol=3); lab(b, "b")
-save(fig, "Fig4")
+save(fig, "Fig5")
 
 # ---------- Fig 5
 s8 = rd("S08_resistance_per_genome"); s8["distinct_genes"] = pd.to_numeric(s8.distinct_genes, errors="coerce"); s8 = s8.dropna(subset=["distinct_genes"])
@@ -171,7 +171,7 @@ for i, (sp, row) in enumerate(c11.iterrows()):
     if row.sum() < 15: b.text(row.sum() + 3, i, f"{int(row.iloc[0])} same, {int(row.iloc[1])} different", va="center", fontsize=6)
 b.set_yticks(range(len(c11))); b.set_yticklabels([ital(x) for x in c11.index]); b.invert_yaxis(); b.set_xlim(0, 200)
 b.set_xlabel("Gene variants present in more than one host group"); b.legend(frameon=False, fontsize=6.2, loc="lower right"); lab(b, "b")
-save(fig, "Fig5")
+save(fig, "Fig6")
 
 # ---------- Fig 6
 from matplotlib.colors import LinearSegmentedColormap
@@ -195,5 +195,5 @@ for sp_ in ["left", "bottom", "top"]: ax.spines[sp_].set_visible(False)
 ax.tick_params(length=0)
 cb = fig.colorbar(matplotlib.cm.ScalarMappable(norm=matplotlib.colors.Normalize(0, 100), cmap=cm), ax=ax, orientation="horizontal", fraction=.045, pad=.04, aspect=30)
 cb.set_label("Share of hits on plasmid contigs (%); cell text = plasmid hits / all hits", fontsize=6.4); cb.ax.tick_params(labelsize=6)
-save(fig, "Fig6")
+save(fig, "Fig7")
 print("done")

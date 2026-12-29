@@ -70,5 +70,5 @@ fig.text(.33,.025,f"E. coli ({n2} genomes)",ha="center",fontsize=7,style="italic
 L=[Patch(color=GC[g],label=GL[g]) for g in GC]
 L+=[Line2D([],[],marker="v",ls="",color="k",ms=3.5,label="Genome from the Nissle study"),Line2D([],[],marker="o",ls="",mfc="none",mec="k",ms=4,label="Genome with a match in another host\ngroup at 99.5% ANI or higher")]
 fig.legend(handles=L,loc="center left",bbox_to_anchor=(.66,.75),frameon=False,fontsize=6.8)
-for ext in("png","pdf"):fig.savefig(f"{OUT}/Fig3_tree.{ext}",dpi=300)
+for ext in("png","pdf"):fig.savefig(f"{OUT}/FigS1_target_species_trees.{ext}",dpi=300)
 print(n1,p1,n2,p2)
