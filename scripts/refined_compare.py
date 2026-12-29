@@ -100,4 +100,4 @@ with open(os.path.join(D, 'cross_pairs_995_nodog.tsv'), 'w') as o:
     o.write('species\tANI\tAF_max\trun1\tgroup1\tstudy1\tcountry1\trun2\tgroup2\tstudy2\tcountry2\n')
     for r in sorted(pairs_out, key=lambda r: (r[0], -r[1])):
         o.write('\t'.join(str(v) for v in r) + '\n')
-print('written', os.path.join(D, 'cross_pairs_995_nodog.tsv'), len(pairs_out), 'pairs')
+print('written', os.path.join(D, 'cross_pairs_995_nodog.tsv'), len(pairs_out), 'pairs', file=__import__('sys').stderr)
