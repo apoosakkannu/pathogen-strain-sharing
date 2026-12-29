@@ -4,7 +4,7 @@ cd /scratch/project_2023029/pathogen-sharing || exit 1
 M=manuscript
 mkdir -p $M/text $M/figures $M/tables $M/data $M/scripts $M/references
 cp -u supp_tables/*.tsv supp_tables/*.xlsx $M/tables/ 2>/dev/null
-for f in refined_taxa.tsv refined_targets.tsv setting_summary.tsv study_setting.tsv \
+for f in refined_taxa.tsv refined_targets.tsv management_category_summary.tsv study_management_category.tsv \
          ena_count/scale_list_us.tsv refine_all_runs.txt \
          refined_compare/std/summary.tsv refined_genes/shared_alleles.tsv \
          refined_genes/context_summary.tsv refined_genes/context_baseline.tsv \
@@ -12,7 +12,7 @@ for f in refined_taxa.tsv refined_targets.tsv setting_summary.tsv study_setting.
   [ -f "$f" ] && cp -u "$f" $M/data/
 done
 for f in refined_taxa.py refined_compare.py refined_compare.sbatch refined_genes.py refined_genes.sbatch \
-         refined_context.py refined_plasmid.py refined_plasmid.sbatch setting_compare.py \
+         refined_context.py refined_plasmid.py refined_plasmid.sbatch management_category_compare.py \
          refs_select.py refs_biosample.py refs_get_genomes.sh refs_ani.py refs_ani.sbatch \
          build_tables.py make_ms_folder.sh refine_all.sbatch refine_pk.sbatch; do
   [ -f "$f" ] && cp -u "$f" $M/scripts/

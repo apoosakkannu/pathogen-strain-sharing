@@ -26,19 +26,19 @@ W = 6.7  # 170 mm
 
 # ---------- Fig 1
 s1, s3, s2 = rd("S01_runs"), rd("S03_studies"), rd("S02_genomes")
-m = s1.merge(s3[["study", "setting"]], on="study", how="left")
-SETN = {"human": "Human", "unknown": "Human, setting unknown", "free_living": "Free-living", "managed": "Managed",
+m = s1.merge(s3[["study", "management_category"]], on="study", how="left")
+SETN = {"human": "Human", "unknown": "Human, category unknown", "free_living": "Free-living", "managed": "Managed",
         "managed_or_unclear": "Managed or unclear", "laboratory": "Laboratory", "domestic_experimental": "Experimental",
         "domestic_pet_or_farm": "Pet or farm", "domestic_unclear": "Unclear"}
 rows = []
 for g in G:
-    d = m[m.group == g].groupby("setting").agg(runs=("run", "count"), st=("study", "nunique")).sort_values("runs", ascending=False)
+    d = m[m.group == g].groupby("management_category").agg(runs=("run", "count"), st=("study", "nunique")).sort_values("runs", ascending=False)
     for s, r in d.iterrows(): rows.append((g, SETN.get(s, s), r.runs, r.st))
 fig, (a, b) = plt.subplots(1, 2, figsize=(W, 3.1), gridspec_kw={"width_ratios": [1.15, 1], "wspace": .75})
 y = 0; yt = []; yl = []
 for g in G:
     for gg, s, n, st in [r for r in rows if r[0] == g]:
-        if g == "domestic" and s == "Human": s = "Human setting (mixed study)"
+        if g == "domestic" and s == "Human": s = "Human (mixed study)"
         a.barh(y, n, color=GC[g], height=.62); a.text(n + 4, y, f"{int(n)} runs, {int(st)} stud{'y' if st==1 else 'ies'}", va="center", fontsize=6.5)
         yt.append(y); yl.append(s); y += 1
     y += .6
@@ -159,8 +159,8 @@ for r_, sp in enumerate(sp5):
     if r_ < len(sp5) - 1: a.set_xticks([])
 axl[-1].set_xlabel("Resistance genes per genome (black bar = mean)"); lab(axl[0], "a")
 b = fig.add_subplot(gs[:, 1])
-s11 = rd("S11_same_surroundings"); s11["same"] = np.where(s11.same_neighbourhood > 0, "Same surroundings", "Different surroundings")
-c11 = s11.groupby(["species", "same"]).size().unstack(fill_value=0).reindex(columns=["Same surroundings", "Different surroundings"], fill_value=0)
+s11 = rd("S11_same_surroundings"); s11["same"] = np.where(s11.same_neighbourhood > 0, "Same genomic context", "Different genomic context")
+c11 = s11.groupby(["species", "same"]).size().unstack(fill_value=0).reindex(columns=["Same genomic context", "Different genomic context"], fill_value=0)
 c11 = c11.loc[c11.sum(axis=1).sort_values(ascending=False).index]; left = np.zeros(len(c11))
 for k, c in zip(c11.columns, ["#6a4ce2", "#cfc6f5"]):
     b.barh(range(len(c11)), c11[k], left=left, color=c, height=.5, edgecolor="white", linewidth=.8, label=k)

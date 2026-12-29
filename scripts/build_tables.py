@@ -37,12 +37,12 @@ if tx:
         except ValueError: return ""
     h=list(tx[0].keys())+["used_as_target"]; sheets.append(wr("S02_genomes",h,[list(r.values())+[_ok(r)] for r in tx if r["run"] in usruns]))
 else: print("MISSING refined_taxa.tsv")
-st=rd("study_setting.tsv")
+st=rd("study_management_category.tsv")
 if st and us:
     n=collections.Counter(r["study"] for r in us); g={r["study"]:r["group"] for r in us}
     titles={r["study"]:r["title"] for r in (rd("study_titles.tsv") or [])}
-    sheets.append(wr("S03_studies",["study","setting","host_group","runs","title"],[[r["study"],r["setting"],g.get(r["study"],""),n.get(r["study"],0),titles.get(r["study"],"")] for r in st]))
-for nm,src in [("S04_pairs_by_species","refined_compare/std/summary.tsv"),("S05_pairs_by_setting","setting_summary.tsv")]:
+    sheets.append(wr("S03_studies",["study","management_category","host_group","runs","title"],[[r["study"],r["management_category"],g.get(r["study"],""),n.get(r["study"],0),titles.get(r["study"],"")] for r in st]))
+for nm,src in [("S04_pairs_by_species","refined_compare/std/summary.tsv"),("S05_pairs_by_management_category","management_category_summary.tsv")]:
     c=copy(nm,src); 
     if c: sheets.append(c)
 # S06 closest pairs: pair file + marker genes of the five genomes

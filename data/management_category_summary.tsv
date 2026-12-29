@@ -1,14 +1,14 @@
-species	variant	setting_pair	min_ANI	pairs_diff_study
-Campylobacter	all	genomes_per_setting		domestic_pet_or_farm=2 managed_or_unclear=3
-Campylobacter	no_CF_infant_study	genomes_per_setting		domestic_pet_or_farm=2 managed_or_unclear=3
+species	variant	management_category_pair	min_ANI	pairs_diff_study
+Campylobacter	all	genomes_per_management_category		domestic_pet_or_farm=2 managed_or_unclear=3
+Campylobacter	no_CF_infant_study	genomes_per_management_category		domestic_pet_or_farm=2 managed_or_unclear=3
 Cdifficile	all	domestic_experimental_vs_human	99.0	24
 Cdifficile	all	domestic_experimental_vs_human	99.5	8
-Cdifficile	all	genomes_per_setting		domestic_experimental=3 human=11
+Cdifficile	all	genomes_per_management_category		domestic_experimental=3 human=11
 Cdifficile	no_CF_infant_study	domestic_experimental_vs_human	99.0	3
-Cdifficile	no_CF_infant_study	genomes_per_setting		domestic_experimental=3 human=3
+Cdifficile	no_CF_infant_study	genomes_per_management_category		domestic_experimental=3 human=3
 Cperfringens	all	domestic_experimental_vs_human	99.0	53
-Cperfringens	all	genomes_per_setting		domestic_experimental=14 domestic_pet_or_farm=10 free_living=6 human=31 managed=5 managed_or_unclear=1
-Cperfringens	no_CF_infant_study	genomes_per_setting		domestic_experimental=14 domestic_pet_or_farm=10 free_living=6 human=2 managed=5 managed_or_unclear=1
+Cperfringens	all	genomes_per_management_category		domestic_experimental=14 domestic_pet_or_farm=10 free_living=6 human=31 managed=5 managed_or_unclear=1
+Cperfringens	no_CF_infant_study	genomes_per_management_category		domestic_experimental=14 domestic_pet_or_farm=10 free_living=6 human=2 managed=5 managed_or_unclear=1
 Ecoli	all	domestic_experimental_vs_domestic_pet_or_farm	99.0	14
 Ecoli	all	domestic_experimental_vs_domestic_unclear	99.0	10
 Ecoli	all	domestic_experimental_vs_human	99.0	151
@@ -37,7 +37,7 @@ Ecoli	all	human_vs_managed	99.5	13
 Ecoli	all	human_vs_managed_or_unclear	99.0	158
 Ecoli	all	human_vs_managed_or_unclear	99.5	1
 Ecoli	all	managed_vs_managed_or_unclear	99.0	33
-Ecoli	all	genomes_per_setting		domestic_experimental=22 domestic_pet_or_farm=7 domestic_unclear=4 free_living=4 human=180 managed=16 managed_or_unclear=7
+Ecoli	all	genomes_per_management_category		domestic_experimental=22 domestic_pet_or_farm=7 domestic_unclear=4 free_living=4 human=180 managed=16 managed_or_unclear=7
 Ecoli	no_CF_infant_study	domestic_experimental_vs_domestic_pet_or_farm	99.0	14
 Ecoli	no_CF_infant_study	domestic_experimental_vs_domestic_unclear	99.0	10
 Ecoli	no_CF_infant_study	domestic_experimental_vs_human	99.0	133
@@ -66,16 +66,16 @@ Ecoli	no_CF_infant_study	human_vs_managed	99.5	8
 Ecoli	no_CF_infant_study	human_vs_managed_or_unclear	99.0	115
 Ecoli	no_CF_infant_study	human_vs_managed_or_unclear	99.5	1
 Ecoli	no_CF_infant_study	managed_vs_managed_or_unclear	99.0	33
-Ecoli	no_CF_infant_study	genomes_per_setting		domestic_experimental=22 domestic_pet_or_farm=7 domestic_unclear=4 free_living=4 human=95 managed=16 managed_or_unclear=7
-Efaecium	all	genomes_per_setting		human=27
-Efaecium	no_CF_infant_study	genomes_per_setting		human=12
+Ecoli	no_CF_infant_study	genomes_per_management_category		domestic_experimental=22 domestic_pet_or_farm=7 domestic_unclear=4 free_living=4 human=95 managed=16 managed_or_unclear=7
+Efaecium	all	genomes_per_management_category		human=27
+Efaecium	no_CF_infant_study	genomes_per_management_category		human=12
 Kpneumoniae	all	domestic_unclear_vs_free_living	99.0	5
 Kpneumoniae	all	domestic_unclear_vs_human	99.0	29
 Kpneumoniae	all	free_living_vs_human	99.0	131
-Kpneumoniae	all	genomes_per_setting		domestic_unclear=1 free_living=5 human=29
+Kpneumoniae	all	genomes_per_management_category		domestic_unclear=1 free_living=5 human=29
 Kpneumoniae	no_CF_infant_study	domestic_unclear_vs_free_living	99.0	5
 Kpneumoniae	no_CF_infant_study	domestic_unclear_vs_human	99.0	20
 Kpneumoniae	no_CF_infant_study	free_living_vs_human	99.0	94
-Kpneumoniae	no_CF_infant_study	genomes_per_setting		domestic_unclear=1 free_living=5 human=20
-Saureus	all	genomes_per_setting		human=5
-Saureus	no_CF_infant_study	genomes_per_setting		
+Kpneumoniae	no_CF_infant_study	genomes_per_management_category		domestic_unclear=1 free_living=5 human=20
+Saureus	all	genomes_per_management_category		human=5
+Saureus	no_CF_infant_study	genomes_per_management_category		

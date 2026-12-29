@@ -20,13 +20,13 @@ Status: manuscript in preparation. Archive: https://doi.org/10.5281/zenodo.25770
 2. Assemble each run (MEGAHIT), map reads (Bowtie2), bin (MetaBAT2, MaxBin2, CONCOCT), refine (metaWRAP), check quality (CheckM2). Genomes are kept at 90% completeness and 5% contamination.
 3. Label bins (Kraken2); keep bins where one target species covers at least 50% of the bin.
 4. Compare genomes with skani (ANI of 99.9%, 99.5% and 99.0%; aligned fraction at least 50%), for the target species and for all refined genomes, and search public genomes.
-5. Find shared gene variants with the same surroundings (10 kb window) and check plasmid contigs (geNomad).
+5. Find shared gene variants with the same genomic context (10 kb window) and check plasmid contigs (geNomad).
 6. Build tables (`build_tables.py`) and figures (`run_figures.sh`).
 
 ## Figures
 | File | Content |
 | --- | --- |
-| `Fig1` | Runs and studies by host group and setting; genomes per target species |
+| `Fig1` | Runs and studies by host group and management category; genomes per target species |
 | `Fig2` | Tree of all 6,437 refined genomes (ANI distance within species) |
 | `Fig2_gtdb_tree` (folder `figures_gt`) | Supplementary Fig. S2: marker-gene tree of 6,426 bacterial genomes (GTDB-Tk and FastTree; the 11 archaeal genomes are not in it). Needs `gt_tree/infer/pathogen.unrooted.tree`, made with `scripts/gt_tree.sbatch` and `scripts/gt_infer.sbatch` |
 | `Fig3` | Near-identical genome pairs within and between host groups |
