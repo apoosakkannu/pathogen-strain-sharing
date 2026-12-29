@@ -28,7 +28,7 @@ Status: manuscript in preparation. Citation and archive DOI: to be added.
 | --- | --- |
 | `Fig1` | Runs and studies by host group and setting; genomes per target species |
 | `Fig2` | Tree of all 6,437 refined genomes (ANI distance within species) |
-| `Fig2_gtdb_tree` (folder `figures_gt`) | Supplementary Fig. S2: marker-gene tree of 6,426 bacterial genomes (GTDB-Tk and FastTree; the 11 archaeal genomes are not in it). Needs `gt_tree/infer/pathogen.unrooted.tree`, made with `gt_tree.sbatch` and `gt_infer.sbatch` |
+| `Fig2_gtdb_tree` (folder `figures_gt`) | Supplementary Fig. S2: marker-gene tree of 6,426 bacterial genomes (GTDB-Tk and FastTree; the 11 archaeal genomes are not in it). Needs `gt_tree/infer/pathogen.unrooted.tree`, made with `scripts/gt_tree.sbatch` and `scripts/gt_infer.sbatch` |
 | `Fig3` | Near-identical genome pairs within and between host groups |
 | `Fig4` | The closest pairs between host groups, with pathotype marker genes |
 | `Fig5` | Matches to public complete genomes |
