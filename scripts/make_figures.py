@@ -27,8 +27,8 @@ W = 6.7  # 170 mm
 # ---------- Fig 1
 s1, s3, s2 = rd("S01_runs"), rd("S03_studies"), rd("S02_genomes")
 m = s1.merge(s3[["study", "management_category"]], on="study", how="left")
-SETN = {"human": "Human", "unknown": "Human, category unknown", "free_living": "Free-living", "managed": "Managed",
-        "managed_or_unclear": "Managed or unclear", "laboratory": "Laboratory", "domestic_experimental": "Experimental",
+SETN = {"human": "Human", "unknown": "Unclear", "free_living": "Free-living", "managed": "Managed",
+        "managed_or_unclear": "Unclear", "laboratory": "Laboratory", "domestic_experimental": "Experimental",
         "domestic_pet_or_farm": "Pet or farm", "domestic_unclear": "Unclear"}
 rows = []
 for g in G:
