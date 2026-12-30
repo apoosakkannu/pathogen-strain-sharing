@@ -4,7 +4,7 @@
 Run on Roihu, inside the repository folder:
     ../figenv/bin/python -I scripts/make_supplementary.py supplementary
 
-Reads  tables/S*.tsv, figures/FigS1_target_species_trees.png, figures_gt/Fig2_gtdb_tree.png
+Reads  tables/S*.tsv
 Writes <outdir>/Supplementary_Tables.xlsx and <outdir>/Supplementary_Figures_and_Tables.pdf
 Needs openpyxl, reportlab and Pillow.
 """
@@ -152,10 +152,6 @@ def fig(png, c):
     el.append(PageBreak())
 
 
-fig(os.path.join(R, "figures", "FigS1_target_species_trees.png"),
-    "<b>Supplementary Figure S1. Trees of the pathogen species.</b> (a) ANI-based tree of the 405 metagenome-derived genomes of seven pathogen species. (b) ANI-based tree of the 247 <i>E. coli</i> genomes. Rings and marks are as in Fig. 2.")
-fig(os.path.join(R, "figures_gt", "Fig2_gtdb_tree.png"),
-    "<b>Supplementary Figure S2. Marker-gene tree.</b> Tree of the 6,426 bacterial metagenome-derived genomes built from conserved marker genes (GTDB-Tk, FastTree), drawn without branch lengths. (a) All genomes. (b) The 406 metagenome-derived genomes of the eight pathogen species. The outer ring shows the host group. The inner ring marks the pathogen species. Triangles mark genomes from the <i>E. coli</i> Nissle 1917 study. Open circles mark genomes with a match in another host group at 99.5% ANI or more. Eleven archaeal genomes are not shown.")
 for k in ["S4", "S6c", "S6e"]:
     t = [x for x in T if x[0] == k][0]
     el.append(Paragraph(f"<b>Supplementary Table {k}.</b> {t[2]}", cap))
