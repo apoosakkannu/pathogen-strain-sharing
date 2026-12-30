@@ -71,6 +71,23 @@ h5 = rows["S5"][0].index("management_category_pair")
 last = len(rows["S5"][0]) - 1
 rows["S5"] = [rows["S5"][0]] + [[cat_counts(v) if (j == last and r[h5] == "genomes_per_management_category") else (cat_pair(v) if j == h5 else v) for j, v in enumerate(r)] for r in rows["S5"][1:]]
 
+# Readable host group, source class and column labels for the workbook (tables/ keeps the codes the figure scripts read)
+GROUP = {"human": "human", "domestic": "domestic animal", "wild_or_zoo": "wild or zoo animal",
+         "domestic_NISSLE_CONTROL": "domestic animal (Nissle 1917 study)"}
+CLASS = {"human_clinical": "human clinical", "human_stool": "human stool", "human_unspecified": "human unspecified",
+         "ANY": "any", "no_hit": "no hit"}
+HEADERS = {"S2": {"target": "pathogen_species", "used_as_target": "used_as_pathogen_species"}}
+for k in rows:
+    hdr = rows[k][0]
+    for j, c in enumerate(hdr):
+        if c in ("group", "group1", "group2", "host_group"):
+            rows[k][1:] = [r[:j] + [GROUP.get(r[j], r[j])] + r[j + 1:] for r in rows[k][1:]]
+        elif c == "groups":
+            rows[k][1:] = [r[:j] + [" + ".join(GROUP.get(g, g) for g in r[j].split("+"))] + r[j + 1:] for r in rows[k][1:]]
+        elif c == "ref_class":
+            rows[k][1:] = [r[:j] + [CLASS.get(r[j], r[j])] + r[j + 1:] for r in rows[k][1:]]
+    rows[k][0] = [HEADERS.get(k, {}).get(c, c) for c in hdr]
+
 
 def num(x):
     try:
