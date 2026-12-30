@@ -40,6 +40,8 @@ Terms: metagenome-derived genomes are the 6,437 genomes recovered from the 533 m
 | `Fig7` | Plasmid location of resistance genes |
 | `FigS1_target_species_trees` | Supplementary Fig. S1: trees of the pathogen species, and of *E. coli* alone (the file name keeps the earlier term) |
 
+In the short communication, Figures 1, 2 and 3 are `Fig3`, `Fig4` and `Fig5`.
+
 ## Reproduce the tables and figures
 Tables: `python3 -I scripts/build_tables.py` (run in the study folder on Roihu).
 Figures need Python with matplotlib, scipy, numpy and pandas (and biopython for the marker-gene tree). The supplementary files also need openpyxl and reportlab (reportlab below version 5 on Python 3.9). On Roihu:
