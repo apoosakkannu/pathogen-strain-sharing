@@ -5,7 +5,7 @@ Code, result tables and figures for a study of whether near-identical genomes of
 host group. The analysis uses 533 public US gut metagenome runs from 47 studies. Author: Anbu Poosakkannu
 (University of Helsinki, Department of Microbiology; Resistomap Oy).
 
-Status: manuscript in preparation. Archive: https://doi.org/10.5281/zenodo.25770027
+Status: manuscript in preparation. Archive: https://doi.org/10.5281/zenodo.25788031
 
 Terms: metagenome-derived genomes are the 6,437 genomes recovered from the 533 metagenomes; public complete genomes are the 15,535 NCBI RefSeq complete genomes of the eight pathogen species used as references.
 
