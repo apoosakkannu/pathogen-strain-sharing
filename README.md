@@ -22,7 +22,7 @@ Terms: metagenome-derived genomes are the 6,437 genomes recovered from the 533 m
 1. Select runs: Illumina paired reads, at least 2 million read pairs, host assigned to human, domestic animal or wild or zoo.
 2. Assemble each run (MEGAHIT), map reads (Bowtie2), bin (MetaBAT2, MaxBin2, CONCOCT), refine (metaWRAP), check quality (CheckM2). Bins with at least 90% completeness and at most 5% contamination are the metagenome-derived genomes.
 3. Label bins (Kraken2); keep bins where one pathogen species covers at least 50% of the bin.
-4. Compare the metagenome-derived genomes with skani (ANI of 99.9%, 99.5% and 99.0%; aligned fraction at least 50%), for the pathogen species and for all genomes, and search the public complete genomes.
+4. Compare the metagenome-derived genomes with skani (ANI of 99.9%, 99.5% and 99.0%; aligned fraction at least 50%), for the pathogen species and for all genomes, and search the public complete genomes. Each public complete genome gets a source class from the host and isolation source text of its BioSample record (`refs_biosample.py`; `refs_reclassify.py` reapplies the rules to the saved text). Without a host entry, a genome is called human only when its source text names a human.
 5. Find shared gene variants with the same genomic context (10 kb window) and check plasmid contigs (geNomad).
 6. Build tables (`build_tables.py`) and figures (`run_figures.sh`).
 7. Build the supplementary workbook and PDF (`make_supplementary.py`).

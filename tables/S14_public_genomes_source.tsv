@@ -1,6 +1,6 @@
 accession	species	isolate	biosample	host	isolation_source	class
 GCF_000954195.1	Campylobacter	na	SAMN03381357	Homo sapiens	feces	human_stool
-GCF_001417635.1	Campylobacter	na	SAMN04202590		beef liver	human_clinical
+GCF_001417635.1	Campylobacter	na	SAMN04202590		beef liver	unknown
 GCF_001483845.1	Campylobacter	na	SAMN04271271		organic chicken farm	animal
 GCF_001639125.1	Campylobacter	na	SAMN04883459		retail chicken	food
 GCF_001717605.1	Campylobacter	na	SAMN05544801		Housefly	unknown
@@ -30,10 +30,10 @@ GCF_014906165.1	Campylobacter	na	SAMN08031525	turkey	meat	food
 GCF_014906185.1	Campylobacter	na	SAMN08031447	turkey	meat	food
 GCF_014906205.1	Campylobacter	na	SAMN08031524	turkey	meat	food
 GCF_016127675.1	Campylobacter	na	SAMN16357197	missing	missing	unknown
-GCF_018176575.1	Campylobacter	na	SAMN17379471		anal swab	human_clinical
-GCF_018176655.1	Campylobacter	na	SAMN17379499		anal swab	human_clinical
-GCF_018176875.1	Campylobacter	na	SAMN17379417		anal swab	human_clinical
-GCF_018176975.1	Campylobacter	na	SAMN17379418		anal swab	human_clinical
+GCF_018176575.1	Campylobacter	na	SAMN17379471		anal swab	unknown
+GCF_018176655.1	Campylobacter	na	SAMN17379499		anal swab	unknown
+GCF_018176875.1	Campylobacter	na	SAMN17379417		anal swab	unknown
+GCF_018176975.1	Campylobacter	na	SAMN17379418		anal swab	unknown
 GCF_018885145.1	Campylobacter	na	SAMN15156909	Homo sapiens	stool	human_stool
 GCF_018885165.1	Campylobacter	na	SAMN15156961	Homo sapiens	stool	human_stool
 GCF_018885185.1	Campylobacter	na	SAMN15156968	Homo sapiens	stool	human_stool
@@ -83,7 +83,7 @@ GCF_050217725.1	Campylobacter	na	SAMN48155941	duck	commercial/breeding farm	anim
 GCF_052934865.1	Campylobacter	na	SAMN51834363	Chicken	feces	animal
 GCF_055284935.1	Campylobacter	na	SAMN55307855	chicken	feces	animal
 GCF_059769185.1	Campylobacter	na	SAMN52665850		chicken meat	food
-GCF_059769205.1	Campylobacter	na	SAMN52665849		environmental swabs	human_clinical
+GCF_059769205.1	Campylobacter	na	SAMN52665849		environmental swabs	environment
 GCF_912579715.1	Campylobacter	2	SAMEA8911316	Gallus gallus		animal
 GCF_949361555.1	Campylobacter	pure strain	SAMEA112702328	not provided	not provided	unknown
 GCF_963575785.1	Campylobacter	Reference	SAMEA114565971			unknown
@@ -209,7 +209,7 @@ GCF_012225685.1	Campylobacter	na	SAMN14072379		broiler chicken	animal
 GCF_013177475.1	Campylobacter	na	SAMN14944012		feces	unknown
 GCF_013389555.1	Campylobacter	na	SAMN15351903	Gallus gallus	cecal contents of broiler chicken	animal
 GCF_013389575.1	Campylobacter	na	SAMN15351901	Gallus gallus	cecal contents of broiler chicken	animal
-GCF_014082005.1	Campylobacter	na	SAMN15664427		cloacal swab	human_clinical
+GCF_014082005.1	Campylobacter	na	SAMN15664427		cloacal swab	unknown
 GCF_014151305.1	Campylobacter	na	SAMN15690939	Chicken	cloacal swab	animal
 GCF_014151465.1	Campylobacter	na	SAMN15690933	Chicken	cloacal swab	animal
 GCF_014151665.1	Campylobacter	na	SAMN15690932	Chicken	cloacal swab	animal
@@ -239,7 +239,7 @@ GCF_017356905.1	Campylobacter	na	SAMN15004785	Homo sapiens	not collected	human_u
 GCF_017356945.1	Campylobacter	na	SAMN15004774	Homo sapiens	not collected	human_unspecified
 GCF_017356965.1	Campylobacter	na	SAMN15004784	Homo sapiens	not collected	human_unspecified
 GCF_017357025.1	Campylobacter	na	SAMN15004778	Homo sapiens	not collected	human_unspecified
-GCF_018176755.1	Campylobacter	na	SAMN17379544		anal swab	human_clinical
+GCF_018176755.1	Campylobacter	na	SAMN17379544		anal swab	unknown
 GCF_018885125.1	Campylobacter	na	SAMN15156770	Homo sapiens	stool	human_stool
 GCF_018885205.1	Campylobacter	na	SAMN15156890	Homo sapiens	stool	human_stool
 GCF_018885225.1	Campylobacter	na	SAMN15156789	Homo sapiens	stool	human_stool
@@ -440,20 +440,20 @@ GCF_040529075.1	Campylobacter	na	SAMN40026586	Homo sapiens	blood	human_clinical
 GCF_044336195.1	Campylobacter	na	SAMN44451558		Calf liver	animal
 GCF_044336215.1	Campylobacter	na	SAMN44451549		Calf liver	animal
 GCF_044336225.1	Campylobacter	na	SAMN44451561		Chicken drumsticks	animal
-GCF_044336235.1	Campylobacter	na	SAMN44451560		Beef liver	human_clinical
+GCF_044336235.1	Campylobacter	na	SAMN44451560		Beef liver	unknown
 GCF_044336295.1	Campylobacter	na	SAMN44451556		Calf liver	animal
-GCF_044336325.1	Campylobacter	na	SAMN44451559		Beef liver	human_clinical
+GCF_044336325.1	Campylobacter	na	SAMN44451559		Beef liver	unknown
 GCF_044336335.1	Campylobacter	na	SAMN44451555		Calf liver	animal
-GCF_044336375.1	Campylobacter	na	SAMN44451557		Beef liver	human_clinical
+GCF_044336375.1	Campylobacter	na	SAMN44451557		Beef liver	unknown
 GCF_044336415.1	Campylobacter	na	SAMN44451552		chicken breast	food
-GCF_044336425.1	Campylobacter	na	SAMN44451550		Beef liver	human_clinical
+GCF_044336425.1	Campylobacter	na	SAMN44451550		Beef liver	unknown
 GCF_044336435.1	Campylobacter	na	SAMN44451554		Chicken wings	animal
 GCF_044336455.1	Campylobacter	na	SAMN44451543		Chicken drumsticks	animal
 GCF_044336465.1	Campylobacter	na	SAMN44451553		Chicken thighs	animal
 GCF_044336475.1	Campylobacter	na	SAMN44451541		Chicken thighs	animal
 GCF_044336485.1	Campylobacter	na	SAMN44451542		Chicken wings	animal
-GCF_044336575.1	Campylobacter	na	SAMN44451551		Veal liver	human_clinical
-GCF_044336585.1	Campylobacter	na	SAMN44451548		Beef liver	human_clinical
+GCF_044336575.1	Campylobacter	na	SAMN44451551		Veal liver	unknown
+GCF_044336585.1	Campylobacter	na	SAMN44451548		Beef liver	unknown
 GCF_044336605.1	Campylobacter	na	SAMN44451545		Chicken liver	animal
 GCF_044336615.1	Campylobacter	na	SAMN44451540		Chicken wings	animal
 GCF_044336635.1	Campylobacter	na	SAMN44451546		Chicken liver	animal
@@ -560,7 +560,7 @@ GCF_000599645.1	Ecoli	na	SAMN02666695			unknown
 GCF_000599665.1	Ecoli	na	SAMN02666696			unknown
 GCF_000599685.1	Ecoli	na	SAMN02666697			unknown
 GCF_000599705.1	Ecoli	na	SAMN02666698			unknown
-GCF_000784925.1	Ecoli	na	SAMN02709589		rectal swab	human_clinical
+GCF_000784925.1	Ecoli	na	SAMN02709589		rectal swab	unknown
 GCF_000801165.1	Ecoli	na	SAMN03264844		Cow feces	animal
 GCF_000801185.2	Ecoli	na	SAMN03262652		human stool	human_stool
 GCF_000814145.2	Ecoli	na	SAMN03263950	Homo sapiens	excreted bodily substance	human_unspecified
@@ -1036,7 +1036,7 @@ GCF_003667405.1	Ecoli	na	SAMN10230267		Jin River water W2	environment
 GCF_003667425.1	Ecoli	na	SAMN10230266		Jin River water W5	environment
 GCF_003691425.1	Ecoli	na	SAMN10250173		pig feces	animal
 GCF_003703795.1	Ecoli	na	SAMN10023796	chicken	stool	animal
-GCF_003711005.1	Ecoli	na	SAMN10319568		goose anus swab	human_clinical
+GCF_003711005.1	Ecoli	na	SAMN10319568		goose anus swab	unknown
 GCF_003711045.1	Ecoli	na	SAMN08932733	Homo sapiens		human_unspecified
 GCF_003717595.1	Ecoli	na	SAMN09483841			unknown
 GCF_003790525.1	Ecoli	ECCNB12-2	SAMN07723175		chicken	animal
@@ -1072,7 +1072,7 @@ GCF_003966425.1	Ecoli	na	SAMD00129666	Bos taurus		animal
 GCF_003966445.1	Ecoli	na	SAMD00129667	Bos taurus		animal
 GCF_003966465.1	Ecoli	na	SAMD00129668	Bos taurus		animal
 GCF_003966775.2	Ecoli	na	SAMD00127374			unknown
-GCF_003971215.1	Ecoli	na	SAMN10606937		anus swab	human_clinical
+GCF_003971215.1	Ecoli	na	SAMN10606937		anus swab	unknown
 GCF_003991155.1	Ecoli	na	SAMN09717320	Homo sapiens	blood	human_clinical
 GCF_003999795.1	Ecoli	na	SAMN10623993		missing	unknown
 GCF_004006545.1	Ecoli	na	SAMN10667090		feces	unknown
@@ -1186,7 +1186,7 @@ GCF_007012305.1	Ecoli	na	SAMN11230749	missing	tracheal wash	unknown
 GCF_007632435.1	Ecoli	na	SAMN12330870	Homo sapiens	sputum	human_clinical
 GCF_007833255.1	Ecoli	na	SAMN12389475	Swine	blood from piglet with acute sepsis	animal
 GCF_007833295.1	Ecoli	na	SAMN12389518	Dairy cow	milk from dairy cow with acute mastitis	food
-GCF_007833875.1	Ecoli	na	SAMN11664985	Homo sapiens	urinary	human_unspecified
+GCF_007833875.1	Ecoli	na	SAMN11664985	Homo sapiens	urinary	human_clinical
 GCF_007954215.2	Ecoli	na	SAMN12437586	Homo sapiens	missing	human_unspecified
 GCF_007995175.1	Ecoli	na	SAMN12384979		feces	unknown
 GCF_008033295.1	Ecoli	na	SAMN12395320	missing	missing	unknown
@@ -1428,8 +1428,8 @@ GCF_013390265.1	Ecoli	na	SAMN14840032	Homo sapiens	feces	human_stool
 GCF_013391825.1	Ecoli	na	SAMN15394022	Giant Panda		animal
 GCF_013393825.1	Ecoli	na	SAMN11547014	Migratory bird	feces	animal
 GCF_013394575.1	Ecoli	na	SAMN14823672	Homo sapiens	urine	human_clinical
-GCF_013402855.1	Ecoli	na	SAMN15402835	Homo sapiens	urinary tract	human_unspecified
-GCF_013402895.1	Ecoli	na	SAMN15410927	Homo sapiens	urinary tract	human_unspecified
+GCF_013402855.1	Ecoli	na	SAMN15402835	Homo sapiens	urinary tract	human_clinical
+GCF_013402895.1	Ecoli	na	SAMN15410927	Homo sapiens	urinary tract	human_clinical
 GCF_013423805.1	Ecoli	na	SAMN15500044		missing	unknown
 GCF_013425935.1	Ecoli	na	SAMN15499972		chicken meat	food
 GCF_013425955.1	Ecoli	na	SAMN15502380	Homo sapiens	blood	human_clinical
@@ -1726,7 +1726,7 @@ GCF_018141145.1	Ecoli	na	SAMN15214392	meat duck		animal
 GCF_018141225.1	Ecoli	na	SAMN09939624	Avian		animal
 GCF_018141245.1	Ecoli	na	SAMN09939625	Avian		animal
 GCF_018141265.1	Ecoli	na	SAMN09939627	Avian		animal
-GCF_018199975.1	Ecoli	na	SAMN18818538		urine	human_clinical
+GCF_018199975.1	Ecoli	na	SAMN18818538		urine	unknown
 GCF_018223665.1	Ecoli	na	SAMN18825576		Beef Ribs	unknown
 GCF_018255835.1	Ecoli	na	SAMN18859087		pig feces	animal
 GCF_018279085.1	Ecoli	na	SAMN13563033	chicken	intestinal and liver	animal
@@ -1779,7 +1779,7 @@ GCF_018988385.1	Ecoli	na	SAMN17245958	Bovine		animal
 GCF_019086825.1	Ecoli	na	SAMN19105266	Homo sapiens	rectal swab	human_clinical
 GCF_019091005.1	Ecoli	na	SAMN19769895	Homo sapiens	diarrhea from outbreaks of food poisoning	human_unspecified
 GCF_019192625.2	Ecoli	na	SAMN19820927		cell culture	unknown
-GCF_019211745.1	Ecoli	na	SAMN20035118		urine	human_clinical
+GCF_019211745.1	Ecoli	na	SAMN20035118		urine	unknown
 GCF_019334385.1	Ecoli	na	SAMN20179104		LAB	unknown
 GCF_019334645.1	Ecoli	na	SAMN20286394	Homo sapiens		human_unspecified
 GCF_019334665.1	Ecoli	na	SAMN20286395	Homo sapiens		human_unspecified
@@ -1920,7 +1920,7 @@ GCF_020886575.2	Ecoli	na	SAMD00407183	Homo sapiens		human_unspecified
 GCF_020905655.1	Ecoli	na	SAMN22933588		Gong Dong	unknown
 GCF_020971745.1	Ecoli	na	SAMN22569026	Homo sapiens		human_unspecified
 GCF_020985225.1	Ecoli	na	SAMN23219802	Free-range White-tailed deer	feces	animal
-GCF_021089875.1	Ecoli	na	SAMN23169805		urine	human_clinical
+GCF_021089875.1	Ecoli	na	SAMN23169805		urine	unknown
 GCF_021166015.1	Ecoli	na	SAMN07666419	not applicable	Packaged lettuce	food
 GCF_021228975.1	Ecoli	na	SAMN23798050	Human body fluids		human_unspecified
 GCF_021378315.1	Ecoli	na	SAMN17849355	Homo sapiens	stool	human_stool
@@ -1959,15 +1959,15 @@ GCF_022117655.1	Ecoli	na	SAMN12724283	Cattle	feces	animal
 GCF_022220885.1	Ecoli	na	SAMN18879476	Mus musculus	feces	animal
 GCF_022221385.1	Ecoli	na	SAMN19516076		liquid culture	unknown
 GCF_022349925.1	Ecoli	na	SAMN25898031	Felix catus domesticus	feces	animal
-GCF_022353625.1	Ecoli	na	SAMN13925551		Shatin WWTPs_95 WWTPs influent	unknown
-GCF_022353905.1	Ecoli	na	SAMN13925592		Shek Wu Hui WWTPs_69 WWTPs effluent	unknown
-GCF_022353925.1	Ecoli	na	SAMN13925591		Shek Wu Hui WWTPs_68 WWTPs effluent	unknown
-GCF_022354045.1	Ecoli	na	SAMN13925585		Shek Wu Hui WWTPs_58 WWTPs effluent	unknown
+GCF_022353625.1	Ecoli	na	SAMN13925551		Shatin WWTPs_95 WWTPs influent	environment
+GCF_022353905.1	Ecoli	na	SAMN13925592		Shek Wu Hui WWTPs_69 WWTPs effluent	environment
+GCF_022353925.1	Ecoli	na	SAMN13925591		Shek Wu Hui WWTPs_68 WWTPs effluent	environment
+GCF_022354045.1	Ecoli	na	SAMN13925585		Shek Wu Hui WWTPs_58 WWTPs effluent	environment
 GCF_022368815.1	Ecoli	na	SAMN15437873		Manis javanica	unknown
 GCF_022368895.1	Ecoli	na	SAMN15437880		Manis javanica	unknown
 GCF_022369015.1	Ecoli	na	SAMN15437881		Manis javanica	unknown
 GCF_022369175.1	Ecoli	na	SAMN15438205		Manis javanica	unknown
-GCF_022370515.1	Ecoli	na	SAMN25229634		hospital wastewater	human_clinical
+GCF_022370515.1	Ecoli	na	SAMN25229634		hospital wastewater	environment
 GCF_022376675.1	Ecoli	na	SAMN10904677	Homo sapiens	stool	human_stool
 GCF_022385195.1	Ecoli	TKEC21-17	SAMN26013067		wastewater	environment
 GCF_022385215.1	Ecoli	TKEC21-59	SAMN26012974		wastewater	environment
@@ -2016,9 +2016,9 @@ GCF_022493835.1	Ecoli	na	SAMN04100024	Lesser long-eared bat	feces	animal
 GCF_022493855.1	Ecoli	na	SAMN04100023	Platypus	feces	animal
 GCF_022493875.1	Ecoli	na	SAMN04100022	Short-beaked echidna	feces	animal
 GCF_022493895.1	Ecoli	na	SAMN04100060	Notomys	feces	animal
-GCF_022494075.1	Ecoli	na	SAMN13925558		Stanley WWTPs_29 WWTPs effluent	unknown
-GCF_022494235.1	Ecoli	na	SAMN13925566		Stanley WWTPs_47 WWTPs effluent	unknown
-GCF_022494315.1	Ecoli	na	SAMN13925570		Stanley WWTPs_13 WWTPs influent	unknown
+GCF_022494075.1	Ecoli	na	SAMN13925558		Stanley WWTPs_29 WWTPs effluent	environment
+GCF_022494235.1	Ecoli	na	SAMN13925566		Stanley WWTPs_47 WWTPs effluent	environment
+GCF_022494315.1	Ecoli	na	SAMN13925570		Stanley WWTPs_13 WWTPs influent	environment
 GCF_022494585.1	Ecoli	na	SAMN25236413		river water	environment
 GCF_022494605.1	Ecoli	na	SAMN25236410		river water	environment
 GCF_022494625.1	Ecoli	na	SAMN25236401		river water	environment
@@ -2084,7 +2084,7 @@ GCF_022759845.1	Ecoli	na	SAMN22108718	Homo sapiens	stool	human_stool
 GCF_022759865.1	Ecoli	na	SAMN22108719	Homo sapiens	stool	human_stool
 GCF_022759885.1	Ecoli	na	SAMN22108720	Homo sapiens	stool	human_stool
 GCF_022759905.1	Ecoli	na	SAMN22108716	Homo sapiens	stool	human_stool
-GCF_022760215.1	Ecoli	na	SAMN26856952		cerebrospinal fluid	human_clinical
+GCF_022760215.1	Ecoli	na	SAMN26856952		cerebrospinal fluid	unknown
 GCF_022811545.1	Ecoli	na	SAMN13193118		the tolC deletion strain of the Keio collection	unknown
 GCF_022846215.1	Ecoli	na	SAMD00411241	Homo sapiens		human_unspecified
 GCF_022846235.1	Ecoli	na	SAMD00411242	Homo sapiens		human_unspecified
@@ -2104,7 +2104,7 @@ GCF_023100765.1	Ecoli	na	SAMN27615948	Homo sapiens	urine	human_clinical
 GCF_023167605.1	Ecoli	na	SAMD00231967	Homo sapiens		human_unspecified
 GCF_023169585.1	Ecoli	na	SAMD00178070	Homo sapiens		human_unspecified
 GCF_023170005.1	Ecoli	na	SAMD00441898	Homo sapiens		human_unspecified
-GCF_023205415.1	Ecoli	na	SAMN13925525		WWTPs effluent Shatin WWTPs_1	unknown
+GCF_023205415.1	Ecoli	na	SAMN13925525		WWTPs effluent Shatin WWTPs_1	environment
 GCF_023206595.1	Ecoli	na	SAMN17732895	not applicable		unknown
 GCF_023206615.1	Ecoli	na	SAMN17732897	not applicable		unknown
 GCF_023206635.1	Ecoli	na	SAMN17732898	not applicable	laboratory evolution	unknown
@@ -2136,8 +2136,8 @@ GCF_023546825.1	Ecoli	na	SAMN28215602		water	environment
 GCF_023546845.1	Ecoli	na	SAMN28215601		water	environment
 GCF_023546865.1	Ecoli	na	SAMN28215599		water	environment
 GCF_023546885.1	Ecoli	na	SAMN28215600		water	environment
-GCF_023612415.1	Ecoli	na	SAMN18062623		Outdoors environment of a veterinary clinic	human_clinical
-GCF_023612455.1	Ecoli	na	SAMN18062621		Outdoors environment of a veterinary clinic	human_clinical
+GCF_023612415.1	Ecoli	na	SAMN18062623		Outdoors environment of a veterinary clinic	environment
+GCF_023612455.1	Ecoli	na	SAMN18062621		Outdoors environment of a veterinary clinic	environment
 GCF_023653825.1	Ecoli	na	SAMN21423978		conjugation assay	unknown
 GCF_023653845.1	Ecoli	na	SAMN21553517		conjugation assay	unknown
 GCF_023653865.1	Ecoli	na	SAMN21839405		conjugation assay	unknown
@@ -2435,12 +2435,12 @@ GCF_027925805.1	Ecoli	na	SAMD00562888	Homo sapiens	missing	human_unspecified
 GCF_027925825.1	Ecoli	na	SAMD00562889	Homo sapiens	missing	human_unspecified
 GCF_027925845.1	Ecoli	na	SAMD00562890	Homo sapiens	missing	human_unspecified
 GCF_027943565.1	Ecoli	na	SAMD00164371	Homo sapiens		human_unspecified
-GCF_027944575.1	Ecoli	na	SAMN31988524		ICU staff rectal swab	human_clinical
-GCF_027944595.1	Ecoli	na	SAMN31988518		ICU staff rectal swab	human_clinical
-GCF_027944615.1	Ecoli	na	SAMN31988516		ICU staff rectal swab	human_clinical
-GCF_027944635.1	Ecoli	na	SAMN31988497		ICU staff rectal swab	human_clinical
-GCF_027944655.1	Ecoli	na	SAMN31988496		ICU staff rectal swab	human_clinical
-GCF_027944675.1	Ecoli	na	SAMN31988492		ICU staff rectal swab	human_clinical
+GCF_027944575.1	Ecoli	na	SAMN31988524		ICU staff rectal swab	unknown
+GCF_027944595.1	Ecoli	na	SAMN31988518		ICU staff rectal swab	unknown
+GCF_027944615.1	Ecoli	na	SAMN31988516		ICU staff rectal swab	unknown
+GCF_027944635.1	Ecoli	na	SAMN31988497		ICU staff rectal swab	unknown
+GCF_027944655.1	Ecoli	na	SAMN31988496		ICU staff rectal swab	unknown
+GCF_027944675.1	Ecoli	na	SAMN31988492		ICU staff rectal swab	unknown
 GCF_027944695.1	Ecoli	na	SAMN31988488		ICU patient oral swab	human_clinical
 GCF_027944715.1	Ecoli	na	SAMN31988482		ICU patient rectal swab	human_clinical
 GCF_027944735.1	Ecoli	na	SAMN31988481		ICU patient rectal swab	human_clinical
@@ -2452,7 +2452,7 @@ GCF_027944855.1	Ecoli	na	SAMN31988466		ICU patient rectal swab	human_clinical
 GCF_027944875.1	Ecoli	na	SAMN31988454		ICU patient rectal swab	human_clinical
 GCF_027944895.1	Ecoli	na	SAMN31988450		ICU patient rectal swab	human_clinical
 GCF_027944915.1	Ecoli	na	SAMN31988445		ICU patient rectal swab	human_clinical
-GCF_027944935.1	Ecoli	na	SAMN31988420		sink countertop	unknown
+GCF_027944935.1	Ecoli	na	SAMN31988420		sink countertop	environment
 GCF_027944955.1	Ecoli	na	SAMN31988416		button	unknown
 GCF_027944995.1	Ecoli	na	SAMN31988404		bed curtain	unknown
 GCF_027945015.1	Ecoli	na	SAMN31988400		sink drain	environment
@@ -2460,7 +2460,7 @@ GCF_027945035.1	Ecoli	na	SAMN31988394		sink drain	environment
 GCF_027945055.1	Ecoli	na	SAMN31988385		human clinical specimen	human_clinical
 GCF_027945095.1	Ecoli	na	SAMN32691645	Homo sapiens	feces from healthy subject	human_stool
 GCF_027945175.1	Ecoli	na	SAMN32736966	Homo sapiens	patient	human_clinical
-GCF_027945195.1	Ecoli	na	SAMN32736923		Anal swab	human_clinical
+GCF_027945195.1	Ecoli	na	SAMN32736923		Anal swab	unknown
 GCF_027947615.1	Ecoli	na	SAMN32743768	avian	missing	animal
 GCF_028201615.1	Ecoli	na	SAMN32755851		Post-treated (biosolid) sample	unknown
 GCF_028201635.1	Ecoli	na	SAMN32755850		Pre-treated sample	unknown
@@ -2566,10 +2566,10 @@ GCF_029989825.1	Ecoli	na	SAMN34375050		environmental-WWTP	environment
 GCF_029989965.1	Ecoli	na	SAMN34375049		environmental-WWTP	environment
 GCF_029990145.1	Ecoli	na	SAMN34375048		environmental-WWTP	environment
 GCF_029990275.1	Ecoli	na	SAMN34375047		environmental-WWTP	environment
-GCF_029990355.1	Ecoli	na	SAMN34360985		environmental: river near WWTP effluent	human_clinical
-GCF_029990375.1	Ecoli	na	SAMN34360984		environmental: river near WWTP effluent	human_clinical
+GCF_029990355.1	Ecoli	na	SAMN34360985		environmental: river near WWTP effluent	environment
+GCF_029990375.1	Ecoli	na	SAMN34360984		environmental: river near WWTP effluent	environment
 GCF_029990415.1	Ecoli	na	SAMN34360983		environmental: river/lake	environment
-GCF_029990455.1	Ecoli	na	SAMN34360982		environmental: river near WWTP effluent	human_clinical
+GCF_029990455.1	Ecoli	na	SAMN34360982		environmental: river near WWTP effluent	environment
 GCF_029990495.1	Ecoli	na	SAMN34360981		wastewater	environment
 GCF_029990555.1	Ecoli	na	SAMN34360980		wastewater	environment
 GCF_029990605.1	Ecoli	na	SAMN34360979		wastewater efflux	environment
@@ -2625,32 +2625,32 @@ GCF_030035525.1	Ecoli	na	SAMN34130472		Human urine sample	human_clinical
 GCF_030035545.1	Ecoli	na	SAMN34130471		Human urine sample	human_clinical
 GCF_030035565.1	Ecoli	na	SAMN34130386		Human urine sample	human_clinical
 GCF_030036655.1	Ecoli	na	SAMN34360949		wastewater	environment
-GCF_030036675.1	Ecoli	na	SAMN34360950		environmental: river near WWTP effluent	human_clinical
+GCF_030036675.1	Ecoli	na	SAMN34360950		environmental: river near WWTP effluent	environment
 GCF_030036695.1	Ecoli	na	SAMN34360951		environmental: river/lake	environment
-GCF_030036715.1	Ecoli	na	SAMN34360952		environmental: river near WWTP effluent	human_clinical
+GCF_030036715.1	Ecoli	na	SAMN34360952		environmental: river near WWTP effluent	environment
 GCF_030036755.1	Ecoli	na	SAMN34360955		wastewater	environment
 GCF_030036775.1	Ecoli	na	SAMN34360956		environmental: river/lake	environment
 GCF_030036795.1	Ecoli	na	SAMN34360954		wastewater	environment
-GCF_030036835.1	Ecoli	na	SAMN34360957		environmental: river near WWTP effluent	human_clinical
-GCF_030036855.1	Ecoli	na	SAMN34360958		environmental: river near WWTP effluent	human_clinical
-GCF_030036875.1	Ecoli	na	SAMN34360959		environmental: river near WWTP effluent	human_clinical
-GCF_030036895.1	Ecoli	na	SAMN34360960		environmental: river near WWTP effluent	human_clinical
-GCF_030036925.1	Ecoli	na	SAMN34360961		environmental: river near WWTP effluent	human_clinical
+GCF_030036835.1	Ecoli	na	SAMN34360957		environmental: river near WWTP effluent	environment
+GCF_030036855.1	Ecoli	na	SAMN34360958		environmental: river near WWTP effluent	environment
+GCF_030036875.1	Ecoli	na	SAMN34360959		environmental: river near WWTP effluent	environment
+GCF_030036895.1	Ecoli	na	SAMN34360960		environmental: river near WWTP effluent	environment
+GCF_030036925.1	Ecoli	na	SAMN34360961		environmental: river near WWTP effluent	environment
 GCF_030037135.1	Ecoli	na	SAMN34360962		wastewater efflux	environment
 GCF_030037255.1	Ecoli	na	SAMN34360963		wastewater	environment
 GCF_030037445.1	Ecoli	na	SAMN34360964		wastewater	environment
 GCF_030037615.1	Ecoli	na	SAMN34360965		wastewater	environment
 GCF_030037835.1	Ecoli	na	SAMN34360966		environmental: river/lake	environment
-GCF_030037975.1	Ecoli	na	SAMN34360967		environmental: river near WWTP effluent	human_clinical
-GCF_030038515.1	Ecoli	na	SAMN34360969		environmental: river near WWTP effluent	human_clinical
+GCF_030037975.1	Ecoli	na	SAMN34360967		environmental: river near WWTP effluent	environment
+GCF_030038515.1	Ecoli	na	SAMN34360969		environmental: river near WWTP effluent	environment
 GCF_030038665.1	Ecoli	na	SAMN34360970		wastewater efflux	environment
 GCF_030038915.1	Ecoli	na	SAMN34360971		environmental: river/lake	environment
 GCF_030039075.1	Ecoli	na	SAMN34360972		environmental: river/lake	environment
-GCF_030039225.1	Ecoli	na	SAMN34360973		environmental: river near WWTP effluent	human_clinical
-GCF_030039325.1	Ecoli	na	SAMN34360974		environmental: river near WWTP effluent	human_clinical
-GCF_030039345.1	Ecoli	na	SAMN34360975		environmental: river near WWTP effluent	human_clinical
-GCF_030039375.1	Ecoli	na	SAMN34360976		environmental: river near WWTP effluent	human_clinical
-GCF_030039395.1	Ecoli	na	SAMN34360977		environmental: river near WWTP effluent	human_clinical
+GCF_030039225.1	Ecoli	na	SAMN34360973		environmental: river near WWTP effluent	environment
+GCF_030039325.1	Ecoli	na	SAMN34360974		environmental: river near WWTP effluent	environment
+GCF_030039345.1	Ecoli	na	SAMN34360975		environmental: river near WWTP effluent	environment
+GCF_030039375.1	Ecoli	na	SAMN34360976		environmental: river near WWTP effluent	environment
+GCF_030039395.1	Ecoli	na	SAMN34360977		environmental: river near WWTP effluent	environment
 GCF_030039425.1	Ecoli	na	SAMN34360978		wastewater	environment
 GCF_030053855.1	Ecoli	na	SAMN35066627	Homo sapiens	Ascitic fluid	human_unspecified
 GCF_030063885.1	Ecoli	na	SAMN34360953		wastewater	environment
@@ -2960,7 +2960,7 @@ GCF_034643695.2	Ecoli	na	SAMN38673176	Homo sapiens	Infected Human Urine	human_st
 GCF_034644215.1	Ecoli	na	SAMN38673173	Homo sapiens	Infected Human Urine	human_stool
 GCF_034644455.1	Ecoli	na	SAMN38673171	Homo sapiens	Infected Human Urine	human_stool
 GCF_035557515.1	Ecoli	na	SAMN39334900	Homo sapiens	urine	human_clinical
-GCF_035581925.1	Ecoli	na	SAMN38811127		sputum	human_clinical
+GCF_035581925.1	Ecoli	na	SAMN38811127		sputum	unknown
 GCF_035582475.1	Ecoli	na	SAMN38703811	calf	Anal swab	animal
 GCF_035609265.1	Ecoli	na	SAMN38836393	Homo sapiens		human_unspecified
 GCF_035621095.1	Ecoli	na	SAMN38932897		duck	animal
@@ -3093,11 +3093,11 @@ GCF_036884785.1	Ecoli	na	SAMN33052293	Homo sapiens	stool	human_stool
 GCF_036884795.1	Ecoli	na	SAMN33052292	Homo sapiens	stool	human_stool
 GCF_036884805.1	Ecoli	na	SAMN39897630	Homo sapiens	stool	human_stool
 GCF_037039445.1	Ecoli	na	SAMN39980623		chicken	animal
-GCF_037081875.1	Ecoli	na	SAMN40199718		Hospital Wastewater	human_clinical
-GCF_037081895.1	Ecoli	na	SAMN40199719		Hospital Wastewater	human_clinical
+GCF_037081875.1	Ecoli	na	SAMN40199718		Hospital Wastewater	environment
+GCF_037081895.1	Ecoli	na	SAMN40199719		Hospital Wastewater	environment
 GCF_037081975.1	Ecoli	na	SAMN40199712	Homo sapiens	urine	human_clinical
 GCF_037081985.1	Ecoli	na	SAMN40199713	Homo sapiens	urine	human_clinical
-GCF_037081995.1	Ecoli	na	SAMN40199720		Hospital Wastewater	human_clinical
+GCF_037081995.1	Ecoli	na	SAMN40199720		Hospital Wastewater	environment
 GCF_037082015.1	Ecoli	na	SAMN40199711	Homo sapiens	urine	human_clinical
 GCF_037094505.1	Ecoli	na	SAMN40232189	Homo sapiens	Rectum	human_unspecified
 GCF_037094515.1	Ecoli	na	SAMN40231525	Homo sapiens	Ileum	human_unspecified
@@ -3202,9 +3202,9 @@ GCF_038396355.1	Ecoli	na	SAMN39992789		river water	environment
 GCF_038396365.1	Ecoli	na	SAMN39992787		river water	environment
 GCF_038396375.1	Ecoli	na	SAMN25236408		river water	environment
 GCF_038396395.1	Ecoli	na	SAMN39992786		river water	environment
-GCF_038396485.1	Ecoli	na	SAMN39992797		hospital wastewater	human_clinical
-GCF_038396495.1	Ecoli	na	SAMN39992798		hospital wastewater	human_clinical
-GCF_038396505.1	Ecoli	na	SAMN39992799		hospital wastewater	human_clinical
+GCF_038396485.1	Ecoli	na	SAMN39992797		hospital wastewater	environment
+GCF_038396495.1	Ecoli	na	SAMN39992798		hospital wastewater	environment
+GCF_038396505.1	Ecoli	na	SAMN39992799		hospital wastewater	environment
 GCF_038396515.1	Ecoli	na	SAMN39992801		river water	environment
 GCF_038396525.1	Ecoli	na	SAMN39992803		river water	environment
 GCF_038396535.1	Ecoli	na	SAMN39992804		municipal wastewater	environment
@@ -3285,26 +3285,26 @@ GCF_040529135.1	Ecoli	na	SAMN41415047	Milvus migrans	Wild birds	animal
 GCF_040529145.1	Ecoli	na	SAMN41415076	Milvus migrans	Wild birds	animal
 GCF_040536875.1	Ecoli	na	SAMN41708062	Wild bird	Fecal matter	animal
 GCF_040539585.2	Ecoli	na	SAMN42021368	Homo sapiens	kidney matrix stone	human_clinical
-GCF_040543435.1	Ecoli	na	SAMN41660851		hospital	human_clinical
-GCF_040543495.1	Ecoli	na	SAMN41660849		hospital	human_clinical
-GCF_040543515.1	Ecoli	na	SAMN41660832		hospital	human_clinical
-GCF_040543575.1	Ecoli	na	SAMN41660829		hospital	human_clinical
-GCF_040544505.1	Ecoli	na	SAMN41660828		hospital	human_clinical
-GCF_040545955.1	Ecoli	na	SAMN41660827		hospital	human_clinical
-GCF_040549715.1	Ecoli	na	SAMN41660861		hospital	human_clinical
-GCF_040549745.1	Ecoli	na	SAMN41660860		hospital	human_clinical
-GCF_040549775.1	Ecoli	na	SAMN41660859		hospital	human_clinical
-GCF_040549815.1	Ecoli	na	SAMN41660855		hospital	human_clinical
-GCF_040550665.1	Ecoli	na	SAMN41660840		hospital	human_clinical
-GCF_040550895.1	Ecoli	na	SAMN41660839		hospital	human_clinical
-GCF_040551085.1	Ecoli	na	SAMN41660837		hospital	human_clinical
-GCF_040551235.1	Ecoli	na	SAMN41660836		hospital	human_clinical
-GCF_040551325.1	Ecoli	na	SAMN41660835		hospital	human_clinical
-GCF_040551675.1	Ecoli	na	SAMN41660834		hospital	human_clinical
-GCF_040552425.1	Ecoli	na	SAMN41660833		hospital	human_clinical
-GCF_040554385.1	Ecoli	na	SAMN41660819		hospital	human_clinical
-GCF_040554455.1	Ecoli	na	SAMN41660818		hospital	human_clinical
-GCF_040555885.1	Ecoli	na	SAMN41660814		hospital	human_clinical
+GCF_040543435.1	Ecoli	na	SAMN41660851		hospital	unknown
+GCF_040543495.1	Ecoli	na	SAMN41660849		hospital	unknown
+GCF_040543515.1	Ecoli	na	SAMN41660832		hospital	unknown
+GCF_040543575.1	Ecoli	na	SAMN41660829		hospital	unknown
+GCF_040544505.1	Ecoli	na	SAMN41660828		hospital	unknown
+GCF_040545955.1	Ecoli	na	SAMN41660827		hospital	unknown
+GCF_040549715.1	Ecoli	na	SAMN41660861		hospital	unknown
+GCF_040549745.1	Ecoli	na	SAMN41660860		hospital	unknown
+GCF_040549775.1	Ecoli	na	SAMN41660859		hospital	unknown
+GCF_040549815.1	Ecoli	na	SAMN41660855		hospital	unknown
+GCF_040550665.1	Ecoli	na	SAMN41660840		hospital	unknown
+GCF_040550895.1	Ecoli	na	SAMN41660839		hospital	unknown
+GCF_040551085.1	Ecoli	na	SAMN41660837		hospital	unknown
+GCF_040551235.1	Ecoli	na	SAMN41660836		hospital	unknown
+GCF_040551325.1	Ecoli	na	SAMN41660835		hospital	unknown
+GCF_040551675.1	Ecoli	na	SAMN41660834		hospital	unknown
+GCF_040552425.1	Ecoli	na	SAMN41660833		hospital	unknown
+GCF_040554385.1	Ecoli	na	SAMN41660819		hospital	unknown
+GCF_040554455.1	Ecoli	na	SAMN41660818		hospital	unknown
+GCF_040555885.1	Ecoli	na	SAMN41660814		hospital	unknown
 GCF_040571355.1	Ecoli	na	SAMN41046618	Homo sapiens	not applicable	human_unspecified
 GCF_040571365.1	Ecoli	na	SAMN41046619	Homo sapiens	not applicable	human_unspecified
 GCF_040616285.1	Ecoli	na	SAMN42151356	Homo sapiens	rectal swabs	human_clinical
@@ -3318,7 +3318,7 @@ GCF_040783495.1	Ecoli	na	SAMN41506266	Homo sapiens	Unstimulated saliva	human_uns
 GCF_040784905.1	Ecoli	na	SAMN42017831		Sewage water	environment
 GCF_040790915.1	Ecoli	na	SAMN41722748	Wild bird	Fecal matter	animal
 GCF_040801825.1	Ecoli	na	SAMN42419709		manure	unknown
-GCF_040803525.1	Ecoli	na	SAMN41660831		hospital	human_clinical
+GCF_040803525.1	Ecoli	na	SAMN41660831		hospital	unknown
 GCF_040834075.1	Ecoli	na	SAMN42392494		Acacia, import product	unknown
 GCF_040930425.1	Ecoli	na	SAMN42566570	chicken	missing	animal
 GCF_040931675.1	Ecoli	na	SAMN42418969	Envirnment	Sewage water	animal
@@ -3393,7 +3393,7 @@ GCF_041344915.1	Ecoli	na	SAMN43063587	Homo sapiens	sputum	human_clinical
 GCF_041344925.1	Ecoli	na	SAMN43063601	Homo sapiens	sputum	human_clinical
 GCF_041464055.1	Ecoli	na	SAMN42791910	Homo sapiens		human_unspecified
 GCF_041531595.1	Ecoli	na	SAMN43061469	pig	missing	animal
-GCF_041714645.1	Ecoli	na	SAMN43299558		urine	human_clinical
+GCF_041714645.1	Ecoli	na	SAMN43299558		urine	unknown
 GCF_041725685.1	Ecoli	na	SAMN41098568	Homo sapiens	urine	human_clinical
 GCF_041870075.1	Ecoli	M2021-10044802/2-E	SAMN42505388		cattle	animal
 GCF_041870155.1	Ecoli	na	SAMN41098568	Homo sapiens	urine	human_clinical
@@ -3423,7 +3423,7 @@ GCF_042259155.1	Ecoli	na	SAMN43730492		not applicable	unknown
 GCF_042692195.1	Ecoli	na	SAMN43949962	Homo sapiens		human_unspecified
 GCF_042847795.1	Ecoli	na	SAMD00754022	missing	provided culture strain from JCM	unknown
 GCF_042996835.1	Ecoli	na	SAMN42315523	Homo sapiens		human_unspecified
-GCF_043231215.1	Ecoli	na	SAMN40967704		urine	human_clinical
+GCF_043231215.1	Ecoli	na	SAMN40967704		urine	unknown
 GCF_043950225.1	Ecoli	na	SAMN44063757	Bos taurus	feces	animal
 GCF_043995155.1	Ecoli	na	SAMN44366347		pig feces	animal
 GCF_043995745.1	Ecoli	na	SAMN44366346		pig feces	animal
@@ -3491,11 +3491,11 @@ GCF_045037825.1	Ecoli	na	SAMN44530457	Homo sapiens	urine	human_clinical
 GCF_045182765.1	Ecoli	na	SAMN44681352		anaerobic sludge sediment	environment
 GCF_045277085.1	Ecoli	na	SAMN30844463	Homo sapiens	blood	human_clinical
 GCF_045277255.1	Ecoli	na	SAMN33321545	Homo sapiens	Unstimulated saliva	human_unspecified
-GCF_045278015.1	Ecoli	na	SAMN35628879		hospital	human_clinical
+GCF_045278015.1	Ecoli	na	SAMN35628879		hospital	unknown
 GCF_045278745.1	Ecoli	na	SAMN36766154		food	food
 GCF_045278825.1	Ecoli	na	SAMN37196949	Homo sapiens	urine	human_clinical
 GCF_045287825.1	Ecoli	na	SAMN38245694		Pig farm	animal
-GCF_045288035.1	Ecoli	na	SAMN38321313		clinical isolate	human_clinical
+GCF_045288035.1	Ecoli	na	SAMN38321313		clinical isolate	unknown
 GCF_045288285.1	Ecoli	na	SAMN38608631	Homo sapiens	stool	human_stool
 GCF_045290265.1	Ecoli	na	SAMN39500209		River estuary	environment
 GCF_045290285.1	Ecoli	na	SAMN39500351		seawater	environment
@@ -3543,7 +3543,7 @@ GCF_045920475.1	Ecoli	na	SAMN45029351		cell culture	unknown
 GCF_045920525.1	Ecoli	na	SAMN45020885		lab stock	unknown
 GCF_046031015.2	Ecoli	na	SAMN35827765	Homo sapiens	missing	human_unspecified
 GCF_046031115.2	Ecoli	na	SAMN35827764	Homo sapiens	missing	human_unspecified
-GCF_046097055.1	Ecoli	na	SAMN44847764		Rectal swab	human_clinical
+GCF_046097055.1	Ecoli	na	SAMN44847764		Rectal swab	unknown
 GCF_046105845.1	Ecoli	na	SAMN40411734	Dog	Secretion Tubus	animal
 GCF_046105855.1	Ecoli	na	SAMN40411733	Dog	Rectal	animal
 GCF_046106305.1	Ecoli	na	SAMN40411732	Dog	Rectal	animal
@@ -3586,7 +3586,7 @@ GCF_047300905.1	Ecoli	na	SAMN46224883		wastewater	environment
 GCF_047300965.1	Ecoli	na	SAMN46353104		chicken feces	animal
 GCF_047456025.1	Ecoli	na	SAMN42054169	Cygnus olor		animal
 GCF_047456045.1	Ecoli	na	SAMN42056363	Cygnus olor		animal
-GCF_047551885.1	Ecoli	na	SAMN46481299		sputum	human_clinical
+GCF_047551885.1	Ecoli	na	SAMN46481299		sputum	unknown
 GCF_047715505.1	Ecoli	na	SAMN46495600	Homo sapiens	blood	human_clinical
 GCF_047782535.1	Ecoli	na	SAMN44530545	Bos taurus	caecal content calf	animal
 GCF_047782795.1	Ecoli	na	SAMN46717025	Pig	Slaughterhouse	animal
@@ -3770,7 +3770,7 @@ GCF_049354865.1	Ecoli	na	SAMN45676304	Homo sapiens	sputum	human_clinical
 GCF_049394285.1	Ecoli	na	SAMN46760536	pig	fecal swab	animal
 GCF_049532665.1	Ecoli	na	SAMN38325668	night heron	feces	animal
 GCF_049532845.1	Ecoli	na	SAMN16409496		missing	unknown
-GCF_049561825.1	Ecoli	na	SAMN47826204		clinical isolate	human_clinical
+GCF_049561825.1	Ecoli	na	SAMN47826204		clinical isolate	unknown
 GCF_049666525.1	Ecoli	na	SAMN45084047	Homo sapiens	wound	human_clinical
 GCF_049666535.1	Ecoli	na	SAMN45084045	Homo sapiens	blood	human_clinical
 GCF_049667465.1	Ecoli	na	SAMN45084046	Homo sapiens	Tissue	human_clinical
@@ -3817,7 +3817,7 @@ GCF_050516365.1	Ecoli	na	SAMN47950109	patient	blood	human_clinical
 GCF_050516375.1	Ecoli	na	SAMN47950110	patient	Drainage fluid	human_unspecified
 GCF_050516385.1	Ecoli	na	SAMN47950113	patient	sputum	human_clinical
 GCF_050563505.1	Ecoli	na	SAMN48577348	Homo sapiens	sanies	human_unspecified
-GCF_050568845.1	Ecoli	na	SAMN48537013		Rectal swab	human_clinical
+GCF_050568845.1	Ecoli	na	SAMN48537013		Rectal swab	unknown
 GCF_050710325.1	Ecoli	na	SAMN37505498		vegetable	food
 GCF_050749065.1	Ecoli	na	SAMN48700594	Homosapiens	blood	animal
 GCF_050750695.1	Ecoli	na	SAMN47407279		Laboratory developed	unknown
@@ -3844,7 +3844,7 @@ GCF_050916145.1	Ecoli	na	SAMN17025134	Homo sapiens	urine	human_clinical
 GCF_050920415.1	Ecoli	na	SAMN43540439	cattle	livestock feces	animal
 GCF_050920435.1	Ecoli	na	SAMN43541432		Animal source foods	food
 GCF_050932135.1	Ecoli	na	SAMN48536919	chicken		animal
-GCF_050932145.1	Ecoli	na	SAMN48536204		clinical sample	human_clinical
+GCF_050932145.1	Ecoli	na	SAMN48536204		clinical sample	unknown
 GCF_050956525.1	Ecoli	na	SAMN16955024	Homo sapiens	feces	human_stool
 GCF_050956535.1	Ecoli	na	SAMN16955026	Homo sapiens	feces	human_stool
 GCF_050957145.1	Ecoli	na	SAMN16955025	Homo sapiens	feces	human_stool
@@ -3993,7 +3993,7 @@ GCF_052122955.1	Ecoli	na	SAMN50489733	Homo sapiens	blood	human_clinical
 GCF_052122995.1	Ecoli	na	SAMN50489737	Homo sapiens	blood	human_clinical
 GCF_052127855.1	Ecoli	na	SAMN50489723	Homo sapiens	blood	human_clinical
 GCF_052127875.1	Ecoli	na	SAMN50489724	not applicable	not applicable	unknown
-GCF_052375855.1	Ecoli	na	SAMN50657210		clinical isolate	human_clinical
+GCF_052375855.1	Ecoli	na	SAMN50657210		clinical isolate	unknown
 GCF_052399485.1	Ecoli	na	SAMN50266478	Kangaroo rat		animal
 GCF_052402365.1	Ecoli	na	SAMN41036405	Homo sapiens	Screen: rectum	human_unspecified
 GCF_052447105.1	Ecoli	na	SAMN17101260	Mus musculus	intestine	animal
@@ -4058,15 +4058,15 @@ GCF_052908275.1	Ecoli	na	SAMN51250221	Homo sapiens	stool	human_stool
 GCF_052908285.1	Ecoli	na	SAMN51250220	Homo sapiens	stool	human_stool
 GCF_052908295.1	Ecoli	na	SAMN51250219	Homo sapiens	stool	human_stool
 GCF_052908335.1	Ecoli	na	SAMN51250218	Homo sapiens	stool	human_stool
-GCF_052921665.1	Ecoli	na	SAMN51736587		anal swab	human_clinical
-GCF_052922785.1	Ecoli	na	SAMN50019108		pharyngeal swab	human_clinical
-GCF_052922805.1	Ecoli	na	SAMN50019107		cerebrospinal fluid	human_clinical
-GCF_052922865.1	Ecoli	na	SAMN50019106		blood	human_clinical
-GCF_052922875.1	Ecoli	na	SAMN50019105		urine	human_clinical
-GCF_052922925.1	Ecoli	na	SAMN50019104		blood	human_clinical
-GCF_052922965.1	Ecoli	na	SAMN50019103		pharyngeal swab	human_clinical
-GCF_052923005.1	Ecoli	na	SAMN50019102		urine	human_clinical
-GCF_052923045.1	Ecoli	na	SAMN50019101		blood	human_clinical
+GCF_052921665.1	Ecoli	na	SAMN51736587		anal swab	unknown
+GCF_052922785.1	Ecoli	na	SAMN50019108		pharyngeal swab	unknown
+GCF_052922805.1	Ecoli	na	SAMN50019107		cerebrospinal fluid	unknown
+GCF_052922865.1	Ecoli	na	SAMN50019106		blood	unknown
+GCF_052922875.1	Ecoli	na	SAMN50019105		urine	unknown
+GCF_052922925.1	Ecoli	na	SAMN50019104		blood	unknown
+GCF_052922965.1	Ecoli	na	SAMN50019103		pharyngeal swab	unknown
+GCF_052923005.1	Ecoli	na	SAMN50019102		urine	unknown
+GCF_052923045.1	Ecoli	na	SAMN50019101		blood	unknown
 GCF_052938755.1	Ecoli	na	SAMN51205881	Homo sapiens	stool	human_stool
 GCF_052938775.1	Ecoli	na	SAMN51205883	Homo sapiens	stool	human_stool
 GCF_052938795.1	Ecoli	na	SAMN51205879	Homo sapiens	stool	human_stool
@@ -4244,10 +4244,10 @@ GCF_054048085.1	Ecoli	na	SAMN50685448	Homo sapiens	blood	human_clinical
 GCF_054048095.1	Ecoli	na	SAMN50685442	Homo sapiens	blood	human_clinical
 GCF_054065235.1	Ecoli	na	SAMN53689303	Mus musculus	feces	animal
 GCF_054065475.1	Ecoli	na	SAMN53689558	Mus musculus	feces	animal
-GCF_054112885.1	Ecoli	na	SAMN43275331	Homo sapiens	Urinary tract isolate 1	human_unspecified
+GCF_054112885.1	Ecoli	na	SAMN43275331	Homo sapiens	Urinary tract isolate 1	human_clinical
 GCF_054112905.1	Ecoli	na	SAMN43275264	Homo sapiens	blood	human_clinical
 GCF_054112925.1	Ecoli	na	SAMN43275224	Homo sapiens	blood	human_clinical
-GCF_054112945.1	Ecoli	na	SAMN43275202	Homo sapiens	Urinary tract	human_unspecified
+GCF_054112945.1	Ecoli	na	SAMN43275202	Homo sapiens	Urinary tract	human_clinical
 GCF_054166945.1	Ecoli	na	SAMN53099227		mouse intestinal content	animal
 GCF_054171465.3	Ecoli	na	SAMN53536568			unknown
 GCF_054171485.1	Ecoli	na	SAMN53536567			unknown
@@ -4679,7 +4679,7 @@ GCF_056494065.1	Ecoli	na	SAMN56701933	Burramys parvus		animal
 GCF_056495855.1	Ecoli	na	SAMN45097788		Tursiops truncates	unknown
 GCF_056501015.1	Ecoli	na	SAMN54985764		not applicable	unknown
 GCF_056502095.1	Ecoli	na	SAMN31688029	Homo sapiens	Boston, MA, USA	human_unspecified
-GCF_056591565.1	Ecoli	na	SAMN54316571		Clinical specimen	human_clinical
+GCF_056591565.1	Ecoli	na	SAMN54316571		Clinical specimen	unknown
 GCF_056665475.1	Ecoli	na	SAMN53165818	Eastern Bongo	fecal material	animal
 GCF_056665935.1	Ecoli	na	SAMN50584027	Homo sapiens		human_unspecified
 GCF_056680655.1	Ecoli	na	SAMN57128213	Homo sapiens	urine	human_clinical
@@ -4785,7 +4785,7 @@ GCF_057008555.1	Ecoli	na	SAMN56336207		MHBCA broth culture with 0.05 uM BLOR	unk
 GCF_057008575.1	Ecoli	na	SAMN56336209		MHBCA broth culture with 0.1 uM antibiotic	unknown
 GCF_057008635.1	Ecoli	na	SAMN56336206		MHBCA broth culture with 0.024 uM BLOR	unknown
 GCF_057008655.1	Ecoli	na	SAMN56336205		MHBCA broth culture without antibiotic	unknown
-GCF_057098645.1	Ecoli	na	SAMN56537050		hospital sewage	human_clinical
+GCF_057098645.1	Ecoli	na	SAMN56537050		hospital sewage	environment
 GCF_057124945.1	Ecoli	PF_EC25	SAMN57382924	Homo sapiens	Human gut	human_stool
 GCF_057124965.1	Ecoli	PF_EC24	SAMN57382923	Homo sapiens	Human gut	human_stool
 GCF_057124985.1	Ecoli	PF_EC23	SAMN57382922	Homo sapiens	Human gut	human_stool
@@ -4844,7 +4844,7 @@ GCF_057651455.1	Ecoli	na	SAMN49686494	Homo sapiens	urine	human_clinical
 GCF_057654995.1	Ecoli	na	SAMN49686482	Homo sapiens	urine	human_clinical
 GCF_057655095.1	Ecoli	na	SAMN49686478	Homo sapiens	urine	human_clinical
 GCF_057772145.1	Ecoli	na	SAMN60170610		laboratory stock	unknown
-GCF_057773685.1	Ecoli	na	SAMN60155632		cloacal swab	human_clinical
+GCF_057773685.1	Ecoli	na	SAMN60155632		cloacal swab	unknown
 GCF_057812525.1	Ecoli	na	SAMN53300925	Homo sapiens		human_unspecified
 GCF_057812575.1	Ecoli	na	SAMN53300923	Homo sapiens		human_unspecified
 GCF_057812635.1	Ecoli	na	SAMN53300919	Homo sapiens		human_unspecified
@@ -5213,14 +5213,14 @@ GCF_062053224.1	Ecoli	na	SAMN64067975		laboratory culture	unknown
 GCF_062057554.1	Ecoli	na	SAMN64266974	Leopard		animal
 GCF_062057555.1	Ecoli	na	SAMN64266236	Leopard		animal
 GCF_062057556.1	Ecoli	na	SAMN64267006	Leopard		animal
-GCF_062057557.1	Ecoli	na	SAMN64267171		environmental swab from enclosure railing	human_clinical
+GCF_062057557.1	Ecoli	na	SAMN64267171		environmental swab from enclosure railing	environment
 GCF_062057558.1	Ecoli	na	SAMN64267195	wolf		animal
-GCF_062057559.1	Ecoli	na	SAMN64267042		environmental swab from enclosure railing	human_clinical
+GCF_062057559.1	Ecoli	na	SAMN64267042		environmental swab from enclosure railing	environment
 GCF_062057560.1	Ecoli	na	SAMN64267220	wolf		animal
 GCF_062057563.1	Ecoli	na	SAMN64267363	Tiger		animal
 GCF_062057564.1	Ecoli	na	SAMN64267364	Tiger		animal
-GCF_062057565.1	Ecoli	na	SAMN64267839		environmental swab from enclosure railing	human_clinical
-GCF_062057566.1	Ecoli	na	SAMN64267840		environmental swab from enclosure railing	human_clinical
+GCF_062057565.1	Ecoli	na	SAMN64267839		environmental swab from enclosure railing	environment
+GCF_062057566.1	Ecoli	na	SAMN64267840		environmental swab from enclosure railing	environment
 GCF_062057567.1	Ecoli	na	SAMN64267905		water	environment
 GCF_062057569.1	Ecoli	na	SAMN64267956	Alpaca		animal
 GCF_062066786.1	Ecoli	na	SAMN18287930		missing	unknown
@@ -5977,12 +5977,12 @@ GCF_003856595.1	Kpneumoniae	na	SAMN07760932	Homo sapiens	feces	human_stool
 GCF_003931835.1	Kpneumoniae	na	SAMN10497376	male	urine	animal
 GCF_003932915.1	Kpneumoniae	na	SAMN07811429	Homo sapiens	blood	human_clinical
 GCF_003934185.1	Kpneumoniae	na	SAMN10503922	not applicable	not applicable	unknown
-GCF_003937135.2	Kpneumoniae	na	SAMN10249009		bedside light switch in hospital intensive care unit	human_clinical
+GCF_003937135.2	Kpneumoniae	na	SAMN10249009		bedside light switch in hospital intensive care unit	unknown
 GCF_003953905.1	Kpneumoniae	na	SAMN08366844	Homo sapiens		human_unspecified
 GCF_004006035.1	Kpneumoniae	na	SAMN10662038	Homo sapiens	blood	human_clinical
 GCF_004010995.1	Kpneumoniae	na	SAMN08222595	Homo sapiens		human_unspecified
 GCF_004014965.1	Kpneumoniae	na	SAMN08281173		Korean infant feces	unknown
-GCF_004118955.1	Kpneumoniae	na	SAMN10790857		blood	human_clinical
+GCF_004118955.1	Kpneumoniae	na	SAMN10790857		blood	unknown
 GCF_004119955.1	Kpneumoniae	na	SAMN08378686	Homo sapiens	sputum	human_clinical
 GCF_004119975.1	Kpneumoniae	na	SAMN08378909	Homo sapiens	bile	human_unspecified
 GCF_004119995.1	Kpneumoniae	na	SAMN08379292	Homo sapiens	ascites	human_unspecified
@@ -6055,7 +6055,7 @@ GCF_009661485.2	Kpneumoniae	na	SAMN13153735	Homo sapiens	traumatic discharge	hum
 GCF_009661535.2	Kpneumoniae	na	SAMN13153741	Homo sapiens	blood	human_clinical
 GCF_009661615.2	Kpneumoniae	na	SAMN13153746	Homo sapiens	granulation tissue	human_clinical
 GCF_009661725.2	Kpneumoniae	na	SAMN13153738	Homo sapiens	sputum	human_clinical
-GCF_009684575.1	Kpneumoniae	na	SAMN10537194		blood specimen	human_clinical
+GCF_009684575.1	Kpneumoniae	na	SAMN10537194		blood specimen	unknown
 GCF_009720445.1	Kpneumoniae	na	SAMN12307651	Homo sapiens	urine	human_clinical
 GCF_009731405.1	Kpneumoniae	na	SAMD00186795	Homo sapiens		human_unspecified
 GCF_009734105.1	Kpneumoniae	na	SAMN13381623	Homo sapiens		human_unspecified
@@ -6084,7 +6084,7 @@ GCF_010183685.1	Kpneumoniae	na	SAMN11479262	Homo sapiens	urine	human_clinical
 GCF_010367305.1	Kpneumoniae	na	SAMD00163748			unknown
 GCF_010450855.1	Kpneumoniae	na	SAMN13978114	Homo sapiens male	urine	human_clinical
 GCF_010586985.1	Kpneumoniae	na	SAMN11618737			unknown
-GCF_011006575.1	Kpneumoniae	na	SAMN13831363		blood	human_clinical
+GCF_011006575.1	Kpneumoniae	na	SAMN13831363		blood	unknown
 GCF_011022255.1	Kpneumoniae	na	SAMN14132403	male	blood	animal
 GCF_011045595.1	Kpneumoniae	na	SAMN12559024	Homo sapiens	urine	human_clinical
 GCF_011045775.1	Kpneumoniae	na	SAMN13737869		a feces sample of chicken origin	animal
@@ -6118,10 +6118,10 @@ GCF_012167075.1	Kpneumoniae	na	SAMN14487860		milk	food
 GCF_012167215.1	Kpneumoniae	na	SAMN14487873		milk	food
 GCF_012167385.1	Kpneumoniae	na	SAMN14487893		milk	food
 GCF_012169405.1	Kpneumoniae	na	SAMN12568551	Homo sapiens	blood	human_clinical
-GCF_012944055.1	Kpneumoniae	na	SAMN14540328		blood	human_clinical
+GCF_012944055.1	Kpneumoniae	na	SAMN14540328		blood	unknown
 GCF_013168295.1	Kpneumoniae	na	SAMD00222555	Homo sapiens		human_unspecified
 GCF_013282295.1	Kpneumoniae	na	SAMN12565093		surface water	environment
-GCF_013283935.1	Kpneumoniae	na	SAMN15042437		blood sample	human_clinical
+GCF_013283935.1	Kpneumoniae	na	SAMN15042437		blood sample	unknown
 GCF_013305305.1	Kpneumoniae	na	SAMN14972504	Homo sapiens	blood	human_clinical
 GCF_013305325.1	Kpneumoniae	na	SAMN14859483	Homo sapiens	Rectal swab	human_clinical
 GCF_013348885.1	Kpneumoniae	na	SAMN15186440	Homo sapiens	sputum	human_clinical
@@ -6135,7 +6135,7 @@ GCF_013349025.1	Kpneumoniae	na	SAMN15186442	Homo sapiens	bed sheets	human_unspec
 GCF_013349045.1	Kpneumoniae	na	SAMN15186439	Homo sapiens	sputum	human_clinical
 GCF_013349065.1	Kpneumoniae	na	SAMN15186438		bed sheets	unknown
 GCF_013349085.1	Kpneumoniae	na	SAMN15186437	Homo sapiens	sputum	human_clinical
-GCF_013376535.2	Kpneumoniae	na	SAMN14548318		urine	human_clinical
+GCF_013376535.2	Kpneumoniae	na	SAMN14548318		urine	unknown
 GCF_013376555.1	Kpneumoniae	na	SAMN14548317		missing	unknown
 GCF_013376595.1	Kpneumoniae	na	SAMN14548316		missing	unknown
 GCF_013378155.1	Kpneumoniae	na	SAMN11514670	dog	tracheal aspirate	animal
@@ -6255,12 +6255,12 @@ GCF_015290925.1	Kpneumoniae	na	SAMN16534235		Manis javanica	unknown
 GCF_015290985.1	Kpneumoniae	na	SAMN08915824	Homo sapiens	sputum	human_clinical
 GCF_015338385.1	Kpneumoniae	na	SAMN16539552	Aratinga solstitialis	feces	animal
 GCF_015353095.1	Kpneumoniae	na	SAMN16659219	swine	Anal swab	animal
-GCF_015355835.1	Kpneumoniae	na	SAMN16561437		blood	human_clinical
-GCF_015355855.1	Kpneumoniae	na	SAMN16561436		blood	human_clinical
-GCF_015355875.1	Kpneumoniae	na	SAMN16561435		blood	human_clinical
-GCF_015355895.1	Kpneumoniae	na	SAMN16561434		blood	human_clinical
-GCF_015355915.1	Kpneumoniae	na	SAMN16561430		blood	human_clinical
-GCF_015355935.1	Kpneumoniae	na	SAMN16561432		blood	human_clinical
+GCF_015355835.1	Kpneumoniae	na	SAMN16561437		blood	unknown
+GCF_015355855.1	Kpneumoniae	na	SAMN16561436		blood	unknown
+GCF_015355875.1	Kpneumoniae	na	SAMN16561435		blood	unknown
+GCF_015355895.1	Kpneumoniae	na	SAMN16561434		blood	unknown
+GCF_015355915.1	Kpneumoniae	na	SAMN16561430		blood	unknown
+GCF_015355935.1	Kpneumoniae	na	SAMN16561432		blood	unknown
 GCF_015355955.1	Kpneumoniae	na	SAMN16561429	Homo sapiens		human_unspecified
 GCF_015355975.1	Kpneumoniae	na	SAMN16561285	Homo sapiens		human_unspecified
 GCF_015355995.1	Kpneumoniae	na	SAMN16561284	Homo sapiens		human_unspecified
@@ -6359,10 +6359,10 @@ GCF_017310365.1	Kpneumoniae	na	SAMN15676888	Homo sapiens	urine	human_clinical
 GCF_017310385.1	Kpneumoniae	na	SAMN15676887	Homo sapiens	bile	human_unspecified
 GCF_017310405.1	Kpneumoniae	na	SAMN15676885	Homo sapiens	urine	human_clinical
 GCF_017310425.1	Kpneumoniae	na	SAMN15676882	Homo sapiens	sputum	human_clinical
-GCF_017310565.1	Kpneumoniae	na	SAMN17271112		sputum	human_clinical
+GCF_017310565.1	Kpneumoniae	na	SAMN17271112		sputum	unknown
 GCF_017315205.1	Kpneumoniae	na	SAMN18106513	Homo sapiens	sputum	human_clinical
 GCF_017351975.1	Kpneumoniae	na	SAMN18160617	Homo sapiens	sputum	human_clinical
-GCF_017357925.1	Kpneumoniae	na	SAMN18103692		blood	human_clinical
+GCF_017357925.1	Kpneumoniae	na	SAMN18103692		blood	unknown
 GCF_017639065.1	Kpneumoniae	na	SAMN17214843		imported food: chilli pepper	food
 GCF_017742895.1	Kpneumoniae	na	SAMN18478625	Homo sapiens	blood	human_clinical
 GCF_017742915.1	Kpneumoniae	na	SAMN18478563	Homo sapiens	blood	human_clinical
@@ -6374,8 +6374,8 @@ GCF_017743135.1	Kpneumoniae	na	SAMN18450113	Homo sapiens	sputum	human_clinical
 GCF_017809835.1	Kpneumoniae	na	SAMN15052358	Homo sapiens	urine	human_clinical
 GCF_017815715.1	Kpneumoniae	na	SAMN18450110	Homo sapiens	sputum	human_clinical
 GCF_017815795.1	Kpneumoniae	na	SAMN14590646	red kangaroo	feces	animal
-GCF_017894285.1	Kpneumoniae	na	SAMN14897098		clinical	human_clinical
-GCF_017894305.1	Kpneumoniae	na	SAMN14897097		clinical	human_clinical
+GCF_017894285.1	Kpneumoniae	na	SAMN14897098		clinical	unknown
+GCF_017894305.1	Kpneumoniae	na	SAMN14897097		clinical	unknown
 GCF_017916195.1	Kpneumoniae	na	SAMN18594533	Homo sapiens	burn wound	human_clinical
 GCF_017916215.1	Kpneumoniae	na	SAMN18603978	Homo sapiens	burn wound	human_clinical
 GCF_018069685.1	Kpneumoniae	na	SAMN18678957	Homo sapiens	missing	human_unspecified
@@ -6405,7 +6405,7 @@ GCF_018885345.1	Kpneumoniae	na	SAMN19522986	Homo sapiens	feces	human_stool
 GCF_019038575.1	Kpneumoniae	na	SAMN19730657		lake	environment
 GCF_019107685.1	Kpneumoniae	na	SAMN19925006	Homo sapiens	not applicable	human_unspecified
 GCF_019107705.1	Kpneumoniae	na	SAMN19925007	Homo sapiens	not applicable	human_unspecified
-GCF_019134695.1	Kpneumoniae	na	SAMN19736494		bile Bronchoalveolar lavage fluid	human_clinical
+GCF_019134695.1	Kpneumoniae	na	SAMN19736494		bile Bronchoalveolar lavage fluid	unknown
 GCF_019334545.1	Kpneumoniae	na	SAMN20170224	Homo sapiens	urine	human_clinical
 GCF_019334625.1	Kpneumoniae	na	SAMN20245095	Swine		animal
 GCF_019434255.1	Kpneumoniae	na	SAMN20373013	Homo sapiens		human_unspecified
@@ -6415,7 +6415,7 @@ GCF_019443545.1	Kpneumoniae	na	SAMN20422817	Homo sapiens	blood	human_clinical
 GCF_019443565.1	Kpneumoniae	na	SAMN20422816	Homo sapiens	sputum	human_clinical
 GCF_019443585.1	Kpneumoniae	na	SAMN20422820	Homo sapiens	sputum	human_clinical
 GCF_019444195.1	Kpneumoniae	na	SAMN19312573	Homo sapiens	sputum	human_clinical
-GCF_019444635.1	Kpneumoniae	na	SAMN11963759		sputum	human_clinical
+GCF_019444635.1	Kpneumoniae	na	SAMN11963759		sputum	unknown
 GCF_019454345.1	Kpneumoniae	na	SAMN17108663	Homo sapiens	sputum	human_clinical
 GCF_019455345.1	Kpneumoniae	na	SAMN15567838	Homo sapiens	blood	human_clinical
 GCF_019702965.1	Kpneumoniae	na	SAMD00323029	Homo sapiens		human_unspecified
@@ -6573,7 +6573,7 @@ GCF_020525905.1	Kpneumoniae	na	SAMN22024798	Water		animal
 GCF_020525945.1	Kpneumoniae	na	SAMN22024797	Water		animal
 GCF_020525965.1	Kpneumoniae	na	SAMN22024796	Water		animal
 GCF_020525985.1	Kpneumoniae	na	SAMN22024795	Water		animal
-GCF_020526005.1	Kpneumoniae	na	SAMN22024794	Homo sapiens	Urinary tract	human_unspecified
+GCF_020526005.1	Kpneumoniae	na	SAMN22024794	Homo sapiens	Urinary tract	human_clinical
 GCF_020526025.1	Kpneumoniae	na	SAMN22024781	Homo sapiens	blood	human_clinical
 GCF_020526045.1	Kpneumoniae	na	SAMN22024780	Homo sapiens	Anal abscess	human_clinical
 GCF_020526065.1	Kpneumoniae	na	SAMN22024782	Homo sapiens	liver abscess	human_clinical
@@ -6601,7 +6601,7 @@ GCF_021137775.1	Kpneumoniae	na	SAMN21016534	Homo sapiens	urine	human_clinical
 GCF_021137795.1	Kpneumoniae	na	SAMN21016525	Homo sapiens	urine	human_clinical
 GCF_021137815.1	Kpneumoniae	na	SAMN21016524	Homo sapiens	blood	human_clinical
 GCF_021137835.1	Kpneumoniae	na	SAMN21016539	Homo sapiens	not applicable	human_unspecified
-GCF_021137855.1	Kpneumoniae	na	SAMN21016535	Homo sapiens	Tracheobronchial	human_clinical
+GCF_021137855.1	Kpneumoniae	na	SAMN21016535	Homo sapiens	Tracheobronchial	human_unspecified
 GCF_021137875.1	Kpneumoniae	na	SAMN21016518	Homo sapiens	not applicable	human_unspecified
 GCF_021137895.1	Kpneumoniae	na	SAMN21016517	Homo sapiens	not applicable	human_unspecified
 GCF_021137915.1	Kpneumoniae	na	SAMN21016540	Homo sapiens	urine	human_clinical
@@ -6620,7 +6620,7 @@ GCF_021166175.1	Kpneumoniae	na	SAMN23552367	Homo sapiens	not applicable	human_un
 GCF_021166195.1	Kpneumoniae	na	SAMN23552366	Homo sapiens	not applicable	human_unspecified
 GCF_021166215.1	Kpneumoniae	na	SAMN23552365	Homo sapiens	not applicable	human_unspecified
 GCF_021166235.1	Kpneumoniae	na	SAMN15146843	not applicable	not applicable	unknown
-GCF_021172125.1	Kpneumoniae	na	SAMN23672522		hospital	human_clinical
+GCF_021172125.1	Kpneumoniae	na	SAMN23672522		hospital	unknown
 GCF_021228815.1	Kpneumoniae	na	SAMN23286194	Homo sapiens	urine	human_clinical
 GCF_021249265.1	Kpneumoniae	na	SAMN23898336	Homo sapiens	sputum	human_clinical
 GCF_021389995.1	Kpneumoniae	na	SAMN23803106	Homo sapiens	sputum	human_clinical
@@ -6664,32 +6664,32 @@ GCF_021768325.1	Kpneumoniae	na	SAMN20953120	Homo sapiens	Rectal swab	human_clini
 GCF_021899575.1	Kpneumoniae	na	SAMN25260015	Homo sapiens		human_unspecified
 GCF_021899615.1	Kpneumoniae	na	SAMN25263166	Homo sapiens		human_unspecified
 GCF_021899755.1	Kpneumoniae	na	SAMN25263436	Homo sapiens		human_unspecified
-GCF_021952745.1	Kpneumoniae	na	SAMN22551388		environmental swab veterinary clinic	human_clinical
-GCF_021952765.1	Kpneumoniae	na	SAMN22551386		environmental swab veterinary clinic	human_clinical
+GCF_021952745.1	Kpneumoniae	na	SAMN22551388		environmental swab veterinary clinic	environment
+GCF_021952765.1	Kpneumoniae	na	SAMN22551386		environmental swab veterinary clinic	environment
 GCF_022009655.1	Kpneumoniae	na	SAMN25340851	Homo sapiens		human_unspecified
 GCF_022059905.1	Kpneumoniae	na	SAMN25529517	Homo sapiens		human_unspecified
 GCF_022213405.2	Kpneumoniae	na	SAMN25688211	Homo sapiens		human_unspecified
 GCF_022213425.1	Kpneumoniae	JNQH373	SAMN25378372	Homo sapiens	blood	human_clinical
 GCF_022324755.1	Kpneumoniae	na	SAMN21875690	Homo sapiens	urine	human_clinical
-GCF_022353525.1	Kpneumoniae	na	SAMN13925539		Shatin WWTPs_9 WWTPs effluent	unknown
-GCF_022353585.1	Kpneumoniae	na	SAMN13925535		Shatin WWTPs_19 WWTPs effluent	unknown
-GCF_022353645.1	Kpneumoniae	na	SAMN13925550		Shatin WWTPs_94 WWTPs influent	unknown
-GCF_022353665.1	Kpneumoniae	na	SAMN13925549		Shatin WWTPs_93 WWTPs influent	unknown
-GCF_022353705.1	Kpneumoniae	na	SAMN13925547		Shatin WWTPs_90 WWTPs influent	unknown
-GCF_022353765.1	Kpneumoniae	na	SAMN13925544		Shatin WWTPs_84 WWTPs influent	unknown
-GCF_022353805.1	Kpneumoniae	na	SAMN13925542		Shatin WWTPs_79 WWTPs influent	unknown
-GCF_022353825.1	Kpneumoniae	na	SAMN13925541		Shatin WWTPs_77 WWTPs influent	unknown
-GCF_022353985.1	Kpneumoniae	na	SAMN13925588		Shek Wu Hui WWTPs_62 WWTPs effluent	unknown
-GCF_022354105.1	Kpneumoniae	na	SAMN13925582		Shek Wu Hui WWTPs_4 WWTPs effluent	unknown
-GCF_022354125.1	Kpneumoniae	na	SAMN13925581		Shek Wu Hui WWTPs_3 WWTPs effluent	unknown
-GCF_022354165.1	Kpneumoniae	na	SAMN13925579		Shek Wu Hui WWTPs_1 WWTPs effluent	unknown
-GCF_022354285.1	Kpneumoniae	na	SAMN13925530		Shatin WWTPs_14 WWTPs effluent	unknown
-GCF_022354365.1	Kpneumoniae	na	SAMN13925526		Shatin WWTPs_2 WWTPs effluent	unknown
+GCF_022353525.1	Kpneumoniae	na	SAMN13925539		Shatin WWTPs_9 WWTPs effluent	environment
+GCF_022353585.1	Kpneumoniae	na	SAMN13925535		Shatin WWTPs_19 WWTPs effluent	environment
+GCF_022353645.1	Kpneumoniae	na	SAMN13925550		Shatin WWTPs_94 WWTPs influent	environment
+GCF_022353665.1	Kpneumoniae	na	SAMN13925549		Shatin WWTPs_93 WWTPs influent	environment
+GCF_022353705.1	Kpneumoniae	na	SAMN13925547		Shatin WWTPs_90 WWTPs influent	environment
+GCF_022353765.1	Kpneumoniae	na	SAMN13925544		Shatin WWTPs_84 WWTPs influent	environment
+GCF_022353805.1	Kpneumoniae	na	SAMN13925542		Shatin WWTPs_79 WWTPs influent	environment
+GCF_022353825.1	Kpneumoniae	na	SAMN13925541		Shatin WWTPs_77 WWTPs influent	environment
+GCF_022353985.1	Kpneumoniae	na	SAMN13925588		Shek Wu Hui WWTPs_62 WWTPs effluent	environment
+GCF_022354105.1	Kpneumoniae	na	SAMN13925582		Shek Wu Hui WWTPs_4 WWTPs effluent	environment
+GCF_022354125.1	Kpneumoniae	na	SAMN13925581		Shek Wu Hui WWTPs_3 WWTPs effluent	environment
+GCF_022354165.1	Kpneumoniae	na	SAMN13925579		Shek Wu Hui WWTPs_1 WWTPs effluent	environment
+GCF_022354285.1	Kpneumoniae	na	SAMN13925530		Shatin WWTPs_14 WWTPs effluent	environment
+GCF_022354365.1	Kpneumoniae	na	SAMN13925526		Shatin WWTPs_2 WWTPs effluent	environment
 GCF_022354525.1	Kpneumoniae	na	SAMN25953952	Homo sapiens	missing	human_unspecified
-GCF_022354545.1	Kpneumoniae	na	SAMN13925604		Shek Wu Hui WWTPs_114 WWTPs influent	unknown
-GCF_022354625.1	Kpneumoniae	na	SAMN13925600		Shek Wu Hui WWTPs_108 WWTPs influent	unknown
-GCF_022354665.1	Kpneumoniae	na	SAMN13925598		Shek Wu Hui WWTPs_106 WWTPs influent	unknown
-GCF_022354725.1	Kpneumoniae	na	SAMN13925595		Shek Wu Hui WWTPs_100 WWTPs influent	unknown
+GCF_022354545.1	Kpneumoniae	na	SAMN13925604		Shek Wu Hui WWTPs_114 WWTPs influent	environment
+GCF_022354625.1	Kpneumoniae	na	SAMN13925600		Shek Wu Hui WWTPs_108 WWTPs influent	environment
+GCF_022354665.1	Kpneumoniae	na	SAMN13925598		Shek Wu Hui WWTPs_106 WWTPs influent	environment
+GCF_022354725.1	Kpneumoniae	na	SAMN13925595		Shek Wu Hui WWTPs_100 WWTPs influent	environment
 GCF_022369815.1	Kpneumoniae	na	SAMN15437788	Homo sapiens	blood	human_clinical
 GCF_022369925.1	Kpneumoniae	na	SAMN15437778	Homo sapiens	blood	human_clinical
 GCF_022453565.1	Kpneumoniae	na	SAMN26106931	Homo sapiens	stool	human_stool
@@ -6697,12 +6697,12 @@ GCF_022453645.1	Kpneumoniae	na	SAMN26116602	Homo sapiens	urine	human_clinical
 GCF_022492855.1	Kpneumoniae	na	SAMN26209581	Homo sapiens	Rectal Swab	human_clinical
 GCF_022492875.1	Kpneumoniae	na	SAMN26209580	Homo sapiens	blood	human_clinical
 GCF_022492895.1	Kpneumoniae	na	SAMN26209579	Homo sapiens	Rectal Swab	human_clinical
-GCF_022493975.1	Kpneumoniae	na	SAMN13925553		Stanley WWTPs_2 WWTPs effluent	unknown
-GCF_022494195.1	Kpneumoniae	na	SAMN13925564		Stanley WWTPs_42 WWTPs effluent	unknown
-GCF_022494215.1	Kpneumoniae	na	SAMN13925565		Stanley WWTPs_44 WWTPs effluent	unknown
-GCF_022494255.1	Kpneumoniae	na	SAMN13925567		Stanley WWTPs_10 WWTPs influent	unknown
-GCF_022494375.1	Kpneumoniae	na	SAMN13925573		Stanley WWTPs_19 WWTPs influent	unknown
-GCF_022494395.1	Kpneumoniae	na	SAMN13925574		Stanley WWTPs_3 WWTPs influent	unknown
+GCF_022493975.1	Kpneumoniae	na	SAMN13925553		Stanley WWTPs_2 WWTPs effluent	environment
+GCF_022494195.1	Kpneumoniae	na	SAMN13925564		Stanley WWTPs_42 WWTPs effluent	environment
+GCF_022494215.1	Kpneumoniae	na	SAMN13925565		Stanley WWTPs_44 WWTPs effluent	environment
+GCF_022494255.1	Kpneumoniae	na	SAMN13925567		Stanley WWTPs_10 WWTPs influent	environment
+GCF_022494375.1	Kpneumoniae	na	SAMN13925573		Stanley WWTPs_19 WWTPs influent	environment
+GCF_022494395.1	Kpneumoniae	na	SAMN13925574		Stanley WWTPs_3 WWTPs influent	environment
 GCF_022533505.1	Kpneumoniae	na	SAMN26270981	Homo sapiens	pus	human_clinical
 GCF_022533525.1	Kpneumoniae	na	SAMN26270980	Homo sapiens	pus	human_clinical
 GCF_022539425.1	Kpneumoniae	na	SAMN26292662	Homo sapiens	Sputum specimen	human_clinical
@@ -6781,7 +6781,7 @@ GCF_023538955.1	Kpneumoniae	na	SAMN28404992	Homo sapiens	Human gut	human_stool
 GCF_023538975.1	Kpneumoniae	na	SAMN28404990	Homo sapiens	Human gut	human_stool
 GCF_023538995.1	Kpneumoniae	na	SAMN28404989	Homo sapiens	Human gut	human_stool
 GCF_023572965.1	Kpneumoniae	na	SAMN28546263	Homo sapiens	rectal swab	human_clinical
-GCF_023573585.1	Kpneumoniae	na	SAMN28515229		hospital	human_clinical
+GCF_023573585.1	Kpneumoniae	na	SAMN28515229		hospital	unknown
 GCF_023573645.1	Kpneumoniae	na	SAMN28095491	Homo sapiens		human_unspecified
 GCF_023573685.1	Kpneumoniae	na	SAMN28095489	Homo sapiens		human_unspecified
 GCF_023573705.1	Kpneumoniae	na	SAMN28095488	Homo sapiens		human_unspecified
@@ -6794,8 +6794,8 @@ GCF_023573825.1	Kpneumoniae	na	SAMN28095481	Homo sapiens		human_unspecified
 GCF_023573865.1	Kpneumoniae	na	SAMN28095479	Homo sapiens		human_unspecified
 GCF_023573885.1	Kpneumoniae	na	SAMN28095478	Homo sapiens		human_unspecified
 GCF_023612215.1	Kpneumoniae	na	SAMN13968567	Homo sapiens		human_unspecified
-GCF_023612395.1	Kpneumoniae	na	SAMN18062624		Outdoors environment of a veterinary clinic	human_clinical
-GCF_023612435.1	Kpneumoniae	na	SAMN18062622		Outdoors environment of a veterinary clinic	human_clinical
+GCF_023612395.1	Kpneumoniae	na	SAMN18062624		Outdoors environment of a veterinary clinic	environment
+GCF_023612435.1	Kpneumoniae	na	SAMN18062622		Outdoors environment of a veterinary clinic	environment
 GCF_023650835.1	Kpneumoniae	na	SAMN23799605	bacteria		animal
 GCF_023653925.1	Kpneumoniae	na	SAMN18537421	Homo sapiens		human_unspecified
 GCF_023657615.1	Kpneumoniae	na	SAMN28703774	Canis lupus familiaris		animal
@@ -6833,9 +6833,9 @@ GCF_023704015.1	Kpneumoniae	na	SAMN15547541	Pteropus poliocephalus		animal
 GCF_023715965.1	Kpneumoniae	na	SAMN28907143	Homo sapiens	blood	human_clinical
 GCF_023715985.1	Kpneumoniae	na	SAMN28907142	Homo sapiens	Ascites	human_unspecified
 GCF_023796915.1	Kpneumoniae	na	SAMN28922061	Homo sapiens	secretions	human_clinical
-GCF_023913555.1	Kpneumoniae	na	SAMN28986224		cerebrospinal fluid	human_clinical
-GCF_023913575.1	Kpneumoniae	na	SAMN28986236		cerebrospinal fluid	human_clinical
-GCF_023913595.1	Kpneumoniae	na	SAMN28986240		blood	human_clinical
+GCF_023913555.1	Kpneumoniae	na	SAMN28986224		cerebrospinal fluid	unknown
+GCF_023913575.1	Kpneumoniae	na	SAMN28986236		cerebrospinal fluid	unknown
+GCF_023913595.1	Kpneumoniae	na	SAMN28986240		blood	unknown
 GCF_023920005.1	Kpneumoniae	na	SAMN20966683	Homo sapiens		human_unspecified
 GCF_023920025.1	Kpneumoniae	na	SAMN20967641	Homo sapiens		human_unspecified
 GCF_023920045.1	Kpneumoniae	na	SAMN20967708	Homo sapiens	missing	human_unspecified
@@ -6875,7 +6875,7 @@ GCF_024585185.1	Kpneumoniae	na	SAMN09519602	Homo sapiens	feces	human_stool
 GCF_024585205.1	Kpneumoniae	na	SAMN09519601	Homo sapiens	feces	human_stool
 GCF_024585225.1	Kpneumoniae	na	SAMN09519600	Homo sapiens	feces	human_stool
 GCF_024585245.1	Kpneumoniae	na	SAMN09519599	Homo sapiens	feces	human_stool
-GCF_024628885.1	Kpneumoniae	na	SAMN30114398		blood	human_clinical
+GCF_024628885.1	Kpneumoniae	na	SAMN30114398		blood	unknown
 GCF_024637895.1	Kpneumoniae	na	SAMN27028875	Homo sapiens	blood	human_clinical
 GCF_024637995.1	Kpneumoniae	na	SAMN28422337	Homo sapiens	patient	human_clinical
 GCF_024652825.1	Kpneumoniae	na	SAMN30160479	Homo sapiens		human_unspecified
@@ -6981,7 +6981,7 @@ GCF_026626205.1	Kpneumoniae	na	SAMN31837087		environment	environment
 GCF_026626225.1	Kpneumoniae	na	SAMN31843289		chicken	animal
 GCF_026626245.1	Kpneumoniae	na	SAMN31843362		environment	environment
 GCF_026626285.1	Kpneumoniae	na	SAMN31838583		environment	environment
-GCF_026651915.1	Kpneumoniae	na	SAMN31269456		clinical	human_clinical
+GCF_026651915.1	Kpneumoniae	na	SAMN31269456		clinical	unknown
 GCF_026821715.1	Kpneumoniae	na	SAMN30914361	Homo sapiens		human_unspecified
 GCF_027126715.1	Kpneumoniae	na	SAMN23708555	Homo sapiens	not applicable	human_unspecified
 GCF_027474365.1	Kpneumoniae	na	SAMN32317434	Homo sapiens	blood	human_clinical
@@ -7056,7 +7056,7 @@ GCF_028622155.1	Kpneumoniae	na	SAMN32733973	Homo sapiens	urine	human_clinical
 GCF_028622755.1	Kpneumoniae	na	SAMN32093417	Homo sapiens	Rectal Swab	human_clinical
 GCF_028626845.1	Kpneumoniae	na	SAMN33288247	Homo sapiens	urine	human_clinical
 GCF_028753275.1	Kpneumoniae	na	SAMN28158754	Homo sapiens		human_unspecified
-GCF_028831855.1	Kpneumoniae	na	SAMN32767760		cerebrospinal fluid	human_clinical
+GCF_028831855.1	Kpneumoniae	na	SAMN32767760		cerebrospinal fluid	unknown
 GCF_028872175.1	Kpneumoniae	na	SAMN15907158	Homo sapiens	Tissue	human_clinical
 GCF_029025965.1	Kpneumoniae	na	SAMN33420447	Homo sapiens	blood	human_clinical
 GCF_029026345.1	Kpneumoniae	na	SAMN33420516		lab	unknown
@@ -7114,7 +7114,7 @@ GCF_029962245.1	Kpneumoniae	na	SAMN34443337	Homo sapiens		human_unspecified
 GCF_029962265.1	Kpneumoniae	na	SAMN34443338	Homo sapiens		human_unspecified
 GCF_030007135.1	Kpneumoniae	na	SAMN14640201	Homo sapiens	Human gut	human_stool
 GCF_030007455.1	Kpneumoniae	na	SAMN14640188	Homo sapiens	Human gut	human_stool
-GCF_030011575.1	Kpneumoniae	na	SAMN34370925		blood	human_clinical
+GCF_030011575.1	Kpneumoniae	na	SAMN34370925		blood	unknown
 GCF_030020895.1	Kpneumoniae	na	SAMN34578016	Homo sapiens	urine	human_clinical
 GCF_030035465.1	Kpneumoniae	na	SAMN34436301	Homo sapiens	sputum	human_clinical
 GCF_030035485.1	Kpneumoniae	na	SAMN34436364	Homo sapiens	sputum	human_clinical
@@ -7151,7 +7151,7 @@ GCF_030323605.1	Kpneumoniae	na	SAMN11649358	Homo sapiens	missing	human_unspecifi
 GCF_030323625.1	Kpneumoniae	na	SAMN11649350	Homo sapiens		human_unspecified
 GCF_030323665.1	Kpneumoniae	na	SAMN11658403	blood		animal
 GCF_030323685.1	Kpneumoniae	na	SAMN11230747	Homo sapiens		human_unspecified
-GCF_030323825.1	Kpneumoniae	na	SAMN11867826		sputum	human_clinical
+GCF_030323825.1	Kpneumoniae	na	SAMN11867826		sputum	unknown
 GCF_030324175.1	Kpneumoniae	na	SAMN30925717			unknown
 GCF_030347245.1	Kpneumoniae	na	SAMN30925679	Homo sapiens		human_unspecified
 GCF_030369655.1	Kpneumoniae	na	SAMN35779361		Laying hen	unknown
@@ -7260,7 +7260,7 @@ GCF_030848965.1	Kpneumoniae	na	SAMN36946811	Homo sapiens		human_unspecified
 GCF_030863585.1	Kpneumoniae	na	SAMN29409900	Homo sapiens	blood	human_clinical
 GCF_030863985.1	Kpneumoniae	na	SAMN36794656	Homo sapiens	blood	human_clinical
 GCF_030866865.1	Kpneumoniae	na	SAMN36794655	Homo sapiens	Pus	human_clinical
-GCF_031312745.1	Kpneumoniae	na	SAMN30403719		urine	human_clinical
+GCF_031312745.1	Kpneumoniae	na	SAMN30403719		urine	unknown
 GCF_031326245.1	Kpneumoniae	na	SAMN37272497	Homo sapiens	rectal swab	human_clinical
 GCF_031326265.1	Kpneumoniae	na	SAMN37272496	Homo sapiens	rectal swab	human_clinical
 GCF_031326285.1	Kpneumoniae	na	SAMN37272498	Homo sapiens	blood	human_clinical
@@ -7268,7 +7268,7 @@ GCF_031357205.1	Kpneumoniae	na	SAMN35073601		Environment	environment
 GCF_031357365.1	Kpneumoniae	na	SAMN35073602		chicken	animal
 GCF_031432775.1	Kpneumoniae	na	SAMN37200066	Homo sapiens	urine	human_clinical
 GCF_031432915.1	Kpneumoniae	na	SAMN37200059	Homo sapiens	rectal swab	human_clinical
-GCF_031676375.1	Kpneumoniae	na	SAMN36776117		sputum	human_clinical
+GCF_031676375.1	Kpneumoniae	na	SAMN36776117		sputum	unknown
 GCF_031885215.1	Kpneumoniae	na	SAMN37434702	Homo sapiens	urine	human_clinical
 GCF_032248875.1	Kpneumoniae	na	SAMN37449614		human stool	human_stool
 GCF_032253935.1	Kpneumoniae	na	SAMN37513143	Homo sapiens	tracheal aspirate	human_unspecified
@@ -7304,19 +7304,19 @@ GCF_033255445.1	Kpneumoniae	na	SAMN37951959	Homo sapiens	rectal swab	human_clini
 GCF_033256205.1	Kpneumoniae	na	SAMN37951958	Homo sapiens	feces	human_stool
 GCF_033257165.1	Kpneumoniae	na	SAMN37951957	Homo sapiens	neonatal screen	human_unspecified
 GCF_033258285.1	Kpneumoniae	na	SAMN37954806	Homo sapiens	not applicable	human_unspecified
-GCF_033259165.1	Kpneumoniae	na	SAMN37954868	Homo sapiens	Urinary tract	human_unspecified
+GCF_033259165.1	Kpneumoniae	na	SAMN37954868	Homo sapiens	Urinary tract	human_clinical
 GCF_033447315.2	Kpneumoniae	na	SAMN38086284	Homo sapiens	sputum	human_clinical
 GCF_033563215.1	Kpneumoniae	na	SAMN36813343	Homo sapiens	urine	human_clinical
 GCF_033564015.1	Kpneumoniae	na	SAMN36813357	Homo sapiens	urine	human_clinical
 GCF_033798725.1	Kpneumoniae	na	SAMN37987679		mink	unknown
 GCF_033802585.1	Kpneumoniae	na	SAMN38124869	Homo sapiens	feces	human_stool
 GCF_033802845.1	Kpneumoniae	na	SAMN38212343	Homo sapiens	blood	human_clinical
-GCF_033807335.1	Kpneumoniae	na	SAMN37501192		urine	human_clinical
-GCF_033807355.1	Kpneumoniae	na	SAMN37501193		urine	human_clinical
-GCF_033807375.1	Kpneumoniae	na	SAMN37501191		urine	human_clinical
-GCF_033807395.1	Kpneumoniae	na	SAMN37501187		sputum	human_clinical
-GCF_033807415.1	Kpneumoniae	na	SAMN37501186		blood	human_clinical
-GCF_033807435.1	Kpneumoniae	na	SAMN37501185		sputum	human_clinical
+GCF_033807335.1	Kpneumoniae	na	SAMN37501192		urine	unknown
+GCF_033807355.1	Kpneumoniae	na	SAMN37501193		urine	unknown
+GCF_033807375.1	Kpneumoniae	na	SAMN37501191		urine	unknown
+GCF_033807395.1	Kpneumoniae	na	SAMN37501187		sputum	unknown
+GCF_033807415.1	Kpneumoniae	na	SAMN37501186		blood	unknown
+GCF_033807435.1	Kpneumoniae	na	SAMN37501185		sputum	unknown
 GCF_033807455.1	Kpneumoniae	na	SAMN37501184	Homo sapiens	sputum	human_clinical
 GCF_033847565.1	Kpneumoniae	na	SAMN38040180	Homo sapiens	patient	human_clinical
 GCF_033848475.1	Kpneumoniae	na	SAMN38040181	Homo sapiens	patient	human_clinical
@@ -7346,7 +7346,7 @@ GCF_034340365.2	Kpneumoniae	na	SAMN38111790	Homo sapiens	hospital	human_clinical
 GCF_034341085.2	Kpneumoniae	na	SAMN38111789	Homo sapiens	hospital	human_clinical
 GCF_034424075.1	Kpneumoniae	na	SAMN38692017	Homo sapiens	blood	human_clinical
 GCF_034424095.1	Kpneumoniae	na	SAMN38693953		Klebsiella pneumoniae TIBU2.1 was isolated from Tavira urban sediment, using enrichment culture.	environment
-GCF_034477785.1	Kpneumoniae	na	SAMN38757442		pus	human_clinical
+GCF_034477785.1	Kpneumoniae	na	SAMN38757442		pus	unknown
 GCF_034479915.1	Kpneumoniae	na	SAMN38792442	Homo sapiens	rectal swab	human_clinical
 GCF_034479935.1	Kpneumoniae	na	SAMN38792443	Homo sapiens	feces	human_stool
 GCF_034564955.1	Kpneumoniae	na	SAMN38508346	chicken	manure	animal
@@ -7359,7 +7359,7 @@ GCF_035557175.1	Kpneumoniae	na	SAMN39334914	Homo sapiens	urine	human_clinical
 GCF_035557615.1	Kpneumoniae	na	SAMN39334901	Homo sapiens	missing	human_unspecified
 GCF_035581385.1	Kpneumoniae	na	SAMN38771716	Homo sapiens	wound	human_clinical
 GCF_035584575.1	Kpneumoniae	na	SAMN38937583	Homo sapiens	Bronchoalveolar lavage fluid	human_clinical
-GCF_035593365.1	Kpneumoniae	na	SAMN36780008		blood	human_clinical
+GCF_035593365.1	Kpneumoniae	na	SAMN36780008		blood	unknown
 GCF_035594225.1	Kpneumoniae	na	SAMN38771720	Homo sapiens	blood	human_clinical
 GCF_035594245.1	Kpneumoniae	na	SAMN38771719	Homo sapiens	rectal swab	human_clinical
 GCF_035594265.1	Kpneumoniae	na	SAMN38771718	Homo sapiens	rectal swab	human_clinical
@@ -7392,14 +7392,14 @@ GCF_036287435.1	Kpneumoniae	na	SAMN39484689	Homo sapiens	blood	human_clinical
 GCF_036287455.1	Kpneumoniae	na	SAMN39484733	Homo sapiens	sputum	human_clinical
 GCF_036287495.1	Kpneumoniae	na	SAMN39489492	Homo sapiens	urine	human_clinical
 GCF_036287515.1	Kpneumoniae	na	SAMN39489714	Homo sapiens	blood	human_clinical
-GCF_036287585.1	Kpneumoniae	na	SAMN39499813		Hospital sewage	human_clinical
+GCF_036287585.1	Kpneumoniae	na	SAMN39499813		Hospital sewage	environment
 GCF_036287625.1	Kpneumoniae	na	SAMN39500185	Homo sapiens	rectal swab	human_clinical
 GCF_036287765.1	Kpneumoniae	na	SAMN39501656	Homo sapiens	rectal swab	human_clinical
 GCF_036287785.1	Kpneumoniae	na	SAMN39499960		seawater	environment
 GCF_036320985.1	Kpneumoniae	na	SAMN39432603		seawater	environment
 GCF_036321395.2	Kpneumoniae	na	SAMN33960764	Homo sapiens	Abscess	human_clinical
 GCF_036321465.1	Kpneumoniae	na	SAMN39526083	Homo sapiens		human_unspecified
-GCF_036347655.1	Kpneumoniae	na	SAMN39589781		Hospital sewage	human_clinical
+GCF_036347655.1	Kpneumoniae	na	SAMN39589781		Hospital sewage	environment
 GCF_036347675.1	Kpneumoniae	na	SAMN39593715		Human rectal swab	human_clinical
 GCF_036362745.1	Kpneumoniae	na	SAMN39598613	missing	soil	environment
 GCF_036417415.1	Kpneumoniae	na	SAMN39664788		wastewater	environment
@@ -7445,11 +7445,11 @@ GCF_037024345.1	Kpneumoniae	na	SAMN39724756	Homo sapiens		human_unspecified
 GCF_037024355.1	Kpneumoniae	na	SAMN39724755	Homo sapiens		human_unspecified
 GCF_037024385.1	Kpneumoniae	na	SAMN39724754	Homo sapiens		human_unspecified
 GCF_037024855.1	Kpneumoniae	na	SAMN39724753	Homo sapiens		human_unspecified
-GCF_037031245.3	Kpneumoniae	na	SAMN38878515	Homo sapiens	tracheobronchial tree	human_clinical
+GCF_037031245.3	Kpneumoniae	na	SAMN38878515	Homo sapiens	tracheobronchial tree	human_unspecified
 GCF_037094485.1	Kpneumoniae	na	SAMN40200543	Homo sapiens		human_unspecified
-GCF_037099805.1	Kpneumoniae	na	SAMN40243610		clinical	human_clinical
-GCF_037099835.1	Kpneumoniae	na	SAMN40243988		clinical	human_clinical
-GCF_037100305.1	Kpneumoniae	na	SAMN40243381		clinical	human_clinical
+GCF_037099805.1	Kpneumoniae	na	SAMN40243610		clinical	unknown
+GCF_037099835.1	Kpneumoniae	na	SAMN40243988		clinical	unknown
+GCF_037100305.1	Kpneumoniae	na	SAMN40243381		clinical	unknown
 GCF_037126195.1	Kpneumoniae	na	SAMN39526338	Gallus gallus		animal
 GCF_037157685.1	Kpneumoniae	na	SAMN40144595	Homo sapiens	bronchoalveolar lavage fluid	human_clinical
 GCF_037157695.1	Kpneumoniae	na	SAMN40144601	Homo sapiens	biliary fluid drainage	human_unspecified
@@ -7512,21 +7512,21 @@ GCF_038691155.1	Kpneumoniae	na	SAMN41018409	Homo sapiens	blood	human_clinical
 GCF_038977565.1	Kpneumoniae	na	SAMN41075543	Homo sapiens	Secretions	human_clinical
 GCF_038979805.1	Kpneumoniae	na	SAMN41075591	Homo sapiens	blood	human_clinical
 GCF_038981815.1	Kpneumoniae	na	SAMN41075473	Homo sapiens	sputum	human_clinical
-GCF_039134825.1	Kpneumoniae	na	SAMN41050928		sputum	human_clinical
+GCF_039134825.1	Kpneumoniae	na	SAMN41050928		sputum	unknown
 GCF_039515315.1	Kpneumoniae	na	SAMN41106963	Homo sapiens	sputum	human_clinical
 GCF_039515985.1	Kpneumoniae	na	SAMN41106964	Homo sapiens	blood	human_clinical
 GCF_039518015.1	Kpneumoniae	na	SAMN41106943	Homo sapiens	sputum	human_clinical
 GCF_039519055.1	Kpneumoniae	na	SAMN41106960	Homo sapiens	urine	human_clinical
 GCF_039519865.1	Kpneumoniae	na	SAMN41076123		drainage fluid	environment
-GCF_039519935.1	Kpneumoniae	na	SAMN41076128		sputum	human_clinical
+GCF_039519935.1	Kpneumoniae	na	SAMN41076128		sputum	unknown
 GCF_039520045.1	Kpneumoniae	na	SAMN41076126		bile	unknown
-GCF_039520115.1	Kpneumoniae	na	SAMN41076125		sputum	human_clinical
+GCF_039520115.1	Kpneumoniae	na	SAMN41076125		sputum	unknown
 GCF_039520285.1	Kpneumoniae	na	SAMN41076124		bile	unknown
-GCF_039520935.1	Kpneumoniae	na	SAMN41076127		blood	human_clinical
+GCF_039520935.1	Kpneumoniae	na	SAMN41076127		blood	unknown
 GCF_039545765.1	Kpneumoniae	na	SAMN41075592	Homo sapiens	sputum	human_clinical
 GCF_039545785.1	Kpneumoniae	na	SAMN41075352	Homo sapiens	urine	human_clinical
 GCF_039555235.1	Kpneumoniae	na	SAMN37275729	Homo sapiens		human_unspecified
-GCF_039555645.1	Kpneumoniae	na	SAMN41075781		blood	human_clinical
+GCF_039555645.1	Kpneumoniae	na	SAMN41075781		blood	unknown
 GCF_039566125.1	Kpneumoniae	na	SAMN35344985		Onion sprouts	food
 GCF_039604935.1	Kpneumoniae	na	SAMN41327119	Homo sapiens	urine	human_clinical
 GCF_039653425.1	Kpneumoniae	na	SAMN41407425	Homo sapiens	Rectal Swab	human_clinical
@@ -7534,7 +7534,7 @@ GCF_039653445.1	Kpneumoniae	na	SAMN41407426	Homo sapiens	Rectal Swab	human_clini
 GCF_039653465.1	Kpneumoniae	na	SAMN41407427	Homo sapiens	blood	human_clinical
 GCF_039703805.1	Kpneumoniae	na	SAMN41315130	Homo sapiens	blood	human_clinical
 GCF_039703855.1	Kpneumoniae	na	SAMN41315587	Homo sapiens	urine	human_clinical
-GCF_039703985.1	Kpneumoniae	na	SAMN41315737		Broncho-alveolar lavage	human_clinical
+GCF_039703985.1	Kpneumoniae	na	SAMN41315737		Broncho-alveolar lavage	unknown
 GCF_039704295.1	Kpneumoniae	na	SAMN41315736	Homo sapiens	urine	human_clinical
 GCF_039704325.1	Kpneumoniae	na	SAMN41315744	Homo sapiens	blood	human_clinical
 GCF_039704375.1	Kpneumoniae	na	SAMN41315805	Homo sapiens	urine	human_clinical
@@ -7576,9 +7576,9 @@ GCF_040438085.1	Kpneumoniae	na	SAMN41685806	Homo sapiens		human_unspecified
 GCF_040438255.1	Kpneumoniae	na	SAMN41685807	Homo sapiens		human_unspecified
 GCF_040498885.1	Kpneumoniae	na	SAMN41943074	swine	Nasal mucosal swab	animal
 GCF_040518045.1	Kpneumoniae	na	SAMN40375161	Homo sapiens		human_unspecified
-GCF_040550165.1	Kpneumoniae	na	SAMN41660847		hospital	human_clinical
-GCF_040550265.1	Kpneumoniae	na	SAMN41660845		hospital	human_clinical
-GCF_040550655.1	Kpneumoniae	na	SAMN41660841		hospital	human_clinical
+GCF_040550165.1	Kpneumoniae	na	SAMN41660847		hospital	unknown
+GCF_040550265.1	Kpneumoniae	na	SAMN41660845		hospital	unknown
+GCF_040550655.1	Kpneumoniae	na	SAMN41660841		hospital	unknown
 GCF_040571315.1	Kpneumoniae	na	SAMN31248477	Homo sapiens	sputum	human_clinical
 GCF_040616415.1	Kpneumoniae	na	SAMN39898430	Homo sapiens	sputum	human_clinical
 GCF_040616425.1	Kpneumoniae	na	SAMN40406961		ascitic fluid	unknown
@@ -7614,7 +7614,7 @@ GCF_041004435.1	Kpneumoniae	na	SAMN42440394	Homo sapiens	Incision secretion	huma
 GCF_041004885.1	Kpneumoniae	na	SAMN42440391	Homo sapiens	secretion	human_clinical
 GCF_041006055.1	Kpneumoniae	na	SAMN42760310	pig	nasal mucosal swab	animal
 GCF_041006285.1	Kpneumoniae	China:Kunming	SAMN42440385	Homo sapiens	secretion	human_clinical
-GCF_041022025.1	Kpneumoniae	na	SAMN42768047		sputum	human_clinical
+GCF_041022025.1	Kpneumoniae	na	SAMN42768047		sputum	unknown
 GCF_041022035.1	Kpneumoniae	na	SAMN42768431	Homo sapiens	ascites	human_unspecified
 GCF_041022045.1	Kpneumoniae	na	SAMN42768480	Homo sapiens	blood	human_clinical
 GCF_041022055.1	Kpneumoniae	na	SAMN42768481	Homo sapiens	sputum	human_clinical
@@ -7730,7 +7730,7 @@ GCF_042190245.1	Kpneumoniae	na	SAMN13742267	Homo sapiens		human_unspecified
 GCF_042190875.1	Kpneumoniae	na	SAMN13742270	Homo sapiens		human_unspecified
 GCF_042192385.1	Kpneumoniae	na	SAMN32016857	patient	respiratory tract	human_clinical
 GCF_042230465.1	Kpneumoniae	na	SAMN43771769	Homo sapiens	sputum	human_clinical
-GCF_042256275.1	Kpneumoniae	na	SAMN43764415		sputum	human_clinical
+GCF_042256275.1	Kpneumoniae	na	SAMN43764415		sputum	unknown
 GCF_042451655.1	Kpneumoniae	na	SAMN38236202	Homo sapiens	sputum	human_clinical
 GCF_042452385.1	Kpneumoniae	na	SAMN38236207	Homo sapiens	sputum	human_clinical
 GCF_042482205.1	Kpneumoniae	na	SAMN37094462	Hono sapiens	sputum	animal
@@ -7846,7 +7846,7 @@ GCF_045181505.1	Kpneumoniae	na	SAMN44617971	Homo sapiens	Sputum from a patient	h
 GCF_045182135.1	Kpneumoniae	na	SAMN44617972	Homo sapiens	Clean urine from a patient	human_clinical
 GCF_045182145.1	Kpneumoniae	na	SAMN44617980	Homo sapiens	Sputum from a patient	human_clinical
 GCF_045277245.1	Kpneumoniae	na	SAMN33275460	Homo sapiens		human_unspecified
-GCF_045278085.1	Kpneumoniae	na	SAMN35628880		hospital	human_clinical
+GCF_045278085.1	Kpneumoniae	na	SAMN35628880		hospital	unknown
 GCF_045278765.1	Kpneumoniae	na	SAMN36887619	Homo sapiens	sputum	human_clinical
 GCF_045278775.1	Kpneumoniae	na	SAMN36887620	Homo sapiens	sputum	human_clinical
 GCF_045278785.1	Kpneumoniae	na	SAMN36887621	Homo sapiens	sputum	human_clinical
@@ -7971,7 +7971,7 @@ GCF_046764355.1	Kpneumoniae	na	SAMN45969124		physical	unknown
 GCF_046838465.1	Kpneumoniae	na	SAMN46041272		physical	unknown
 GCF_046895355.1	Kpneumoniae	na	SAMN46082882		physical	unknown
 GCF_047020825.1	Kpneumoniae	na	SAMN41916145	Homo sapiens	respiratory	human_clinical
-GCF_047041095.1	Kpneumoniae	na	SAMN46170152		sputum	human_clinical
+GCF_047041095.1	Kpneumoniae	na	SAMN46170152		sputum	unknown
 GCF_047115225.1	Kpneumoniae	na	SAMN35929096	Homo sapiens	missing	human_unspecified
 GCF_047275905.1	Kpneumoniae	na	SAMN46310667	Homo sapiens	patient	human_clinical
 GCF_047300945.1	Kpneumoniae	na	SAMN46285630	intestinal		animal
@@ -7979,16 +7979,16 @@ GCF_047335615.1	Kpneumoniae	na	SAMN42395444	chicken		animal
 GCF_047335625.1	Kpneumoniae	na	SAMN42395767	chicken		animal
 GCF_047344955.1	Kpneumoniae	na	SAMN46401058	Homo sapiens		human_unspecified
 GCF_047344995.1	Kpneumoniae	na	SAMN45199451	Homo sapiens	sputum	human_clinical
-GCF_047655675.1	Kpneumoniae	na	SAMN46073280		blood stream	human_clinical
-GCF_047655755.1	Kpneumoniae	na	SAMN46073297		blood stream	human_clinical
+GCF_047655675.1	Kpneumoniae	na	SAMN46073280		blood stream	unknown
+GCF_047655755.1	Kpneumoniae	na	SAMN46073297		blood stream	unknown
 GCF_047658125.1	Kpneumoniae	na	SAMN46209106	Homo sapiens	Drainage fluid	human_unspecified
 GCF_047658995.1	Kpneumoniae	na	SAMN46209085	Homo sapiens	Ascitic fluid	human_unspecified
 GCF_047659005.1	Kpneumoniae	na	SAMN46209064	Homo sapiens	bile	human_unspecified
 GCF_047659015.1	Kpneumoniae	na	SAMN46178624	Homo sapiens	Ascitic fluid	human_unspecified
 GCF_047716015.1	Kpneumoniae	na	SAMN46209131	Homo sapiens	Ascitic fluid	human_unspecified
-GCF_047716605.1	Kpneumoniae	na	SAMN46073277		blood stream	human_clinical
-GCF_047758585.1	Kpneumoniae	na	SAMN46073074		blood stream	human_clinical
-GCF_047758625.1	Kpneumoniae	na	SAMN46073226		blood stream	human_clinical
+GCF_047716605.1	Kpneumoniae	na	SAMN46073277		blood stream	unknown
+GCF_047758585.1	Kpneumoniae	na	SAMN46073074		blood stream	unknown
+GCF_047758625.1	Kpneumoniae	na	SAMN46073226		blood stream	unknown
 GCF_047778135.1	Kpneumoniae	na	SAMN46106154	Homo sapiens	lower respiratory tract specimen	human_clinical
 GCF_047782785.1	Kpneumoniae	na	SAMN46041382	Homo sapiens	bronchoalveolar lavage fluids	human_clinical
 GCF_047783025.1	Kpneumoniae	na	SAMN46730777	Homo sapiens	sputum	human_clinical
@@ -8006,7 +8006,7 @@ GCF_048296735.1	Kpneumoniae	na	SAMN46863024	Grown in Blood agar culture medium.	
 GCF_048319915.1	Kpneumoniae	na	SAMN46998006	Homo sapiens	sputum	human_clinical
 GCF_048319935.1	Kpneumoniae	na	SAMN46998556	Homo sapiens	Urethral secretions	human_clinical
 GCF_048319945.1	Kpneumoniae	na	SAMN46998594	Homo sapiens	Ear canal secretions	human_clinical
-GCF_048319955.1	Kpneumoniae	na	SAMN46871571		urine	human_clinical
+GCF_048319955.1	Kpneumoniae	na	SAMN46871571		urine	unknown
 GCF_048320185.1	Kpneumoniae	na	SAMN46188676	Homo sapiens	secretion	human_clinical
 GCF_048320215.1	Kpneumoniae	na	SAMN46968739	Homo sapiens	blood	human_clinical
 GCF_048391065.1	Kpneumoniae	na	SAMN43063630	Homo sapiens	sputum	human_clinical
@@ -8016,8 +8016,8 @@ GCF_048393755.1	Kpneumoniae	na	SAMN45963435	Homo sapiens	liver	human_clinical
 GCF_048393775.1	Kpneumoniae	na	SAMN46968738	Homo sapiens	blood	human_clinical
 GCF_048399115.1	Kpneumoniae	na	SAMN45963464	Homo sapiens	liver	human_clinical
 GCF_048516995.1	Kpneumoniae	na	SAMN47131017	Homo sapiens		human_unspecified
-GCF_048541605.1	Kpneumoniae	na	SAMN47190801		hospital	human_clinical
-GCF_048541645.1	Kpneumoniae	na	SAMN47190802		clinical	human_clinical
+GCF_048541605.1	Kpneumoniae	na	SAMN47190801		hospital	unknown
+GCF_048541645.1	Kpneumoniae	na	SAMN47190802		clinical	unknown
 GCF_048565025.1	Kpneumoniae	na	SAMN46189557	Homo sapiens	Ascitic fluid	human_unspecified
 GCF_048568865.1	Kpneumoniae	na	SAMN46720992	Homo sapiens	sputum	human_clinical
 GCF_048568885.1	Kpneumoniae	na	SAMN46721236	Homo sapiens	clinical	human_clinical
@@ -8045,11 +8045,11 @@ GCF_048754195.1	Kpneumoniae	na	SAMN35357742	Homo sapiens	missing	human_unspecifi
 GCF_048755025.1	Kpneumoniae	na	SAMN35357741	Homo sapiens	urine	human_clinical
 GCF_048755035.1	Kpneumoniae	na	SAMN35357739	Homo sapiens	urine	human_clinical
 GCF_048755045.1	Kpneumoniae	na	SAMN35357740	Homo sapiens	missing	human_unspecified
-GCF_048755815.1	Kpneumoniae	na	SAMN40101224		urine	human_clinical
-GCF_048897545.2	Kpneumoniae	na	SAMN47118729	missing	Rectal swab	human_clinical
-GCF_048897845.2	Kpneumoniae	na	SAMN47118719	missing	sputum	human_clinical
-GCF_048897925.2	Kpneumoniae	na	SAMN47118716	missing	urine	human_clinical
-GCF_048897945.2	Kpneumoniae	na	SAMN47118715	missing	blood	human_clinical
+GCF_048755815.1	Kpneumoniae	na	SAMN40101224		urine	unknown
+GCF_048897545.2	Kpneumoniae	na	SAMN47118729	missing	Rectal swab	unknown
+GCF_048897845.2	Kpneumoniae	na	SAMN47118719	missing	sputum	unknown
+GCF_048897925.2	Kpneumoniae	na	SAMN47118716	missing	urine	unknown
+GCF_048897945.2	Kpneumoniae	na	SAMN47118715	missing	blood	unknown
 GCF_048914365.1	Kpneumoniae	na	SAMN47425778		liquid culture	unknown
 GCF_048914375.1	Kpneumoniae	na	SAMN47426673		liquid culture	unknown
 GCF_048914385.1	Kpneumoniae	na	SAMN47426674		liquid culture	unknown
@@ -8127,8 +8127,8 @@ GCF_048986795.1	Kpneumoniae	na	SAMN47164902	Homo sapiens	blood	human_clinical
 GCF_048986805.1	Kpneumoniae	na	SAMN47164901	Homo sapiens	blood	human_clinical
 GCF_048986815.1	Kpneumoniae	na	SAMN47164900	Homo sapiens	blood	human_clinical
 GCF_049070245.2	Kpneumoniae	na	SAMN47118732	missing	Puncture fluid	unknown
-GCF_049070405.2	Kpneumoniae	na	SAMN47118725	missing	sputum	human_clinical
-GCF_049070485.2	Kpneumoniae	na	SAMN47118713	missing	urine	human_clinical
+GCF_049070405.2	Kpneumoniae	na	SAMN47118725	missing	sputum	unknown
+GCF_049070485.2	Kpneumoniae	na	SAMN47118713	missing	urine	unknown
 GCF_049177085.1	Kpneumoniae	na	SAMN47447638	Homo sapiens	Anal swab	human_clinical
 GCF_049200485.1	Kpneumoniae	na	SAMN35357738	Homo sapiens	missing	human_unspecified
 GCF_049200495.1	Kpneumoniae	na	SAMN35357737	Homo sapiens	urine	human_clinical
@@ -8421,15 +8421,15 @@ GCF_053078545.1	Kpneumoniae	na	SAMN46862812	Bos taurus	milk	food
 GCF_053078555.1	Kpneumoniae	na	SAMN46862811	Bos taurus	milk	food
 GCF_053126715.1	Kpneumoniae	na	SAMN52642893	Homo sapiens	missing	human_unspecified
 GCF_053126745.1	Kpneumoniae	na	SAMN52642891	Homo sapiens	urine	human_clinical
-GCF_053128315.1	Kpneumoniae	na	SAMN52666331	not collected	blood	human_clinical
-GCF_053128335.1	Kpneumoniae	na	SAMN52666330	not collected	blood	human_clinical
+GCF_053128315.1	Kpneumoniae	na	SAMN52666331	not collected	blood	unknown
+GCF_053128335.1	Kpneumoniae	na	SAMN52666330	not collected	blood	unknown
 GCF_053128365.1	Kpneumoniae	na	SAMN52642892	Homo sapiens	missing	human_unspecified
 GCF_053154015.1	Kpneumoniae	na	SAMN30907131	Homo sapiens	patient	human_clinical
 GCF_053165975.1	Kpneumoniae	na	SAMN29231556	Homo sapiens		human_unspecified
 GCF_053165985.1	Kpneumoniae	na	SAMN30815896	chicken	broiler anal swab	animal
 GCF_053186745.1	Kpneumoniae	na	SAMN52828731	Homo sapiens	feces	human_stool
 GCF_053186765.1	Kpneumoniae	na	SAMN52828730	Homo sapiens	Wound exudate	human_clinical
-GCF_053210215.1	Kpneumoniae	na	SAMN52845802		hospital	human_clinical
+GCF_053210215.1	Kpneumoniae	na	SAMN52845802		hospital	unknown
 GCF_053238205.1	Kpneumoniae	na	SAMN49649500	Homo sapiens	urine	human_clinical
 GCF_053309155.1	Kpneumoniae	na	SAMN52753081	Homo sapiens	sputum	human_clinical
 GCF_053309175.1	Kpneumoniae	na	SAMN52753083	Homo sapiens	blood	human_clinical
@@ -8617,9 +8617,9 @@ GCF_055901775.2	Kpneumoniae	01A17CRGN006	SAMN46342592	Homo sapiens	stool/rectal 
 GCF_055902455.2	Kpneumoniae	01B19CPO003	SAMN46342632	Homo sapiens	stool/rectal swab	human_stool
 GCF_055902465.2	Kpneumoniae	02A17CRGN003	SAMN46342651	Homo sapiens	stool/rectal swab	human_stool
 GCF_056092675.1	Kpneumoniae	na	SAMN47611902	not applicable	surface water	environment
-GCF_056113365.1	Kpneumoniae	na	SAMN55192512		Hospital wastewater	human_clinical
-GCF_056113445.1	Kpneumoniae	na	SAMN55192511		Hospital wastewater	human_clinical
-GCF_056113455.1	Kpneumoniae	na	SAMN55192510		Hospital wastewater	human_clinical
+GCF_056113365.1	Kpneumoniae	na	SAMN55192512		Hospital wastewater	environment
+GCF_056113445.1	Kpneumoniae	na	SAMN55192511		Hospital wastewater	environment
+GCF_056113455.1	Kpneumoniae	na	SAMN55192510		Hospital wastewater	environment
 GCF_056114525.1	Kpneumoniae	na	SAMN55192483		River's water	environment
 GCF_056118505.1	Kpneumoniae	1	SAMN56347750	Homo sapiens	Abdominal Abscess	human_clinical
 GCF_056118545.1	Kpneumoniae	1	SAMN56347749	Homo sapiens	Abdominal Abscess	human_clinical
@@ -8632,20 +8632,20 @@ GCF_056389215.1	Kpneumoniae	na	SAMN55147856	Homo sapiens	sputum	human_clinical
 GCF_056389245.1	Kpneumoniae	na	SAMN55147855	Homo sapiens	sputum	human_clinical
 GCF_056389275.1	Kpneumoniae	na	SAMN55147854	Homo sapiens	sputum	human_clinical
 GCF_056389295.1	Kpneumoniae	na	SAMN55147853	Homo sapiens	sputum	human_clinical
-GCF_056391675.1	Kpneumoniae	na	SAMN56562543		right sacroiliac joint, ilium and sacrum (S1-S2 level)	human_clinical
-GCF_056391735.1	Kpneumoniae	na	SAMN56562549		fecal swab	human_clinical
-GCF_056391745.1	Kpneumoniae	na	SAMN56562540		surgical material - pus	human_clinical
-GCF_056391755.1	Kpneumoniae	na	SAMN56562541		urine	human_clinical
-GCF_056391795.1	Kpneumoniae	na	SAMN56562552		fecal swab	human_clinical
-GCF_056391805.1	Kpneumoniae	na	SAMN56562551		fecal swab	human_clinical
-GCF_056391835.1	Kpneumoniae	na	SAMN56562553		fecal swab	human_clinical
-GCF_056391855.1	Kpneumoniae	na	SAMN56562542		urine	human_clinical
-GCF_056391895.1	Kpneumoniae	na	SAMN56562547		fecal swab	human_clinical
-GCF_056391915.1	Kpneumoniae	na	SAMN56562550		enviromental swab - sink	human_clinical
-GCF_056391925.1	Kpneumoniae	na	SAMN56562548		fecal swab	human_clinical
+GCF_056391675.1	Kpneumoniae	na	SAMN56562543		right sacroiliac joint, ilium and sacrum (S1-S2 level)	unknown
+GCF_056391735.1	Kpneumoniae	na	SAMN56562549		fecal swab	unknown
+GCF_056391745.1	Kpneumoniae	na	SAMN56562540		surgical material - pus	unknown
+GCF_056391755.1	Kpneumoniae	na	SAMN56562541		urine	unknown
+GCF_056391795.1	Kpneumoniae	na	SAMN56562552		fecal swab	unknown
+GCF_056391805.1	Kpneumoniae	na	SAMN56562551		fecal swab	unknown
+GCF_056391835.1	Kpneumoniae	na	SAMN56562553		fecal swab	unknown
+GCF_056391855.1	Kpneumoniae	na	SAMN56562542		urine	unknown
+GCF_056391895.1	Kpneumoniae	na	SAMN56562547		fecal swab	unknown
+GCF_056391915.1	Kpneumoniae	na	SAMN56562550		enviromental swab - sink	environment
+GCF_056391925.1	Kpneumoniae	na	SAMN56562548		fecal swab	unknown
 GCF_056391955.1	Kpneumoniae	na	SAMN56562545		wastewater	environment
 GCF_056391975.1	Kpneumoniae	na	SAMN56562546		wastewater	environment
-GCF_056391995.1	Kpneumoniae	na	SAMN56562544		fecal swab	human_clinical
+GCF_056391995.1	Kpneumoniae	na	SAMN56562544		fecal swab	unknown
 GCF_056392015.1	Kpneumoniae	na	SAMN56562539		wastewater	environment
 GCF_056392035.1	Kpneumoniae	na	SAMN56562538		wastewater	environment
 GCF_056392055.1	Kpneumoniae	na	SAMN56562537		wastewater	environment
@@ -8779,8 +8779,8 @@ GCF_057470545.1	Kpneumoniae	na	SAMN53383569		Weighing machine	unknown
 GCF_057470555.1	Kpneumoniae	na	SAMN53383545		Examination table	unknown
 GCF_057470565.1	Kpneumoniae	na	SAMN53383371	cat	Feces/rectal swab	animal
 GCF_057470725.1	Kpneumoniae	na	SAMN50652837	dog	urine	animal
-GCF_057470785.1	Kpneumoniae	na	SAMN50652836		Blood pressure cuff	human_clinical
-GCF_057470805.1	Kpneumoniae	na	SAMN50652834		Sink tap	unknown
+GCF_057470785.1	Kpneumoniae	na	SAMN50652836		Blood pressure cuff	unknown
+GCF_057470805.1	Kpneumoniae	na	SAMN50652834		Sink tap	environment
 GCF_057470815.1	Kpneumoniae	na	SAMN50652835		Infusion pump button	unknown
 GCF_057470855.1	Kpneumoniae	na	SAMN50652832		Room floor	unknown
 GCF_057470925.1	Kpneumoniae	na	SAMN50652830		Examination table	unknown
@@ -8944,8 +8944,8 @@ GCF_059429285.1	Kpneumoniae	na	SAMN61132218	Homo sapiens	sputum	human_clinical
 GCF_059429315.1	Kpneumoniae	na	SAMN61132217	Homo sapiens	sputum	human_clinical
 GCF_059553535.1	Kpneumoniae	na	SAMN60512907	Homo sapiens	blood	human_clinical
 GCF_059553675.1	Kpneumoniae	na	SAMN61412243	not applicable		unknown
-GCF_059568265.1	Kpneumoniae	na	SAMN56482604		blood	human_clinical
-GCF_059568295.1	Kpneumoniae	na	SAMN56482715		blood	human_clinical
+GCF_059568265.1	Kpneumoniae	na	SAMN56482604		blood	unknown
+GCF_059568295.1	Kpneumoniae	na	SAMN56482715		blood	unknown
 GCF_059614145.1	Kpneumoniae	na	SAMN60512908	Homo sapiens	blood	human_clinical
 GCF_059615455.1	Kpneumoniae	na	SAMN61108416	Aquarana catesbeiana	frog farm sediment	animal
 GCF_059615515.1	Kpneumoniae	na	SAMN61108414	Aquarana catesbeiana	frog farm sediment	animal
@@ -9086,7 +9086,7 @@ GCF_060595675.1	Kpneumoniae	na	SAMN62311426	Homo sapiens	liver abscess	human_cli
 GCF_060694405.1	Kpneumoniae	na	SAMN62590419	Homo sapiens		human_unspecified
 GCF_060794175.1	Kpneumoniae	na	SAMN54245614	Homo sapiens	sputum	human_clinical
 GCF_060804035.1	Kpneumoniae	na	SAMN54325314	Homo sapiens	skin and soft tissue	human_clinical
-GCF_060804075.1	Kpneumoniae	na	SAMN54325313	Homo sapiens	urinary tract	human_unspecified
+GCF_060804075.1	Kpneumoniae	na	SAMN54325313	Homo sapiens	urinary tract	human_clinical
 GCF_061110345.1	Kpneumoniae	na	SAMN44322961	Homo sapiens	Drain fluid	human_unspecified
 GCF_061110395.1	Kpneumoniae	na	SAMN43879077	Homo sapiens	Pelvic abscess	human_clinical
 GCF_061110765.1	Kpneumoniae	na	SAMN44348329	Homo sapiens	Femur abscess	human_clinical
@@ -9117,14 +9117,14 @@ GCF_062023677.1	Kpneumoniae	na	SAMN63274982	Homo sapiens		human_unspecified
 GCF_062023698.1	Kpneumoniae	na	SAMN63272836	Homo sapiens		human_unspecified
 GCF_062023711.1	Kpneumoniae	na	SAMN54134050	Homo sapiens	gallbladder puncture fluid	human_unspecified
 GCF_062029962.1	Kpneumoniae	na	SAMN62900822	Homo sapiens	sputum	human_clinical
-GCF_062039258.1	Kpneumoniae	na	SAMN63626990		sputum	human_clinical
-GCF_062039259.1	Kpneumoniae	na	SAMN63626988		urine	human_clinical
-GCF_062039275.1	Kpneumoniae	na	SAMN63626991		sputum	human_clinical
-GCF_062039276.1	Kpneumoniae	na	SAMN63626989		urine	human_clinical
-GCF_062039277.1	Kpneumoniae	na	SAMN63626994		sputum	human_clinical
-GCF_062039278.1	Kpneumoniae	na	SAMN63626995		sputum	human_clinical
-GCF_062039280.1	Kpneumoniae	na	SAMN63626993		sputum	human_clinical
-GCF_062039283.1	Kpneumoniae	na	SAMN63626992		sputum	human_clinical
+GCF_062039258.1	Kpneumoniae	na	SAMN63626990		sputum	unknown
+GCF_062039259.1	Kpneumoniae	na	SAMN63626988		urine	unknown
+GCF_062039275.1	Kpneumoniae	na	SAMN63626991		sputum	unknown
+GCF_062039276.1	Kpneumoniae	na	SAMN63626989		urine	unknown
+GCF_062039277.1	Kpneumoniae	na	SAMN63626994		sputum	unknown
+GCF_062039278.1	Kpneumoniae	na	SAMN63626995		sputum	unknown
+GCF_062039280.1	Kpneumoniae	na	SAMN63626993		sputum	unknown
+GCF_062039283.1	Kpneumoniae	na	SAMN63626992		sputum	unknown
 GCF_062045629.1	Kpneumoniae	na	SAMN63817553		Homo spaniens	unknown
 GCF_062052440.1	Kpneumoniae	na	SAMN63805491	Homo sapiens	Human feces	human_stool
 GCF_062052460.1	Kpneumoniae	na	SAMN61880625	Canis lupus familiaris	urine	animal
@@ -9133,7 +9133,7 @@ GCF_062056737.1	Kpneumoniae	BSI	SAMN61001404	Homo sapiens	blood	human_clinical
 GCF_062056738.1	Kpneumoniae	na	SAMN61001407	Homo sapiens	Rectal swab	human_clinical
 GCF_062057561.1	Kpneumoniae	na	SAMN64267329	Tiger		animal
 GCF_062057562.1	Kpneumoniae	na	SAMN64267362	Tiger		animal
-GCF_062057568.1	Kpneumoniae	na	SAMN64267954		environmental swab from enclosure railing	human_clinical
+GCF_062057568.1	Kpneumoniae	na	SAMN64267954		environmental swab from enclosure railing	environment
 GCF_062072401.1	Kpneumoniae	na	SAMN63192699		chicken meat	food
 GCF_062072402.1	Kpneumoniae	na	SAMN63192698		chicken meat	food
 GCF_062075169.1	Kpneumoniae	na	SAMN57316775	Homo sapiens	blood	human_clinical
@@ -9181,7 +9181,7 @@ GCF_062100382.1	Kpneumoniae	T3	SAMN64237094	Homo sapiens	blood	human_clinical
 GCF_062100385.1	Kpneumoniae	T2	SAMN64237093	Homo sapiens	drainage fluid	human_unspecified
 GCF_062100406.1	Kpneumoniae	548	SAMN62605690	mising	laboratory collection	animal
 GCF_062100407.1	Kpneumoniae	589	SAMN62605691	mising	laboratory collection	animal
-GCF_062101964.1	Kpneumoniae	na	SAMN65209710		hospital	human_clinical
+GCF_062101964.1	Kpneumoniae	na	SAMN65209710		hospital	unknown
 GCF_062101965.1	Kpneumoniae	na	SAMN65209729	Homo sapiens		human_unspecified
 GCF_062102029.1	Kpneumoniae	15K2	SAMN65329490	Homo sapiens	neonatal feces, NICU	human_stool
 GCF_062105493.1	Kpneumoniae	na	SAMN52392050	dog	Hemoculture	animal
@@ -9241,7 +9241,7 @@ GCF_900635125.1	Kpneumoniae	na	SAMEA3251435	missing	not available: to be reporte
 GCF_900635995.1	Kpneumoniae	na	SAMEA3368254	missing	not available: to be reported later	unknown
 GCF_900636455.1	Kpneumoniae	na	SAMEA3597594	missing	not available: to be reported later	unknown
 GCF_901421925.1	Kpneumoniae	na	SAMEA3368261	missing	missing	unknown
-GCF_901422065.1	Kpneumoniae	na	SAMEA3492649	missing	urine	human_clinical
+GCF_901422065.1	Kpneumoniae	na	SAMEA3492649	missing	urine	unknown
 GCF_902723705.1	Kpneumoniae	Kpn2166	SAMEA6081871	Homo sapiens	stool	human_stool
 GCF_902827215.1	Kpneumoniae	SB5881	SAMEA6634591	Homo sapiens	blood	human_clinical
 GCF_903936275.2	Kpneumoniae	IMP76	SAMEA6990795	Homo sapiens		human_unspecified
@@ -9471,7 +9471,7 @@ GCF_000953495.1	Salmonella	na	SAMEA3106395	chicken	Central Veterinary Lab, Weybr
 GCF_001931555.1	Salmonella	na	SAMN04285042	Gallus gallus	missing	animal
 GCF_001931575.1	Salmonella	na	SAMN04364590		comminuted chicken	animal
 GCF_001931595.1	Salmonella	na	SAMN03988471		chicken breast	food
-GCF_001931615.1	Salmonella	2014am-3028	SAMN05255999	missing	clinical	human_clinical
+GCF_001931615.1	Salmonella	2014am-3028	SAMN05255999	missing	clinical	unknown
 GCF_002863785.1	Salmonella	na	SAMN03463818		creek water	environment
 GCF_010919335.1	Salmonella	na	SAMN13850655	Homo sapiens	stool sample	human_stool
 GCF_013377315.1	Salmonella	na	SAMN11355818		chicken	animal
@@ -9525,7 +9525,7 @@ GCF_045291575.1	Salmonella	na	SAMN40424041	Homo sapiens		human_unspecified
 GCF_045291595.1	Salmonella	na	SAMN40424057	Dog		animal
 GCF_045291605.1	Salmonella	na	SAMN40424058	Chicken		animal
 GCF_045291615.1	Salmonella	na	SAMN40424067	Chicken		animal
-GCF_045821975.1	Salmonella	na	SAMN44848293		Rectal swab	human_clinical
+GCF_045821975.1	Salmonella	na	SAMN44848293		Rectal swab	unknown
 GCF_047946865.1	Salmonella	na	SAMN43299329		Domestic shorthair cat- abscess in the cat lung	animal
 GCF_048018295.1	Salmonella	na	SAMN46506130		comminuted beef	unknown
 GCF_048296785.1	Salmonella	na	SAMN46912174		Food: retail chicken meat	food
@@ -9716,8 +9716,8 @@ GCF_001611325.1	Saureus	na	SAMN04166494	Homo sapiens	83-year old woman with a hi
 GCF_001611345.1	Saureus	na	SAMN04166543	Homo sapiens	83-year old woman with a hip prosthesis infection	human_stool
 GCF_001611365.1	Saureus	na	SAMN04166544	Homo sapiens	88-year old man presenting knee prosthesis infection	human_stool
 GCF_001611385.1	Saureus	na	SAMN04166545	Homo sapiens	88-year old man presenting knee prosthesis infection	human_stool
-GCF_001611405.1	Saureus	na	SAMN04166246	Homo sapiens	26-year old man with an implant associated osteitis	human_clinical
-GCF_001611425.1	Saureus	na	SAMN04166389	Homo sapiens	26-year old man with an implant associated osteitis	human_clinical
+GCF_001611405.1	Saureus	na	SAMN04166246	Homo sapiens	26-year old man with an implant associated osteitis	human_unspecified
+GCF_001611425.1	Saureus	na	SAMN04166389	Homo sapiens	26-year old man with an implant associated osteitis	human_unspecified
 GCF_001618305.1	Saureus	na	SAMN04590098	Homo sapiens	unavailable	human_unspecified
 GCF_001640885.1	Saureus	na	SAMN03742530	Homo sapiens	blood	human_clinical
 GCF_001640905.1	Saureus	sequencing	SAMN04219574	Homo sapiens	blood	human_clinical
@@ -9734,7 +9734,7 @@ GCF_001717725.1	Saureus	na	SAMN04964640	Homo sapiens	Purulent absess from milita
 GCF_001717975.2	Saureus	na	SAMN04966147	Homo sapiens	purulent absess from military trainee	human_unspecified
 GCF_001725965.1	Saureus	na	SAMN04046233	Homo sapiens	blood	human_clinical
 GCF_001735655.2	Saureus	na	SAMN04966146	Homo sapiens	purulent abscess	human_clinical
-GCF_001879545.1	Saureus	na	SAMN04243988		blood	human_clinical
+GCF_001879545.1	Saureus	na	SAMN04243988		blood	unknown
 GCF_001880265.1	Saureus	na	SAMN04263915	Homo sapiens	nasopharyngeal swab	human_clinical
 GCF_001887075.1	Saureus	E154	SAMN04276964		chicken drumstick	animal
 GCF_001900185.1	Saureus	RN1	SAMN06062108	missing	strain HG001 was generated by Silvia Herbert in 2010 in the Microbial Genetics department of University of Tubingen, Germany; Herbert received the parental strain NCTC8325 from Richard Novick (NYU Langone Medical Center); parental strain NCTC8325 was isolated in 1960 from a sepsis patient at Colindale, Central Public Health Laboratory, London, UK	human_clinical
@@ -9781,12 +9781,12 @@ GCF_002355355.1	Saureus	na	SAMD00043228	Homo sapiens		human_unspecified
 GCF_002356675.1	Saureus	na	SAMD00034144	Homo sapiens		human_unspecified
 GCF_002386245.1	Saureus	na	SAMN07312456	Homo sapiens	human	human_unspecified
 GCF_002442975.1	Saureus	na	SAMN06703161	Homo sapiens	pus	human_clinical
-GCF_002633765.1	Saureus	na	SAMN03763930		environmental swab sponge bakery mixing bowl outside	human_clinical
-GCF_002633785.1	Saureus	na	SAMN03763942		environmental swab sponge bakery light switches on wall	human_clinical
+GCF_002633765.1	Saureus	na	SAMN03763930		environmental swab sponge bakery mixing bowl outside	environment
+GCF_002633785.1	Saureus	na	SAMN03763942		environmental swab sponge bakery light switches on wall	environment
 GCF_002633805.1	Saureus	na	SAMN03763945		bakery environment concentrated whipped topping	environment
-GCF_002633825.1	Saureus	na	SAMN03763946		environmental swab sponge bakery assembly production room	human_clinical
+GCF_002633825.1	Saureus	na	SAMN03763946		environmental swab sponge bakery assembly production room	environment
 GCF_002633845.1	Saureus	na	SAMN03763978		bakery environment bottom metal shelf on table used for making birthday cake	environment
-GCF_002633865.1	Saureus	na	SAMN03763989		environmental swab sponge bakery hallway	human_clinical
+GCF_002633865.1	Saureus	na	SAMN03763989		environmental swab sponge bakery hallway	environment
 GCF_002786465.1	Saureus	na	SAMN07310520	Homo sapiens	bone	human_clinical
 GCF_002786535.1	Saureus	na	SAMN07310553	Homo sapiens	bone	human_clinical
 GCF_002803885.1	Saureus	na	SAMN08024196	Homo sapiens	Infection	human_stool
@@ -9794,13 +9794,13 @@ GCF_002850395.1	Saureus	na	SAMN06702660		bovine milk	food
 GCF_002850415.1	Saureus	na	SAMN06702662		Buffalo Milk	food
 GCF_002895385.1	Saureus	na	SAMN06130958	missing	missing	unknown
 GCF_002952015.1	Saureus	na	SAMN06689951	bovine	milk	food
-GCF_003010875.1	Saureus	na	SAMN06578843		blood	human_clinical
+GCF_003010875.1	Saureus	na	SAMN06578843		blood	unknown
 GCF_003029645.1	Saureus	na	SAMN08663439		biological fluid	unknown
 GCF_003030065.1	Saureus	na	SAMN08668672		tissue and/or biological fluid swine	animal
 GCF_003030085.1	Saureus	na	SAMN08663436		biological fluid	unknown
 GCF_003030225.1	Saureus	na	SAMN08663447	Bos taurus	cow (Bos taurus)	animal
 GCF_003031285.1	Saureus	na	SAMN07684573	Homo sapiens		human_unspecified
-GCF_003031425.1	Saureus	na	SAMN03763991		environmental swab sponge bakery assembly production room	human_clinical
+GCF_003031425.1	Saureus	na	SAMN03763991		environmental swab sponge bakery assembly production room	environment
 GCF_003031485.1	Saureus	na	SAMN06480776	Homo sapiens	Tracheal secretion	human_clinical
 GCF_003073395.1	Saureus	na	SAMN08963293		Individual compounds of essential oils	unknown
 GCF_003073415.1	Saureus	na	SAMN08963276		Individual compounds of essential oils	unknown
@@ -9964,10 +9964,10 @@ GCF_008693765.1	Saureus	na	SAMN11056375	Homo sapiens	clinical isolate	human_clin
 GCF_009176765.1	Saureus	na	SAMD00164374	Homo sapiens		human_unspecified
 GCF_009176785.1	Saureus	na	SAMD00164376	Homo sapiens		human_unspecified
 GCF_009176875.1	Saureus	na	SAMD00164378	Homo sapiens		human_unspecified
-GCF_009650155.1	Saureus	na	SAMN03763989		environmental swab sponge bakery hallway	human_clinical
+GCF_009650155.1	Saureus	na	SAMN03763989		environmental swab sponge bakery hallway	environment
 GCF_009684655.1	Saureus	na	SAMN13011721	Homo sapiens	blood	human_clinical
-GCF_009728755.1	Saureus	na	SAMN10250996	Homo sapiens	83-year-old man	human_clinical
-GCF_009728775.1	Saureus	na	SAMN10251108	Homo sapiens	83-year-old man	human_clinical
+GCF_009728755.1	Saureus	na	SAMN10250996	Homo sapiens	83-year-old man	human_unspecified
+GCF_009728775.1	Saureus	na	SAMN10251108	Homo sapiens	83-year-old man	human_unspecified
 GCF_009731595.1	Saureus	na	SAMD00071152			unknown
 GCF_009739675.1	Saureus	na	SAMN10374695	Homo sapiens	blood	human_clinical
 GCF_009739695.1	Saureus	na	SAMN10374694	Homo sapiens	blood	human_clinical
@@ -10317,13 +10317,13 @@ GCF_022693325.1	Saureus	na	SAMN26026634	Homo sapiens	urine	human_clinical
 GCF_022699245.1	Saureus	na	SAMN26754767	Homo sapiens	skin	human_clinical
 GCF_022699265.1	Saureus	na	SAMN26754981	Homo sapiens	skin	human_clinical
 GCF_022699285.1	Saureus	na	SAMN26754980	Homo sapiens	skin	human_clinical
-GCF_022809795.1	Saureus	na	SAMN26665714		sputum	human_clinical
+GCF_022809795.1	Saureus	na	SAMN26665714		sputum	unknown
 GCF_022832755.1	Saureus	na	SAMN27065489	Homo sapiens	blood	human_clinical
 GCF_022832775.1	Saureus	na	SAMN27067580	not applicable		unknown
 GCF_022832835.1	Saureus	na	SAMN27065448	Homo sapiens	sputum	human_clinical
 GCF_022869625.1	Saureus	na	SAMN14078797	missing	missing	unknown
 GCF_022870005.1	Saureus	na	SAMN14078796	missing	missing	unknown
-GCF_022870465.1	Saureus	na	SAMN20104198	missing	wound	human_clinical
+GCF_022870465.1	Saureus	na	SAMN20104198	missing	wound	unknown
 GCF_022870625.1	Saureus	na	SAMN16710839	Homo sapiens	blood	human_clinical
 GCF_023170025.1	Saureus	na	SAMD00436748	Homo sapiens		human_unspecified
 GCF_023170045.1	Saureus	na	SAMD00225532			unknown
@@ -10349,7 +10349,7 @@ GCF_024363465.1	Saureus	na	SAMD00291291			unknown
 GCF_024363485.1	Saureus	na	SAMD00291293			unknown
 GCF_024363505.1	Saureus	na	SAMD00291296			unknown
 GCF_024399355.1	Saureus	na	SAMN19239046		rice	unknown
-GCF_024399375.1	Saureus	na	SAMN19239059		Anal Swab	human_clinical
+GCF_024399375.1	Saureus	na	SAMN19239059		Anal Swab	unknown
 GCF_024612055.1	Saureus	na	SAMN24919645	Homo sapiens	pus	human_clinical
 GCF_024723375.2	Saureus	na	SAMN30160142	Homo sapiens		human_unspecified
 GCF_024734775.1	Saureus	na	SAMN30333622	Homo sapiens	ear discharge	human_clinical
@@ -10416,7 +10416,7 @@ GCF_026546985.1	Saureus	na	SAMN27760544	Environment	pig farm dust	animal
 GCF_026547005.1	Saureus	na	SAMN27760543	Homo sapiens	Nose	human_unspecified
 GCF_026547035.1	Saureus	na	SAMN27760542	Homo sapiens	Nose	human_unspecified
 GCF_026547055.1	Saureus	na	SAMN27760541	Homo sapiens	Nose	human_unspecified
-GCF_026547075.1	Saureus	na	SAMN27760540	Homo sapiens	Urinairy tract	human_unspecified
+GCF_026547075.1	Saureus	na	SAMN27760540	Homo sapiens	Urinairy tract	human_clinical
 GCF_026547095.1	Saureus	na	SAMN27760539	Homo sapiens	Nose	human_unspecified
 GCF_026547145.1	Saureus	na	SAMN27760538	Homo sapiens	Nose	human_unspecified
 GCF_026547185.1	Saureus	na	SAMN27760537	Homo sapiens	Pus	human_clinical
@@ -10761,7 +10761,7 @@ GCF_039622745.1	Saureus	na	SAMN41090362	Homo sapiens	Diagnostic sample (Swab)	hu
 GCF_039830175.1	Saureus	na	SAMN41318540	Homo sapiens	blood	human_clinical
 GCF_040047685.1	Saureus	na	SAMN38221212	Homo sapiens	blood	human_clinical
 GCF_040254315.1	Saureus	na	SAMN41788668		missing	unknown
-GCF_040315025.1	Saureus	na	SAMN39141515	not applicable	Surfaces - hospitalization	human_clinical
+GCF_040315025.1	Saureus	na	SAMN39141515	not applicable	Surfaces - hospitalization	environment
 GCF_040315155.1	Saureus	na	SAMN39141512	Equus caballus	Surgical wound swab	animal
 GCF_040361185.1	Saureus	na	SAMN38203453		breast puncture fluid	unknown
 GCF_040361455.1	Saureus	na	SAMN38203454		breast puncture fluid	unknown
@@ -10835,7 +10835,7 @@ GCF_041697965.1	Saureus	na	SAMN41318537	Homo sapiens	blood	human_clinical
 GCF_041697975.1	Saureus	na	SAMN43213421	Homo sapiens	blood	human_clinical
 GCF_041697985.1	Saureus	na	SAMN43213414	Homo sapiens	blood	human_clinical
 GCF_041714665.1	Saureus	na	SAMN41326866	not collected	Implant	unknown
-GCF_041714675.1	Saureus	na	SAMN41326870	not collected	Right knee joint	human_clinical
+GCF_041714675.1	Saureus	na	SAMN41326870	not collected	Right knee joint	unknown
 GCF_041729565.1	Saureus	na	SAMN42208606	Bos taurus	Milk sample from Aseptic Quarter of Cow	food
 GCF_041733125.1	Saureus	na	SAMN41326869	not collected	not applicable	unknown
 GCF_041733575.1	Saureus	na	SAMN41326867	not collected	not applicable	unknown
@@ -10855,14 +10855,14 @@ GCF_042078115.1	Saureus	na	SAMN39326608	bovine	milk	food
 GCF_042193205.1	Saureus	na	SAMN32216970		missing	unknown
 GCF_042753635.1	Saureus	na	SAMN43989117		environmental	environment
 GCF_044496705.1	Saureus	na	SAMN44445338	Bos taurus	milk	food
-GCF_044497995.1	Saureus	na	SAMN44484674		porcin nasal	human_clinical
+GCF_044497995.1	Saureus	na	SAMN44484674		porcin nasal	unknown
 GCF_044789125.1	Saureus	na	SAMN44286664	Homo sapiens	purulent discharge	human_unspecified
 GCF_045009735.1	Saureus	na	SAMN33578969	dog	wound	animal
 GCF_045009745.1	Saureus	na	SAMN33578968	dog	wound	animal
 GCF_045010355.1	Saureus	na	SAMN33578967	dog	wound	animal
 GCF_045010375.1	Saureus	na	SAMN33578966	dog	wound	animal
 GCF_045011635.1	Saureus	na	SAMN33818444	Homo sapiens		human_unspecified
-GCF_045278255.1	Saureus	na	SAMN35628883		hospital	human_clinical
+GCF_045278255.1	Saureus	na	SAMN35628883		hospital	unknown
 GCF_045345275.1	Saureus	na	SAMN40453078	Homo sapiens		human_unspecified
 GCF_045346175.1	Saureus	na	SAMN40554524	Homo sapiens		human_unspecified
 GCF_045346275.1	Saureus	na	SAMN40554525	Homo sapiens		human_unspecified
@@ -11075,8 +11075,8 @@ GCF_050423585.1	Saureus	na	SAMN48251357	Capra hircus	milk sample	food
 GCF_050424235.1	Saureus	na	SAMN48251356	Homo sapiens	blood culture	human_clinical
 GCF_050424305.1	Saureus	na	SAMN48251355	Homo sapiens	diagnostic, swab	human_clinical
 GCF_050425195.1	Saureus	na	SAMN48251354	Homo sapiens	diagnostic, swab	human_clinical
-GCF_050568875.1	Saureus	na	SAMN48537165		deep wound (hip)	human_clinical
-GCF_050570885.1	Saureus	na	SAMN48537162		clinical isolate	human_clinical
+GCF_050568875.1	Saureus	na	SAMN48537165		deep wound (hip)	unknown
+GCF_050570885.1	Saureus	na	SAMN48537162		clinical isolate	unknown
 GCF_050572365.1	Saureus	na	SAMN48537170		Tracheostoma	unknown
 GCF_050598085.1	Saureus	na	SAMN48403489	Homo sapiens	nasopharyngeal swab	human_clinical
 GCF_050598095.1	Saureus	na	SAMN48403498	Homo sapiens	nasopharyngeal swab	human_clinical
@@ -11208,7 +11208,7 @@ GCF_053165835.1	Saureus	na	SAMN42883078	Homo sapiens	blood	human_clinical
 GCF_053165845.1	Saureus	na	SAMN42883077	Homo sapiens	blood	human_clinical
 GCF_053215915.1	Saureus	na	SAMN50926487	Homo sapiens	Lungs	human_clinical
 GCF_053238225.1	Saureus	na	SAMN20518718		Pig nasal swab	animal
-GCF_053238235.1	Saureus	na	SAMN20518719		Slaughterhouse environmental swab	human_clinical
+GCF_053238235.1	Saureus	na	SAMN20518719		Slaughterhouse environmental swab	environment
 GCF_053348635.1	Saureus	na	SAMN52864082		Culture with antimicrbial peptide EWAMPR	unknown
 GCF_053503295.1	Saureus	na	SAMN52856924	Homo sapiens	blood	human_clinical
 GCF_053503315.1	Saureus	na	SAMN49880615	Homo sapiens	blood	human_clinical
@@ -11223,7 +11223,7 @@ GCF_053878195.1	Saureus	na	SAMN50743369	Homo sapiens	nasal swab	human_clinical
 GCF_053878235.1	Saureus	na	SAMN50743367	Homo sapiens	nasal swab	human_clinical
 GCF_054392195.1	Saureus	na	SAMN23247394	Homo sapiens	blood	human_clinical
 GCF_054880935.1	Saureus	na	SAMN53175989		milk	food
-GCF_054906195.1	Saureus	na	SAMN51152089		hospital	human_clinical
+GCF_054906195.1	Saureus	na	SAMN51152089		hospital	unknown
 GCF_054906205.1	Saureus	na	SAMN26499441		food	food
 GCF_054906305.1	Saureus	na	SAMN23139168		Environment	environment
 GCF_054906315.1	Saureus	na	SAMN23139167		Environment	environment
@@ -11245,9 +11245,9 @@ GCF_054906625.1	Saureus	na	SAMN23139152	Homo sapiens	Skin swab	human_clinical
 GCF_054908855.1	Saureus	na	SAMN39240522	Homo sapiens	missing	human_unspecified
 GCF_054909145.1	Saureus	na	SAMN39240520	Homo sapiens	missing	human_unspecified
 GCF_054911445.1	Saureus	na	SAMN46522833	Homo sapiens	blood, man, 47 years	human_clinical
-GCF_054968625.1	Saureus	na	SAMN51155644	missing	hospital	human_clinical
+GCF_054968625.1	Saureus	na	SAMN51155644	missing	hospital	unknown
 GCF_055269035.1	Saureus	na	SAMN54305793	cow	milk	food
-GCF_055378375.1	Saureus	na	SAMD00893571		clinical isolate	human_clinical
+GCF_055378375.1	Saureus	na	SAMD00893571		clinical isolate	unknown
 GCF_055379745.1	Saureus	na	SAMD00825218	Homo sapiens	nasal	human_clinical
 GCF_055382965.1	Saureus	na	SAMD01611079		missing	unknown
 GCF_055385785.1	Saureus	na	SAMD01611072		missing	unknown
@@ -11431,9 +11431,9 @@ GCF_057654195.1	Saureus	na	SAMN59047647	Homo sapiens	blood	human_clinical
 GCF_057654215.1	Saureus	na	SAMN59047642	Homo sapiens	blood	human_clinical
 GCF_057654835.1	Saureus	na	SAMN59047634	Homo sapiens	blood	human_clinical
 GCF_057856865.1	Saureus	na	SAMN59047571	Homo sapiens	blood	human_clinical
-GCF_058068225.1	Saureus	na	SAMN60385257		phage-resistant derivative of methicillin-resistant Staphylococcus aureus clinical isolate	human_clinical
+GCF_058068225.1	Saureus	na	SAMN60385257		phage-resistant derivative of methicillin-resistant Staphylococcus aureus clinical isolate	unknown
 GCF_058068245.1	Saureus	na	SAMN60385051		bovine milk	food
-GCF_058068285.1	Saureus	na	SAMN60385730		phage-resistant derivative of methicillin-resistant Staphylococcus aureus clinical isolate	human_clinical
+GCF_058068285.1	Saureus	na	SAMN60385730		phage-resistant derivative of methicillin-resistant Staphylococcus aureus clinical isolate	unknown
 GCF_058182255.1	Saureus	na	SAMN47812918	Homo sapiens		human_unspecified
 GCF_058182265.1	Saureus	na	SAMN47812917	Homo sapiens		human_unspecified
 GCF_058182285.1	Saureus	na	SAMN47812916	Homo sapiens		human_unspecified
@@ -11573,7 +11573,7 @@ GCF_062064928.1	Saureus	na	SAMN61579193		Farm professional	environment
 GCF_062064929.1	Saureus	na	SAMN61579191		Pig(pork)	animal
 GCF_062064930.1	Saureus	na	SAMN61579192		Farm professional	environment
 GCF_062064931.1	Saureus	na	SAMN61579190		Pig(pork)	animal
-GCF_062064932.1	Saureus	na	SAMN61579189		Clinic	human_clinical
+GCF_062064932.1	Saureus	na	SAMN61579189		Clinic	unknown
 GCF_062064933.1	Saureus	na	SAMN61579188		pig	animal
 GCF_062064934.1	Saureus	na	SAMN61579187		pig	animal
 GCF_062064935.1	Saureus	na	SAMN61579186		Slaughterhouse professional	unknown
@@ -11585,11 +11585,11 @@ GCF_062064940.1	Saureus	na	SAMN61600679		Farm professional	environment
 GCF_062064941.1	Saureus	na	SAMN61600680		Farm professional	environment
 GCF_062064942.1	Saureus	na	SAMN61600678		Farm professional	environment
 GCF_062064943.1	Saureus	na	SAMN61600676		Pig(pork)	animal
-GCF_062064944.1	Saureus	na	SAMN61600675		Clinic	human_clinical
+GCF_062064944.1	Saureus	na	SAMN61600675		Clinic	unknown
 GCF_062064945.1	Saureus	na	SAMN61600677		Pig(pork)	animal
-GCF_062064946.1	Saureus	na	SAMN61600674		Clinic	human_clinical
+GCF_062064946.1	Saureus	na	SAMN61600674		Clinic	unknown
 GCF_062064947.1	Saureus	na	SAMN61600672		pig	animal
-GCF_062064948.1	Saureus	na	SAMN61600673		Clinic	human_clinical
+GCF_062064948.1	Saureus	na	SAMN61600673		Clinic	unknown
 GCF_062064952.1	Saureus	na	SAMN61600671		pig	animal
 GCF_062064953.1	Saureus	na	SAMN61600669		Farm professional	environment
 GCF_062064956.1	Saureus	na	SAMN61600670		pig	animal
@@ -11757,8 +11757,8 @@ GCF_002850515.1	Efaecium	na	SAMN07211315	Homo sapiens		human_unspecified
 GCF_002880635.1	Efaecium	na	SAMN06252387			unknown
 GCF_002973755.2	Efaecium	na	SAMN08093650	Homo sapiens	Rectal swab	human_clinical
 GCF_002983785.1	Efaecium	na	SAMN06173336	Homo sapiens	blood	human_clinical
-GCF_003020685.1	Efaecium	na	SAMN08628413	Homo sapiens	not_blood	human_clinical
-GCF_003020705.1	Efaecium	na	SAMN08628411	Homo sapiens	not_blood	human_clinical
+GCF_003020685.1	Efaecium	na	SAMN08628413	Homo sapiens	not_blood	human_unspecified
+GCF_003020705.1	Efaecium	na	SAMN08628411	Homo sapiens	not_blood	human_unspecified
 GCF_003020725.1	Efaecium	na	SAMN08628410	Homo sapiens	blood	human_clinical
 GCF_003020745.1	Efaecium	na	SAMN08628409	Homo sapiens	blood	human_clinical
 GCF_003020765.1	Efaecium	na	SAMN08628412	Homo sapiens	blood	human_clinical
@@ -12052,11 +12052,11 @@ GCF_056619795.1	Efaecium	na	SAMN56793222	Homo sapiens	blood	human_clinical
 GCF_056619865.1	Efaecium	na	SAMN56793732	Homo sapiens	blood	human_clinical
 GCF_056745515.1	Efaecium	na	SAMN54156781	Homo sapiens	urine	human_clinical
 GCF_056825595.1	Efaecium	na	SAMN42278251		Mixed alfalfa silage	unknown
-GCF_057218985.1	Efaecium	na	SAMN57443460		Wound swab	human_clinical
+GCF_057218985.1	Efaecium	na	SAMN57443460		Wound swab	unknown
 GCF_057366675.1	Efaecium	na	SAMN55045560	Homo sapiens		human_unspecified
 GCF_057732955.1	Efaecium	na	SAMN60238508	Homo sapiens	urine	human_clinical
 GCF_058071505.1	Efaecium	na	SAMN57420212		wastewater	environment
-GCF_058071585.1	Efaecium	na	SAMN57420326		bloodstream	human_clinical
+GCF_058071585.1	Efaecium	na	SAMN57420326		bloodstream	unknown
 GCF_059696715.1	Efaecium	na	SAMD00154140	Homo sapiens		human_unspecified
 GCF_059815445.1	Efaecium	na	SAMN61179599		wastewater	environment
 GCF_059815465.1	Efaecium	na	SAMN61179598		wastewater	environment
@@ -12485,13 +12485,13 @@ GCF_025989775.1	Cperfringens	na	SAMD00523266			unknown
 GCF_028743735.1	Cperfringens	na	SAMN33244154	Homo sapiens		human_unspecified
 GCF_028867175.1	Cperfringens	na	SAMN33306092	sheep		animal
 GCF_029233855.1	Cperfringens	na	SAMN28005067	goat		animal
-GCF_029541585.1	Cperfringens	na	SAMN33819949		Hospital wastewater	human_clinical
-GCF_029580675.1	Cperfringens	na	SAMN33820436		Hospital wastewater	human_clinical
-GCF_029580775.1	Cperfringens	na	SAMN33824413		Hospital wastewater	human_clinical
-GCF_029580795.1	Cperfringens	na	SAMN33826306		Hospital wastewater	human_clinical
-GCF_029580815.1	Cperfringens	na	SAMN33826312		Hospital wastewater	human_clinical
-GCF_029580895.1	Cperfringens	na	SAMN33824391		Hospital wastewater	human_clinical
-GCF_029581155.1	Cperfringens	na	SAMN33826337		Hospital wastewater	human_clinical
+GCF_029541585.1	Cperfringens	na	SAMN33819949		Hospital wastewater	environment
+GCF_029580675.1	Cperfringens	na	SAMN33820436		Hospital wastewater	environment
+GCF_029580775.1	Cperfringens	na	SAMN33824413		Hospital wastewater	environment
+GCF_029580795.1	Cperfringens	na	SAMN33826306		Hospital wastewater	environment
+GCF_029580815.1	Cperfringens	na	SAMN33826312		Hospital wastewater	environment
+GCF_029580895.1	Cperfringens	na	SAMN33824391		Hospital wastewater	environment
+GCF_029581155.1	Cperfringens	na	SAMN33826337		Hospital wastewater	environment
 GCF_032971005.2	Cperfringens	na	SAMN37871927	pig		animal
 GCF_032971105.2	Cperfringens	na	SAMN37871928	pig		animal
 GCF_034080225.1	Cperfringens	na	SAMN38323294	pig	feces	animal
@@ -12693,7 +12693,7 @@ GCF_018460045.1	Salmonella	na	SAMN19104843		stool	unknown
 GCF_019105565.1	Salmonella	na	SAMN20057411	missing	missing	unknown
 GCF_019339425.1	Salmonella	na	SAMN17316236	Gallus gallus		animal
 GCF_019428465.1	Salmonella	na	SAMN20345806	missing	missing	unknown
-GCF_019469485.1	Salmonella	na	SAMN14571954		faecal swabs	human_clinical
+GCF_019469485.1	Salmonella	na	SAMN14571954		faecal swabs	unknown
 GCF_019710375.1	Salmonella	na	SAMN20692191	Homo sapiens	Child feces	human_stool
 GCF_019710395.2	Salmonella	na	SAMN20693596	Homo sapiens	Child feces	human_stool
 GCF_019969195.1	Salmonella	na	SAMN19812513		chicken	animal
@@ -12813,7 +12813,7 @@ GCF_033403855.1	Salmonella	FELIX_MS734	SAMN37648164	missing		unknown
 GCF_034259065.1	Salmonella	na	SAMN38354319		gut	unknown
 GCF_034259085.1	Salmonella	na	SAMN38354716		GUT	unknown
 GCF_034377425.1	Salmonella	na	SAMN37931220	missing		unknown
-GCF_035658395.1	Salmonella	na	SAMN39239504		sputum	human_clinical
+GCF_035658395.1	Salmonella	na	SAMN39239504		sputum	unknown
 GCF_037055435.1	Salmonella	na	SAMN34359772	Nyctereutes procyonoides	intestine	animal
 GCF_038096135.1	Salmonella	na	SAMN40730350	Sus scrofa domesticus	pericardial effusion	animal
 GCF_038396425.1	Salmonella	na	SAMN38777018	Homo sapiens	feces	human_stool
@@ -12859,18 +12859,18 @@ GCF_051059095.1	Salmonella	na	SAMN47475851		south korea, poultry industry	animal
 GCF_051549815.1	Salmonella	na	SAMN50011365	pig	feces	animal
 GCF_052050715.1	Salmonella	na	SAMN42149803		food	food
 GCF_052229965.1	Salmonella	na	SAMN50301771		pork	unknown
-GCF_052400725.1	Salmonella	na	SAMN48737547		Homogenized tissue	human_clinical
-GCF_052400735.1	Salmonella	na	SAMN48737546		Homogenized tissue	human_clinical
-GCF_052401025.1	Salmonella	na	SAMN48737544		Homogenized tissue	human_clinical
-GCF_052401035.1	Salmonella	na	SAMN48737545		Homogenized tissue	human_clinical
-GCF_052401285.1	Salmonella	na	SAMN48737543		Homogenized tissue	human_clinical
-GCF_052401295.1	Salmonella	na	SAMN48737542		Homogenized tissue	human_clinical
-GCF_052401545.1	Salmonella	na	SAMN48737541		Homogenized tissue	human_clinical
-GCF_052401555.1	Salmonella	na	SAMN48737540		Homogenized tissue	human_clinical
-GCF_052401815.1	Salmonella	na	SAMN48737539		Homogenized tissue	human_clinical
-GCF_052401825.1	Salmonella	na	SAMN48737538		Homogenized tissue	human_clinical
-GCF_052402075.1	Salmonella	na	SAMN48737537		Homogenized tissue	human_clinical
-GCF_052402085.1	Salmonella	na	SAMN48737536		Homogenized tissue	human_clinical
+GCF_052400725.1	Salmonella	na	SAMN48737547		Homogenized tissue	unknown
+GCF_052400735.1	Salmonella	na	SAMN48737546		Homogenized tissue	unknown
+GCF_052401025.1	Salmonella	na	SAMN48737544		Homogenized tissue	unknown
+GCF_052401035.1	Salmonella	na	SAMN48737545		Homogenized tissue	unknown
+GCF_052401285.1	Salmonella	na	SAMN48737543		Homogenized tissue	unknown
+GCF_052401295.1	Salmonella	na	SAMN48737542		Homogenized tissue	unknown
+GCF_052401545.1	Salmonella	na	SAMN48737541		Homogenized tissue	unknown
+GCF_052401555.1	Salmonella	na	SAMN48737540		Homogenized tissue	unknown
+GCF_052401815.1	Salmonella	na	SAMN48737539		Homogenized tissue	unknown
+GCF_052401825.1	Salmonella	na	SAMN48737538		Homogenized tissue	unknown
+GCF_052402075.1	Salmonella	na	SAMN48737537		Homogenized tissue	unknown
+GCF_052402085.1	Salmonella	na	SAMN48737536		Homogenized tissue	unknown
 GCF_052402355.1	Salmonella	na	SAMN48737535	Homo sapiens	Perianal screening culture	human_unspecified
 GCF_052771625.1	Salmonella	na	SAMN51047865	Pet Dog	urine	animal
 GCF_052954775.1	Salmonella	na	SAMN37259509		human	human_unspecified
@@ -12949,7 +12949,7 @@ GCF_059614095.1	Salmonella	na	SAMN57556881		retail chicken liver	food
 GCF_059739445.1	Salmonella	na	SAMD00264093			unknown
 GCF_059739455.1	Salmonella	na	SAMD00206788			unknown
 GCF_059739465.1	Salmonella	na	SAMD00206787			unknown
-GCF_059772485.1	Salmonella	na	SAMN62003744		liver	human_clinical
+GCF_059772485.1	Salmonella	na	SAMN62003744		liver	unknown
 GCF_060284855.1	Salmonella	na	SAMN43257586		chicken feces, surface swabs and water	animal
 GCF_061231765.1	Salmonella	Sal_923	SAMD01946375	Gallus gallus	Broiler cecal contents	animal
 GCF_061231815.1	Salmonella	Sal_769	SAMD01946374	Gallus gallus	Broiler cecal contents	animal
@@ -12985,12 +12985,12 @@ GCF_030980015.1	Salmonella	na	SAMN37118176		Human stool	human_stool
 GCF_005222465.1	Salmonella	na	SAMN08903161	chicken	Chicken Food	food
 GCF_062052422.1	Campylobacter	na	SAMN63246482		human stool	human_stool
 GCF_000737085.1	Campylobacter	na	SAMN02864993	Gallus gallus		animal
-GCF_000807355.2	Campylobacter	na	SAMN03246887		Beef liver	human_clinical
+GCF_000807355.2	Campylobacter	na	SAMN03246887		Beef liver	unknown
 GCF_000835285.1	Campylobacter	na	SAMN03216760	Homo sapiens	not applicable	human_unspecified
 GCF_000835305.1	Campylobacter	na	SAMN03216761	Homo sapiens	not applicable	human_unspecified
 GCF_000835345.1	Campylobacter	na	SAMN03216762	Homo sapiens	not applicable	human_unspecified
 GCF_000835365.1	Campylobacter	na	SAMN03216759	Homo sapiens	not applicable	human_unspecified
-GCF_000934305.1	Campylobacter	na	SAMN03344735		clinical	human_clinical
+GCF_000934305.1	Campylobacter	na	SAMN03344735		clinical	unknown
 GCF_001299565.1	Campylobacter	na	SAMN03652757	Homo sapiens	Cape Town, South Africa	human_unspecified
 GCF_001299595.1	Campylobacter	na	SAMN03652743	Homo sapiens	Cape Town, South Africa	human_unspecified
 GCF_001686905.1	Campylobacter	na	SAMN04323384		packaged chicken	animal
@@ -13060,7 +13060,7 @@ GCF_047150035.1	Cperfringens	na	SAMD00561052		Cecal contents	unknown
 GCF_047150065.1	Cperfringens	na	SAMD00561051		Cecal contents	unknown
 GCF_047150115.1	Cperfringens	na	SAMD00561050		feces	unknown
 GCF_047150185.1	Cperfringens	na	SAMD00561049		feces	unknown
-GCF_047150235.1	Cperfringens	na	SAMD00561053		Vaginal discharge	human_clinical
+GCF_047150235.1	Cperfringens	na	SAMD00561053		Vaginal discharge	unknown
 GCF_058133535.1	Cperfringens	na	SAMN60548173		yak	unknown
 GCF_022809675.1	Kpneumoniae	na	SAMN26900494	Homo sapiens	hospital	human_clinical
 GCF_000487215.2	Salmonella	na	SAMN01813421		Filter from Dairy Farm	environment
@@ -13336,10 +13336,10 @@ GCF_019468645.1	Salmonella	na	SAMN20518183		food	food
 GCF_061535145.1	Salmonella	na	SAMN61821733		Poultry	animal
 GCF_000742755.1	Kpneumoniae	na	SAMN02982872		Spontaneous rifampin-resistant isolate from ATCC 43816	unknown
 GCF_000775375.1	Kpneumoniae	na	SAMN02720898		missing	unknown
-GCF_000775395.1	Kpneumoniae	na	SAMN02820981		perirectal swab	human_clinical
-GCF_000784945.1	Kpneumoniae	na	SAMN02803823		perirectal swab	human_clinical
-GCF_000784985.1	Kpneumoniae	na	SAMN02820977		perirectal swab	human_clinical
-GCF_000785005.1	Kpneumoniae	na	SAMN02820980		urine	human_clinical
+GCF_000775395.1	Kpneumoniae	na	SAMN02820981		perirectal swab	unknown
+GCF_000784945.1	Kpneumoniae	na	SAMN02803823		perirectal swab	unknown
+GCF_000784985.1	Kpneumoniae	na	SAMN02820977		perirectal swab	unknown
+GCF_000785005.1	Kpneumoniae	na	SAMN02820980		urine	unknown
 GCF_001316565.3	Kpneumoniae	na	SAMN04011426	Homo sapiens	missing	human_unspecified
 GCF_001521895.1	Kpneumoniae	na	SAMN04421276	Homo sapiens	urine	human_clinical
 GCF_001529935.1	Kpneumoniae	na	SAMN04377968	Homo sapiens	blood	human_clinical
@@ -13850,7 +13850,7 @@ GCF_000743055.1	Salmonella	na	SAMN02943517		not isolated	unknown
 GCF_000993725.1	Salmonella	na	SAMN03568791	Homo sapiens	blood	human_clinical
 GCF_001006525.1	Salmonella	YUHS 05-78	SAMN03653812	Homo sapiens	blood-culture	human_clinical
 GCF_001293505.1	Salmonella	na	SAMN03795193	Homo sapiens; female	blood-culture	human_clinical
-GCF_001454965.1	Salmonella	na	SAMN03839051		veinous blood	human_clinical
+GCF_001454965.1	Salmonella	na	SAMN03839051		veinous blood	unknown
 GCF_001540845.1	Salmonella	SO4698-09	SAMEA3506109			unknown
 GCF_001576255.1	Salmonella	na	SAMN03795199	Homo sapiens	stool	human_stool
 GCF_001576275.1	Salmonella	SOHS 02-20	SAMN03798428	Homo sapiens	stool	human_stool
@@ -14457,7 +14457,7 @@ GCF_028735975.1	Salmonella	na	SAMN33218604	Homo sapiens	feces	human_stool
 GCF_032465755.1	Salmonella	na	SAMN36745161	Homo sapiens	blood	human_clinical
 GCF_033613815.1	Salmonella	na	SAMN33769285	Homo sapiens	feces	human_stool
 GCF_033615035.1	Salmonella	na	SAMN33769024	Homo sapiens	blood	human_clinical
-GCF_040784885.1	Salmonella	na	SAMN40213284		environmental swab of broiler flock	human_clinical
+GCF_040784885.1	Salmonella	na	SAMN40213284		environmental swab of broiler flock	environment
 GCF_055390985.1	Salmonella	na	SAMD00899485	Homo sapiens	stool	human_stool
 GCF_001479685.2	Salmonella	na	SAMN02699274		chicken breast	food
 GCF_002952975.1	Salmonella	na	SAMN08322104		Human Feces	human_stool
@@ -14562,7 +14562,7 @@ GCF_002224405.1	Salmonella	na	SAMN07344413		chicken	animal
 GCF_005221485.1	Salmonella	na	SAMN08724823		Diseased Chicken	animal
 GCF_006517035.1	Salmonella	food	SAMN11979402	not collected	chicken	animal
 GCF_006517075.1	Salmonella	food	SAMN11979401	not collected	chicken	animal
-GCF_008330205.1	Salmonella	na	SAMN12287751		anal swab	human_clinical
+GCF_008330205.1	Salmonella	na	SAMN12287751		anal swab	unknown
 GCF_012052085.1	Salmonella	na	SAMN14450160	beef	Beef product	animal
 GCF_012052445.1	Salmonella	na	SAMN14450159	Pork	Pig product	animal
 GCF_012052605.1	Salmonella	na	SAMN14450154	Homo sapiens	Diarrheal patient	human_clinical
@@ -14618,7 +14618,7 @@ GCF_020714885.1	Salmonella	na	SAMN22446299	Homo sapiens	Taiwan	human_unspecified
 GCF_030505735.1	Salmonella	na	SAMN35361206		stool	unknown
 GCF_030505755.1	Salmonella	na	SAMN35361205		stool	unknown
 GCF_030505775.1	Salmonella	na	SAMN35361203		Gallbladder	unknown
-GCF_030505815.1	Salmonella	na	SAMN35361201		urine	human_clinical
+GCF_030505815.1	Salmonella	na	SAMN35361201		urine	unknown
 GCF_030505835.1	Salmonella	na	SAMN35361200		chicken breast	food
 GCF_030505875.1	Salmonella	na	SAMN35361198		chicken breast	food
 GCF_030505895.1	Salmonella	na	SAMN35361197		Chicken Wings	animal
@@ -14905,7 +14905,7 @@ GCF_000272715.4	Salmonella	na	SAMN01765627	Sus scrofa domesticus	swine	animal
 GCF_000272895.2	Salmonella	na	SAMN01813482	Canis lupus familiaris	dog	animal
 GCF_000272815.2	Salmonella	na	SAMN01816117		Turkey, Ground	animal
 GCF_000272835.5	Salmonella	na	SAMN01816118	not applicable	ground beef	food
-GCF_000188955.2	Salmonella	na	SAMN00710608		environmental swab	human_clinical
+GCF_000188955.2	Salmonella	na	SAMN00710608		environmental swab	environment
 GCF_000023665.1	Ecoli	na	SAMN00002656			unknown
 GCF_003697165.2	Ecoli	na	SAMN10252913			unknown
 GCF_000430165.1	Salmonella	na	SAMN02212496		missing	unknown
@@ -14958,10 +14958,10 @@ GCF_024918395.1	Ecoli	na	SAMN28174008	Homo sapiens	blood	human_clinical
 GCF_024918415.1	Ecoli	na	SAMN28174062	Homo sapiens	blood	human_clinical
 GCF_045347945.1	Ecoli	na	SAMN44827053	Homo sapiens	blood	human_clinical
 GCF_045801235.1	Ecoli	na	SAMN44842636	Homo sapiens	blood	human_clinical
-GCF_951802855.1	Ecoli	32	SAMEA112356745	Homo sapiens	Urinary tract	human_unspecified
-GCF_951802865.1	Ecoli	86	SAMEA112356748	Homo sapiens	Urinary tract	human_unspecified
-GCF_951803545.1	Ecoli	46	SAMEA112356747	Homo sapiens	Urinary tract	human_unspecified
-GCF_955652485.1	Ecoli	42	SAMEA112356746	Homo sapiens	Urinary tract	human_unspecified
+GCF_951802855.1	Ecoli	32	SAMEA112356745	Homo sapiens	Urinary tract	human_clinical
+GCF_951802865.1	Ecoli	86	SAMEA112356748	Homo sapiens	Urinary tract	human_clinical
+GCF_951803545.1	Ecoli	46	SAMEA112356747	Homo sapiens	Urinary tract	human_clinical
+GCF_955652485.1	Ecoli	42	SAMEA112356746	Homo sapiens	Urinary tract	human_clinical
 GCF_000968515.1	Ecoli	na	SAMN03371467	Homo sapiens	urine	human_clinical
 GCF_000189455.2	Saureus	na	SAMN02469934			unknown
 GCF_000487575.2	Salmonella	na	SAMN01813417		tomato	unknown
@@ -15147,7 +15147,7 @@ GCF_004847005.1	Salmonella	na	SAMN01816352		yellowfin tuna scrape	unknown
 GCF_004847525.1	Salmonella	na	SAMN01816358		frozen yellowfin tuna nakaochi scrape	unknown
 GCF_004847505.1	Salmonella	na	SAMN01816359		frozen yellowfin tuna nakaochi scrape	unknown
 GCF_000304375.1	Campylobacter	na	SAMEA2271917			unknown
-GCF_000714675.1	Kpneumoniae	na	SAMN02786855		throat/groin	human_clinical
+GCF_000714675.1	Kpneumoniae	na	SAMN02786855		throat/groin	unknown
 GCF_000462995.1	Salmonella	na	SAMN01884234			unknown
 GCF_024397815.1	Kpneumoniae	na	SAMN18721477	Homo sapiens		human_unspecified
 GCF_000296595.1	Saureus	na	SAMN02603722	Homo sapiens	soft tissue infection of skin	human_stool
@@ -15214,7 +15214,7 @@ GCF_000743255.1	Ecoli	na	SAMN02929659		human	human_unspecified
 GCF_000412775.1	Saureus	na	SAMN02603909			unknown
 GCF_000695935.1	Kpneumoniae	na	SAMN02713685		groin	unknown
 GCF_000717515.1	Kpneumoniae	na	SAMN02786856	Homo sapiens	sputum	human_clinical
-GCF_018075085.1	Kpneumoniae	na	SAMN02138579	missing	urine	human_clinical
+GCF_018075085.1	Kpneumoniae	na	SAMN02138579	missing	urine	unknown
 GCF_000730345.1	Ecoli	na	SAMN02872945		Cattle feces	animal
 GCF_000813165.1	Ecoli	na	SAMN03274236	chicken		animal
 GCF_000803705.1	Ecoli	na	SAMN03265100		Cattle feces	animal
@@ -15227,11 +15227,11 @@ GCF_000828035.1	Saureus	na	SAMN03268345	Homo sapiens	blood sample	human_clinical
 GCF_013167655.1	Ecoli	na	SAMN02304041	Homo sapiens	missing	human_unspecified
 GCF_000737555.1	Efaecium	na	SAMN02194078			unknown
 GCF_000493495.1	Campylobacter	na	SAMEA2272246			unknown
-GCF_001865595.1	Campylobacter	na	SAMN02990965		clinical	human_clinical
+GCF_001865595.1	Campylobacter	na	SAMN02990965		clinical	unknown
 GCF_000493755.1	Ecoli	na	SAMN02603887			unknown
 GCF_001593565.1	Ecoli	na	SAMN04481707	Homo sapiens	not collected	human_unspecified
 GCF_000468915.2	Campylobacter	na	SAMN02603723	Homo sapiens	stool sample	human_stool
-GCF_000494775.2	Campylobacter	na	SAMN02603390	Homo sapiens	42-year old female	human_clinical
+GCF_000494775.2	Campylobacter	na	SAMN02603390	Homo sapiens	42-year old female	human_unspecified
 GCF_001029125.1	Ecoli	na	SAMN03765122			unknown
 GCF_000465975.2	Kpneumoniae	na	SAMN02470575		environment	environment
 GCF_000737615.1	Saureus	na	SAMN02261725	Homo sapiens	sputum	human_clinical
@@ -15256,7 +15256,7 @@ GCF_006517155.1	Salmonella	na	SAMN02352684		papaya	unknown
 GCF_004798785.1	Salmonella	na	SAMN02352702		fish meal	food
 GCF_001021615.1	Ecoli	na	SAMN03761813	chicken	pericardium/lung	animal
 GCF_000499485.1	Ecoli	na	SAMEA3138816			unknown
-GCF_000733255.1	Kpneumoniae	na	SAMN03081487		urine	human_clinical
+GCF_000733255.1	Kpneumoniae	na	SAMN03081487		urine	unknown
 GCF_000503845.1	Salmonella	na	SAMN02641385	missing	missing	unknown
 GCF_000485885.1	Saureus	na	SAMN02370325	Homo sapiens	blood	human_clinical
 GCF_000772225.1	Campylobacter	na	SAMN02376799			unknown

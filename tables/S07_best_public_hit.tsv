@@ -1,7 +1,7 @@
 run	bin	species	group	study	best_ANI	align_frac	ref	ref_species	ref_class	ref_isolate
 ERR17796224	bin.2	Campylobacter helveticus	domestic	PRJEB125160					no_hit	
 SRR14860697	bin.2	Clostridium perfringens	wild_or_zoo	PRJNA739024	98.58	79.9	GCF_055390345.1	Cperfringens	animal	na
-SRR14860697	bin.4	Klebsiella pneumoniae	wild_or_zoo	PRJNA739024	99.95	88.5	GCF_056391915.1	Kpneumoniae	human_clinical	na
+SRR14860697	bin.4	Klebsiella pneumoniae	wild_or_zoo	PRJNA739024	99.95	88.5	GCF_056391915.1	Kpneumoniae	environment	na
 SRR15123555	bin.15	Escherichia coli	human	PRJNA637878	99.66	76.9	GCF_900747785.1	Ecoli	unknown	f9610206-5e81-11e8-bf7f-3c4a9275d6c8
 SRR15123555	bin.2	Klebsiella pneumoniae	human	PRJNA637878	99.3	90.9	GCF_019928385.2	Kpneumoniae	human_clinical	na
 SRR24154951	bin.23	Escherichia coli	human	PRJNA955235	99.37	90.2	GCF_035621095.1	Ecoli	animal	na
@@ -75,7 +75,7 @@ SRR14860652	bin.1	Klebsiella pneumoniae	wild_or_zoo	PRJNA739024	99.98	91.2	GCF_0
 SRR14860652	bin.3	Clostridium perfringens	wild_or_zoo	PRJNA739024	98.61	87.5	GCF_037509445.1	Cperfringens	animal	na
 SRR14860652	bin.4	Escherichia coli	wild_or_zoo	PRJNA739024	99.97	88.2	GCF_059511885.1	Ecoli	animal	na
 SRR14860695	bin.2	Escherichia coli	wild_or_zoo	PRJNA739024	99.08	87.6	GCF_016767775.1	Ecoli	animal	na
-SRR14860696	bin.1	Klebsiella pneumoniae	wild_or_zoo	PRJNA739024	99.95	90.7	GCF_056391915.1	Kpneumoniae	human_clinical	na
+SRR14860696	bin.1	Klebsiella pneumoniae	wild_or_zoo	PRJNA739024	99.95	90.7	GCF_056391915.1	Kpneumoniae	environment	na
 SRR14860696	bin.5	Clostridium perfringens	wild_or_zoo	PRJNA739024	98.57	85.9	GCF_020139235.1	Cperfringens	unknown	na
 SRR15123484	bin.1	Escherichia coli	human	PRJNA637878	99.93	92.6	GCF_016903275.1	Ecoli	human_unspecified	na
 SRR15123505	bin.11	Enterococcus faecium	human	PRJNA637878	99.71	83.2	GCF_045924105.1	Efaecium	human_stool	na
@@ -280,7 +280,7 @@ SRR24155103	bin.29	Escherichia coli	human	PRJNA955235	99.99	95.7	GCF_964049475.1
 SRR24155104	bin.2	Escherichia coli	human	PRJNA955235	99.99	90.9	GCF_032377095.1	Ecoli	unknown	na
 SRR24155105	bin.8	Escherichia coli	human	PRJNA955235	99.99	92.6	GCF_030515175.1	Ecoli	human_clinical	na
 SRR24155106	bin.2	Escherichia coli	human	PRJNA955235	99.99	92.2	GCF_964045445.1	Ecoli	unknown	30224_1#355
-SRR24155107	bin.6	Escherichia coli	human	PRJNA955235	99.93	91.4	GCF_052922875.1	Ecoli	human_clinical	na
+SRR24155107	bin.6	Escherichia coli	human	PRJNA955235	99.93	91.4	GCF_052922875.1	Ecoli	unknown	na
 SRR24155111	bin.4	Escherichia coli	human	PRJNA955235	99.98	94.6	GCF_061534155.1	Ecoli	human_clinical	na
 SRR24155115	bin.1	Escherichia coli	human	PRJNA955235	100.0	94.0	GCF_060215635.1	Ecoli	human_unspecified	na
 SRR24155118	bin.4	Escherichia coli	human	PRJNA955235	99.95	93.7	GCF_037553545.1	Ecoli	human_unspecified	na
@@ -300,22 +300,22 @@ SRR24155134	bin.7	Escherichia coli	human	PRJNA955235	99.97	85.8	GCF_012934555.1	
 SRR24155137	bin.10	Escherichia coli	human	PRJNA955235	99.98	96.7	GCF_051562005.1	Ecoli	human_clinical	na
 SRR24155137	bin.28	Clostridioides difficile	human	PRJNA955235	100.0	97.1	GCF_002234355.1	Cdifficile	human_stool	na
 SRR24155138	bin.3	Escherichia coli	human	PRJNA955235	99.99	94.0	GCF_988243365.1	Ecoli	human_clinical	AF26
-SRR25052189	bin.26	Escherichia coli	domestic	PRJNA988023	99.76	90.9	GCF_040549715.1	Ecoli	human_clinical	na
-SRR25052219	bin.4	Escherichia coli	domestic	PRJNA988023	99.74	90.3	GCF_040549715.1	Ecoli	human_clinical	na
-SRR25052234	bin.18	Escherichia coli	domestic	PRJNA988023	99.71	89.9	GCF_040549715.1	Ecoli	human_clinical	na
+SRR25052189	bin.26	Escherichia coli	domestic	PRJNA988023	99.76	90.9	GCF_040549715.1	Ecoli	unknown	na
+SRR25052219	bin.4	Escherichia coli	domestic	PRJNA988023	99.74	90.3	GCF_040549715.1	Ecoli	unknown	na
+SRR25052234	bin.18	Escherichia coli	domestic	PRJNA988023	99.71	89.9	GCF_040549715.1	Ecoli	unknown	na
 SRR25052255	bin.1	Escherichia coli	domestic	PRJNA988023	99.69	81.5	GCF_058436375.1	Ecoli	food	na
-SRR25052256	bin.12	Escherichia coli	domestic	PRJNA988023	99.65	83.6	GCF_050932145.1	Ecoli	human_clinical	na
-SRR25052259	bin.53	Escherichia coli	domestic	PRJNA988023	99.76	93.1	GCF_040549715.1	Ecoli	human_clinical	na
+SRR25052256	bin.12	Escherichia coli	domestic	PRJNA988023	99.65	83.6	GCF_050932145.1	Ecoli	unknown	na
+SRR25052259	bin.53	Escherichia coli	domestic	PRJNA988023	99.76	93.1	GCF_040549715.1	Ecoli	unknown	na
 SRR25052261	bin.28	Escherichia coli	domestic	PRJNA988023	99.75	77.7	GCF_061322215.1	Ecoli	unknown	ApSLC23
 SRR25052263	bin.40	Escherichia coli	domestic	PRJNA988023	99.7	81.0	GCF_036497865.1	Ecoli	human_stool	na
-SRR25052266	bin.6	Escherichia coli	domestic	PRJNA988023	99.71	88.7	GCF_040549715.1	Ecoli	human_clinical	na
-SRR25052267	bin.3	Escherichia coli	domestic	PRJNA988023	99.62	80.9	GCF_040549715.1	Ecoli	human_clinical	na
-SRR25052268	bin.9	Escherichia coli	domestic	PRJNA988023	99.65	92.5	GCF_040549715.1	Ecoli	human_clinical	na
-SRR25052271	bin.5	Escherichia coli	domestic	PRJNA988023	99.66	92.4	GCF_040549715.1	Ecoli	human_clinical	na
+SRR25052266	bin.6	Escherichia coli	domestic	PRJNA988023	99.71	88.7	GCF_040549715.1	Ecoli	unknown	na
+SRR25052267	bin.3	Escherichia coli	domestic	PRJNA988023	99.62	80.9	GCF_040549715.1	Ecoli	unknown	na
+SRR25052268	bin.9	Escherichia coli	domestic	PRJNA988023	99.65	92.5	GCF_040549715.1	Ecoli	unknown	na
+SRR25052271	bin.5	Escherichia coli	domestic	PRJNA988023	99.66	92.4	GCF_040549715.1	Ecoli	unknown	na
 SRR25052272	bin.13	Escherichia coli	domestic	PRJNA988023	99.7	80.1	GCF_036287745.1	Ecoli	human_clinical	na
 SRR25052273	bin.11	Escherichia coli	domestic	PRJNA988023	98.97	74.4	GCF_001485455.1	Ecoli	human_clinical	Pleural Effusion of Patients with Empyema Thoracis
-SRR25052274	bin.8	Escherichia coli	domestic	PRJNA988023	99.75	92.3	GCF_040549715.1	Ecoli	human_clinical	na
-SRR25052275	bin.31	Escherichia coli	domestic	PRJNA988023	99.67	92.0	GCF_040549715.1	Ecoli	human_clinical	na
+SRR25052274	bin.8	Escherichia coli	domestic	PRJNA988023	99.75	92.3	GCF_040549715.1	Ecoli	unknown	na
+SRR25052275	bin.31	Escherichia coli	domestic	PRJNA988023	99.67	92.0	GCF_040549715.1	Ecoli	unknown	na
 SRR25052276	bin.58	Escherichia coli	domestic	PRJNA988023	99.75	90.8	GCF_006777045.1	Ecoli	human_clinical	na
 SRR25203868	bin.30	Escherichia coli	human	PRJNA803517	99.99	91.4	GCF_012934715.1	Ecoli	human_clinical	na
 SRR26419594	bin.2	Escherichia coli	human	PRJNA1026631	99.98	93.2	GCF_018734065.1	Ecoli	human_clinical	na

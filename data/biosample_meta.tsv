@@ -305,7 +305,7 @@ SAMD00561049		feces		unknown
 SAMD00561050		feces		unknown
 SAMD00561051		Cecal contents		unknown
 SAMD00561052		Cecal contents		unknown
-SAMD00561053		Vaginal discharge		human_clinical
+SAMD00561053		Vaginal discharge		unknown
 SAMD00562493	Homo sapiens	feces		human_stool
 SAMD00562495	Homo sapiens	feces		human_stool
 SAMD00562497	Homo sapiens	feces		human_stool
@@ -555,7 +555,7 @@ SAMD00888991	Homo sapiens	nares		human_clinical
 SAMD00889006	Homo sapiens	nares		human_clinical
 SAMD00889029	Homo sapiens	nares		human_clinical
 SAMD00889047	Homo sapiens	nares		human_clinical
-SAMD00893571		clinical isolate		human_clinical
+SAMD00893571		clinical isolate		unknown
 SAMD00896531	Homo sapiens	stool		human_stool
 SAMD00898375	Homo sapiens			human_unspecified
 SAMD00898376	Homo sapiens			human_unspecified
@@ -892,10 +892,10 @@ SAMEA104710506	Homo sapiens	human		human_unspecified
 SAMEA110339937	Homo sapiens	sputum		human_clinical
 SAMEA111391101	Homo sapiens	not provided		human_unspecified
 SAMEA111391102	Homo sapiens	not provided		human_unspecified
-SAMEA112356745	Homo sapiens	Urinary tract		human_unspecified
-SAMEA112356746	Homo sapiens	Urinary tract		human_unspecified
-SAMEA112356747	Homo sapiens	Urinary tract		human_unspecified
-SAMEA112356748	Homo sapiens	Urinary tract		human_unspecified
+SAMEA112356745	Homo sapiens	Urinary tract		human_clinical
+SAMEA112356746	Homo sapiens	Urinary tract		human_clinical
+SAMEA112356747	Homo sapiens	Urinary tract		human_clinical
+SAMEA112356748	Homo sapiens	Urinary tract		human_clinical
 SAMEA112648784	Bos taurus			animal
 SAMEA112658472	Gallus gallus	Chicken caeca		animal
 SAMEA112658473	Gallus gallus	Chicken caeca		animal
@@ -1474,7 +1474,7 @@ SAMEA3491703	missing	not available: to be reported later		unknown
 SAMEA3491706	missing	not available: to be reported later		unknown
 SAMEA3491711	missing	not available: to be reported later		unknown
 SAMEA3491715	missing	not available: to be reported later		unknown
-SAMEA3492649	missing	urine		human_clinical
+SAMEA3492649	missing	urine		unknown
 SAMEA3492660	missing	not available: to be reported later		unknown
 SAMEA3499041	Cat	skin		animal
 SAMEA3500267	Cow	milk		food
@@ -1756,7 +1756,7 @@ SAMN00002656				unknown
 SAMN00017915				unknown
 SAMN00103091		missing		unknown
 SAMN00253845				unknown
-SAMN00710608		environmental swab		human_clinical
+SAMN00710608		environmental swab		environment
 SAMN00710627	Pistacia vera L.	pistachio		animal
 SAMN00754299	Homo sapiens	missing		human_unspecified
 SAMN00754430		missing		unknown
@@ -1847,7 +1847,7 @@ SAMN01942296	Homo sapiens	stool		human_stool
 SAMN01942300	Homo sapiens	stool		human_stool
 SAMN01942313	Homo sapiens	stool		human_stool
 SAMN01998190				unknown
-SAMN02138579	missing	urine		human_clinical
+SAMN02138579	missing	urine		unknown
 SAMN02141972				unknown
 SAMN02141981				unknown
 SAMN02141993				unknown
@@ -1944,7 +1944,7 @@ SAMN02603234				unknown
 SAMN02603245				unknown
 SAMN02603258	Homo sapiens	isolate from a young female with long term asymptomatic bacteriuria (ABU)		human_unspecified
 SAMN02603334				unknown
-SAMN02603390	Homo sapiens	42-year old female		human_clinical
+SAMN02603390	Homo sapiens	42-year old female		human_unspecified
 SAMN02603393				unknown
 SAMN02603406	Homo sapiens	cerebrospinal fluid of a neonate with meningitis		human_clinical
 SAMN02603420				unknown
@@ -2046,7 +2046,7 @@ SAMN02692256	Homo sapiens	stool sample from patient with gastroenteritis		human_
 SAMN02699274		chicken breast		food
 SAMN02700075	Homo sapiens	human		human_unspecified
 SAMN02709277		papaya		unknown
-SAMN02709589		rectal swab		human_clinical
+SAMN02709589		rectal swab		unknown
 SAMN02712059	Homo sapiens	blood		human_clinical
 SAMN02712195		missing		unknown
 SAMN02712196				unknown
@@ -2113,18 +2113,18 @@ SAMN02767598	Homo sapiens	abscess/wound		human_clinical
 SAMN02768808	Homo sapiens	urine		human_clinical
 SAMN02777327	Homo sapiens	biological		human_unspecified
 SAMN02777842	Homo sapiens	clinical urine culture		human_clinical
-SAMN02786855		throat/groin		human_clinical
+SAMN02786855		throat/groin		unknown
 SAMN02786856	Homo sapiens	sputum		human_clinical
 SAMN02794012	soldier	feces		animal
 SAMN02800587		ground red chili pepper		unknown
 SAMN02800603		mango		unknown
 SAMN02800875	Homo sapiens	Pleural Effusion		human_clinical
-SAMN02803823		perirectal swab		human_clinical
+SAMN02803823		perirectal swab		unknown
 SAMN02808332		alfalfa sprout		food
 SAMN02808333		lettuce		food
-SAMN02820977		perirectal swab		human_clinical
-SAMN02820980		urine		human_clinical
-SAMN02820981		perirectal swab		human_clinical
+SAMN02820977		perirectal swab		unknown
+SAMN02820980		urine		unknown
+SAMN02820981		perirectal swab		unknown
 SAMN02864993	Gallus gallus			animal
 SAMN02872945		Cattle feces		animal
 SAMN02885365	Homo sapiens	blood		human_clinical
@@ -2153,7 +2153,7 @@ SAMN02949644	Bos taurus	udder persistent mastitis		animal
 SAMN02951658	Homo sapiens	stool		human_stool
 SAMN02953006	Homo sapiens	wound		human_clinical
 SAMN02982872		Spontaneous rifampin-resistant isolate from ATCC 43816		unknown
-SAMN02990965		clinical		human_clinical
+SAMN02990965		clinical		unknown
 SAMN02991226	Homo sapiens	stool		human_stool
 SAMN02991240	Homo sapiens	stool		human_stool
 SAMN02991245	Homo sapiens	stool		human_stool
@@ -2176,7 +2176,7 @@ SAMN03079667	Homo sapiens	not provided		human_unspecified
 SAMN03079708	Homo sapiens	not provided		human_unspecified
 SAMN03079723	Larus dominicanus	kelp gull		animal
 SAMN03079726	Homo sapiens	not provided		human_unspecified
-SAMN03081487		urine		human_clinical
+SAMN03081487		urine		unknown
 SAMN03081501	Homo sapiens	urinary tract infection		human_stool
 SAMN03081526		ice cream		unknown
 SAMN03081527		lettuce		food
@@ -2253,7 +2253,7 @@ SAMN03246054	Homo sapiens	feces		human_stool
 SAMN03246055	Homo sapiens	feces		human_stool
 SAMN03246056	Homo sapiens	feces		human_stool
 SAMN03246057	Homo sapiens	feces		human_stool
-SAMN03246887		Beef liver		human_clinical
+SAMN03246887		Beef liver		unknown
 SAMN03251894	not applicable	Trypticase Soy Agar		unknown
 SAMN03251895	not applicable	Trypticase Soy Agar		unknown
 SAMN03251896	not applicable	Trypticase Soy Agar		unknown
@@ -2362,7 +2362,7 @@ SAMN03328998		Poultry environment		animal
 SAMN03332454	Homo sapiens	Stool sample (feces)		human_stool
 SAMN03339922	Homo sapiens			human_unspecified
 SAMN03344097	Homo sapiens			human_unspecified
-SAMN03344735		clinical		human_clinical
+SAMN03344735		clinical		unknown
 SAMN03371464	Homo sapiens	human sample		human_unspecified
 SAMN03371465	Homo sapiens	human sample		human_unspecified
 SAMN03371466	Homo sapiens	human sample		human_unspecified
@@ -2434,13 +2434,13 @@ SAMN03744300	Bovine	stool		animal
 SAMN03761398	missing			unknown
 SAMN03761813	chicken	pericardium/lung		animal
 SAMN03761814	Gallus gallus	air sac		animal
-SAMN03763930		environmental swab sponge bakery mixing bowl outside		human_clinical
-SAMN03763942		environmental swab sponge bakery light switches on wall		human_clinical
+SAMN03763930		environmental swab sponge bakery mixing bowl outside		environment
+SAMN03763942		environmental swab sponge bakery light switches on wall		environment
 SAMN03763945		bakery environment concentrated whipped topping		environment
-SAMN03763946		environmental swab sponge bakery assembly production room		human_clinical
+SAMN03763946		environmental swab sponge bakery assembly production room		environment
 SAMN03763978		bakery environment bottom metal shelf on table used for making birthday cake		environment
-SAMN03763989		environmental swab sponge bakery hallway		human_clinical
-SAMN03763991		environmental swab sponge bakery assembly production room		human_clinical
+SAMN03763989		environmental swab sponge bakery hallway		environment
+SAMN03763991		environmental swab sponge bakery assembly production room		environment
 SAMN03765122				unknown
 SAMN03765155	Homo sapiens	From patient with blood stream infection		human_stool
 SAMN03765654	Homo sapiens	Well water		human_unspecified
@@ -2464,7 +2464,7 @@ SAMN03835492		From patient ssociated to Home Care assistance		human_clinical
 SAMN03835494		From patient ssociated to Home Care assistance		human_clinical
 SAMN03837761		missing		unknown
 SAMN03838469	Homo sapiens			human_unspecified
-SAMN03839051		veinous blood		human_clinical
+SAMN03839051		veinous blood		unknown
 SAMN03852615				unknown
 SAMN03856947	Homo sapiens	stool sample from a 64-year-old woman from Hamburg who presented with bloody diarrhea and did not develop hemolytic uremic syndrome (HUS)		human_stool
 SAMN03861948		missing		unknown
@@ -2653,8 +2653,8 @@ SAMN04160828		missing		unknown
 SAMN04160829		missing		unknown
 SAMN04160830		missing		unknown
 SAMN04160831		Egusi seeds		unknown
-SAMN04166246	Homo sapiens	26-year old man with an implant associated osteitis		human_clinical
-SAMN04166389	Homo sapiens	26-year old man with an implant associated osteitis		human_clinical
+SAMN04166246	Homo sapiens	26-year old man with an implant associated osteitis		human_unspecified
+SAMN04166389	Homo sapiens	26-year old man with an implant associated osteitis		human_unspecified
 SAMN04166494	Homo sapiens	83-year old woman with a hip prosthesis infection		human_stool
 SAMN04166543	Homo sapiens	83-year old woman with a hip prosthesis infection		human_stool
 SAMN04166544	Homo sapiens	88-year old man presenting knee prosthesis infection		human_stool
@@ -2668,14 +2668,14 @@ SAMN04192176	missing	cucumber		unknown
 SAMN04201208		laboratory		unknown
 SAMN04202539		Apple cider		unknown
 SAMN04202540		Bovine carcass		food
-SAMN04202590		beef liver		human_clinical
+SAMN04202590		beef liver		unknown
 SAMN04209542	Homo sapiens	Human stool		human_stool
 SAMN04209666	Homo sapiens	Human Stool		human_stool
 SAMN04219574	Homo sapiens	blood		human_clinical
 SAMN04219577	Homo sapiens	blood		human_clinical
 SAMN04219581	Homo sapiens	blood		human_clinical
 SAMN04227566	Homo sapiens	urine		human_clinical
-SAMN04243988		blood		human_clinical
+SAMN04243988		blood		unknown
 SAMN04243989		stool		unknown
 SAMN04244588	Homo sapiens	separated from patient's sputum		human_clinical
 SAMN04253017	Homo sapiens	blood		human_clinical
@@ -2928,7 +2928,7 @@ SAMN05210771		missing		unknown
 SAMN05210898		pork		unknown
 SAMN05231874	Homo sapiens	sputum		human_clinical
 SAMN05252777	Homo sapiens	urine		human_clinical
-SAMN05255999	missing	clinical		human_clinical
+SAMN05255999	missing	clinical		unknown
 SAMN05263504		Chicken Cecal Content		animal
 SAMN05263513		Chicken Meat		food
 SAMN05263514		Chicken feces		animal
@@ -3255,7 +3255,7 @@ SAMN06560104		Broiler Carcass		food
 SAMN06560523	Homo sapiens	blood		human_clinical
 SAMN06563569		cattle		animal
 SAMN06563579		cattle		animal
-SAMN06578843		blood		human_clinical
+SAMN06578843		blood		unknown
 SAMN06619921	Homo sapiens			human_unspecified
 SAMN06619923	Homo sapiens			human_unspecified
 SAMN06619924		commercial strain obtained from Novagen		unknown
@@ -3766,9 +3766,9 @@ SAMN08624675	Homo sapiens			human_unspecified
 SAMN08624691	Homo sapiens			human_unspecified
 SAMN08628409	Homo sapiens	blood		human_clinical
 SAMN08628410	Homo sapiens	blood		human_clinical
-SAMN08628411	Homo sapiens	not_blood		human_clinical
+SAMN08628411	Homo sapiens	not_blood		human_unspecified
 SAMN08628412	Homo sapiens	blood		human_clinical
-SAMN08628413	Homo sapiens	not_blood		human_clinical
+SAMN08628413	Homo sapiens	not_blood		human_unspecified
 SAMN08630919		not applicable		unknown
 SAMN08630964	missing	missing		unknown
 SAMN08637757		chicken meat		food
@@ -4185,11 +4185,11 @@ SAMN10243029		raw peanut		unknown
 SAMN10243030		ground sesame seed paste tahini		unknown
 SAMN10243031		raw pecan		unknown
 SAMN10246265		Mastitis Milk		food
-SAMN10249009		bedside light switch in hospital intensive care unit		human_clinical
+SAMN10249009		bedside light switch in hospital intensive care unit		unknown
 SAMN10250173		pig feces		animal
 SAMN10250222	Homo sapiens	feces		human_stool
-SAMN10250996	Homo sapiens	83-year-old man		human_clinical
-SAMN10251108	Homo sapiens	83-year-old man		human_clinical
+SAMN10250996	Homo sapiens	83-year-old man		human_unspecified
+SAMN10251108	Homo sapiens	83-year-old man		human_unspecified
 SAMN10252913				unknown
 SAMN10261265		river water		environment
 SAMN10261267		river water		environment
@@ -4209,7 +4209,7 @@ SAMN10292850				unknown
 SAMN10316363				unknown
 SAMN10319560				unknown
 SAMN10319563				unknown
-SAMN10319568		goose anus swab		human_clinical
+SAMN10319568		goose anus swab		unknown
 SAMN10343201	Homo sapiens	rectal swab		human_clinical
 SAMN10352160		Raw duck meat		food
 SAMN10353651	Homo sapiens	blood		human_clinical
@@ -4256,7 +4256,7 @@ SAMN10531264		Calf		animal
 SAMN10531954	Homosapiens	stool		animal
 SAMN10535911	Homo sapiens	rectal swab		human_clinical
 SAMN10536214		chicken liver		animal
-SAMN10537194		blood specimen		human_clinical
+SAMN10537194		blood specimen		unknown
 SAMN10537407	missing			unknown
 SAMN10574722	Homo sapiens	feces		human_stool
 SAMN10574726		garam masala hot spice mixture		unknown
@@ -4265,7 +4265,7 @@ SAMN10601610		missing		unknown
 SAMN10604454	Homo sapiens	stool		human_stool
 SAMN10604455	Homo sapiens	stool		human_stool
 SAMN10604456	missing	not provided		unknown
-SAMN10606937		anus swab		human_clinical
+SAMN10606937		anus swab		unknown
 SAMN10623993		missing		unknown
 SAMN10638888	Sus scrofa domesticus	Farm		animal
 SAMN10638892	Ovis aries	Farm		animal
@@ -4298,7 +4298,7 @@ SAMN10779666	Homo sapiens	blood		human_clinical
 SAMN10784800	Bivalve mollusk	marine environment		animal
 SAMN10784802	Bivalve mollusk	marine environment		animal
 SAMN10790219		Rectal fecal grab samples from a commercial feedlot		unknown
-SAMN10790857		blood		human_clinical
+SAMN10790857		blood		unknown
 SAMN10817475	Homo sapiens	urine		human_clinical
 SAMN10817700	Homo sapiens	urine		human_clinical
 SAMN10824104		cell culture		unknown
@@ -4612,7 +4612,7 @@ SAMN11649350	Homo sapiens			human_unspecified
 SAMN11649358	Homo sapiens	missing		human_unspecified
 SAMN11650121	Rabbit			animal
 SAMN11658403	blood			animal
-SAMN11664985	Homo sapiens	urinary		human_unspecified
+SAMN11664985	Homo sapiens	urinary		human_clinical
 SAMN11665396	Homo sapiens			human_unspecified
 SAMN11774881	chicken	missing		animal
 SAMN11774882	chicken	feces		animal
@@ -4633,7 +4633,7 @@ SAMN11835544	Homo sapiens	rectal swab		human_clinical
 SAMN11841626		not applicable		unknown
 SAMN11848047	Homo sapiens			human_unspecified
 SAMN11854565	Homo sapiens			human_unspecified
-SAMN11867826		sputum		human_clinical
+SAMN11867826		sputum		unknown
 SAMN11875193	Homo sapiens	missing		human_unspecified
 SAMN11877931	Homo sapiens	stool		human_stool
 SAMN11877932	Homo sapiens	stool		human_stool
@@ -4643,7 +4643,7 @@ SAMN11942428		retail chicken		food
 SAMN11942429	chicken	young chicken		animal
 SAMN11952093	Homo sapiens	feces		human_stool
 SAMN11960005	Homo sapiens	feces		human_stool
-SAMN11963759		sputum		human_clinical
+SAMN11963759		sputum		unknown
 SAMN11967557	cow	feces		animal
 SAMN11974796	Homo sapiens	feces		human_stool
 SAMN11974902	Homo sapiens	eye		human_clinical
@@ -4718,7 +4718,7 @@ SAMN12285710	Homo sapiens	missing		human_unspecified
 SAMN12285730	Homo sapiens	missing		human_unspecified
 SAMN12285738	Homo sapiens	missing		human_unspecified
 SAMN12285857	Gallus gallus	leg bone from commercial broiler		animal
-SAMN12287751		anal swab		human_clinical
+SAMN12287751		anal swab		unknown
 SAMN12289275	Homo sapiens	clinical sample		human_clinical
 SAMN12289282	Homo sapiens	clinical sample		human_clinical
 SAMN12307470	Homo sapiens	urine		human_clinical
@@ -5003,7 +5003,7 @@ SAMN13829545		feces		unknown
 SAMN13829575		feces		unknown
 SAMN13829591		feces		unknown
 SAMN13829592		feces		unknown
-SAMN13831363		blood		human_clinical
+SAMN13831363		blood		unknown
 SAMN13850655	Homo sapiens	stool sample		human_stool
 SAMN13874936	Homo sapiens			human_unspecified
 SAMN13875135	Homo sapiens	pus		human_clinical
@@ -5011,38 +5011,38 @@ SAMN13875136	Homo sapiens	Secretions		human_clinical
 SAMN13875146	Homo sapiens	blood		human_clinical
 SAMN13880799	Homo sapiens	urine		human_clinical
 SAMN13901561	Homo sapiens	stool		human_stool
-SAMN13925525		WWTPs effluent Shatin WWTPs_1		unknown
-SAMN13925526		Shatin WWTPs_2 WWTPs effluent		unknown
-SAMN13925530		Shatin WWTPs_14 WWTPs effluent		unknown
-SAMN13925535		Shatin WWTPs_19 WWTPs effluent		unknown
-SAMN13925539		Shatin WWTPs_9 WWTPs effluent		unknown
-SAMN13925541		Shatin WWTPs_77 WWTPs influent		unknown
-SAMN13925542		Shatin WWTPs_79 WWTPs influent		unknown
-SAMN13925544		Shatin WWTPs_84 WWTPs influent		unknown
-SAMN13925547		Shatin WWTPs_90 WWTPs influent		unknown
-SAMN13925549		Shatin WWTPs_93 WWTPs influent		unknown
-SAMN13925550		Shatin WWTPs_94 WWTPs influent		unknown
-SAMN13925551		Shatin WWTPs_95 WWTPs influent		unknown
-SAMN13925553		Stanley WWTPs_2 WWTPs effluent		unknown
-SAMN13925558		Stanley WWTPs_29 WWTPs effluent		unknown
-SAMN13925564		Stanley WWTPs_42 WWTPs effluent		unknown
-SAMN13925565		Stanley WWTPs_44 WWTPs effluent		unknown
-SAMN13925566		Stanley WWTPs_47 WWTPs effluent		unknown
-SAMN13925567		Stanley WWTPs_10 WWTPs influent		unknown
-SAMN13925570		Stanley WWTPs_13 WWTPs influent		unknown
-SAMN13925573		Stanley WWTPs_19 WWTPs influent		unknown
-SAMN13925574		Stanley WWTPs_3 WWTPs influent		unknown
-SAMN13925579		Shek Wu Hui WWTPs_1 WWTPs effluent		unknown
-SAMN13925581		Shek Wu Hui WWTPs_3 WWTPs effluent		unknown
-SAMN13925582		Shek Wu Hui WWTPs_4 WWTPs effluent		unknown
-SAMN13925585		Shek Wu Hui WWTPs_58 WWTPs effluent		unknown
-SAMN13925588		Shek Wu Hui WWTPs_62 WWTPs effluent		unknown
-SAMN13925591		Shek Wu Hui WWTPs_68 WWTPs effluent		unknown
-SAMN13925592		Shek Wu Hui WWTPs_69 WWTPs effluent		unknown
-SAMN13925595		Shek Wu Hui WWTPs_100 WWTPs influent		unknown
-SAMN13925598		Shek Wu Hui WWTPs_106 WWTPs influent		unknown
-SAMN13925600		Shek Wu Hui WWTPs_108 WWTPs influent		unknown
-SAMN13925604		Shek Wu Hui WWTPs_114 WWTPs influent		unknown
+SAMN13925525		WWTPs effluent Shatin WWTPs_1		environment
+SAMN13925526		Shatin WWTPs_2 WWTPs effluent		environment
+SAMN13925530		Shatin WWTPs_14 WWTPs effluent		environment
+SAMN13925535		Shatin WWTPs_19 WWTPs effluent		environment
+SAMN13925539		Shatin WWTPs_9 WWTPs effluent		environment
+SAMN13925541		Shatin WWTPs_77 WWTPs influent		environment
+SAMN13925542		Shatin WWTPs_79 WWTPs influent		environment
+SAMN13925544		Shatin WWTPs_84 WWTPs influent		environment
+SAMN13925547		Shatin WWTPs_90 WWTPs influent		environment
+SAMN13925549		Shatin WWTPs_93 WWTPs influent		environment
+SAMN13925550		Shatin WWTPs_94 WWTPs influent		environment
+SAMN13925551		Shatin WWTPs_95 WWTPs influent		environment
+SAMN13925553		Stanley WWTPs_2 WWTPs effluent		environment
+SAMN13925558		Stanley WWTPs_29 WWTPs effluent		environment
+SAMN13925564		Stanley WWTPs_42 WWTPs effluent		environment
+SAMN13925565		Stanley WWTPs_44 WWTPs effluent		environment
+SAMN13925566		Stanley WWTPs_47 WWTPs effluent		environment
+SAMN13925567		Stanley WWTPs_10 WWTPs influent		environment
+SAMN13925570		Stanley WWTPs_13 WWTPs influent		environment
+SAMN13925573		Stanley WWTPs_19 WWTPs influent		environment
+SAMN13925574		Stanley WWTPs_3 WWTPs influent		environment
+SAMN13925579		Shek Wu Hui WWTPs_1 WWTPs effluent		environment
+SAMN13925581		Shek Wu Hui WWTPs_3 WWTPs effluent		environment
+SAMN13925582		Shek Wu Hui WWTPs_4 WWTPs effluent		environment
+SAMN13925585		Shek Wu Hui WWTPs_58 WWTPs effluent		environment
+SAMN13925588		Shek Wu Hui WWTPs_62 WWTPs effluent		environment
+SAMN13925591		Shek Wu Hui WWTPs_68 WWTPs effluent		environment
+SAMN13925592		Shek Wu Hui WWTPs_69 WWTPs effluent		environment
+SAMN13925595		Shek Wu Hui WWTPs_100 WWTPs influent		environment
+SAMN13925598		Shek Wu Hui WWTPs_106 WWTPs influent		environment
+SAMN13925600		Shek Wu Hui WWTPs_108 WWTPs influent		environment
+SAMN13925604		Shek Wu Hui WWTPs_114 WWTPs influent		environment
 SAMN13925613		human feces		human_stool
 SAMN13948039	Equus ferus caballus	respiratory		animal
 SAMN13948677	Homo sapiens	blood		human_clinical
@@ -5233,17 +5233,17 @@ SAMN14504909		bovine		animal
 SAMN14504919		swine		animal
 SAMN14504925		swine		animal
 SAMN14504941		bovine		animal
-SAMN14540328		blood		human_clinical
+SAMN14540328		blood		unknown
 SAMN14548316		missing		unknown
 SAMN14548317		missing		unknown
-SAMN14548318		urine		human_clinical
+SAMN14548318		urine		unknown
 SAMN14548319		missing		unknown
 SAMN14550073	Homo sapiens	Vagina		human_clinical
 SAMN14550524	Homo sapiens	Endocervix		human_unspecified
 SAMN14558608	swine	feces from pig		animal
 SAMN14558879	swine			animal
 SAMN14559931	Homo sapiens	Vaginal		human_clinical
-SAMN14571954		faecal swabs		human_clinical
+SAMN14571954		faecal swabs		unknown
 SAMN14575425		missing		unknown
 SAMN14590646	red kangaroo	feces		animal
 SAMN14594834	Pig	cecal sample		animal
@@ -5312,8 +5312,8 @@ SAMN14840032	Homo sapiens	feces		human_stool
 SAMN14846125	Homo sapiens	blood		human_clinical
 SAMN14858807	cattle	feces from livestock farm		animal
 SAMN14859483	Homo sapiens	Rectal swab		human_clinical
-SAMN14897097		clinical		human_clinical
-SAMN14897098		clinical		human_clinical
+SAMN14897097		clinical		unknown
+SAMN14897098		clinical		unknown
 SAMN14910682	Homo sapiens	Clinical sample, pus		human_clinical
 SAMN14927984	missing	missing		unknown
 SAMN14933835		not applicable		unknown
@@ -5370,7 +5370,7 @@ SAMN15016671	Homo sapiens	missing		human_unspecified
 SAMN15016673	Homo sapiens	missing		human_unspecified
 SAMN15016675	Homo sapiens	missing		human_unspecified
 SAMN15016678	Homo sapiens	missing		human_unspecified
-SAMN15042437		blood sample		human_clinical
+SAMN15042437		blood sample		unknown
 SAMN15052358	Homo sapiens	urine		human_clinical
 SAMN15062838	fish	feces		animal
 SAMN15075992	Homo sapiens	urine		human_clinical
@@ -5465,8 +5465,8 @@ SAMN15394209		Manis javanica		unknown
 SAMN15394503		Manis javanica		unknown
 SAMN15395543		Manis javanica		unknown
 SAMN15395544		Manis javanica		unknown
-SAMN15402835	Homo sapiens	urinary tract		human_unspecified
-SAMN15410927	Homo sapiens	urinary tract		human_unspecified
+SAMN15402835	Homo sapiens	urinary tract		human_clinical
+SAMN15410927	Homo sapiens	urinary tract		human_clinical
 SAMN15421091	Homo sapiens	urine		human_clinical
 SAMN15423745		ready to eat mixed salad leaves (obtained from discount store)		unknown
 SAMN15424914	Homo sapiens	Comprehensive ICU patient with Bacteremia and septic shock		human_clinical
@@ -5594,7 +5594,7 @@ SAMN15649152	Homo sapiens	rectal swab		human_clinical
 SAMN15649156	Homo sapiens	rectal swab		human_clinical
 SAMN15649164		environmental surface		environment
 SAMN15651946	not applicable	intestinal content		unknown
-SAMN15664427		cloacal swab		human_clinical
+SAMN15664427		cloacal swab		unknown
 SAMN15666299	missing	missing		unknown
 SAMN15666300	missing	missing		unknown
 SAMN15666301	missing	missing		unknown
@@ -5999,12 +5999,12 @@ SAMN16561283	Homo sapiens			human_unspecified
 SAMN16561284	Homo sapiens			human_unspecified
 SAMN16561285	Homo sapiens			human_unspecified
 SAMN16561429	Homo sapiens			human_unspecified
-SAMN16561430		blood		human_clinical
-SAMN16561432		blood		human_clinical
-SAMN16561434		blood		human_clinical
-SAMN16561435		blood		human_clinical
-SAMN16561436		blood		human_clinical
-SAMN16561437		blood		human_clinical
+SAMN16561430		blood		unknown
+SAMN16561432		blood		unknown
+SAMN16561434		blood		unknown
+SAMN16561435		blood		unknown
+SAMN16561436		blood		unknown
+SAMN16561437		blood		unknown
 SAMN16563685		swine nasal swab		animal
 SAMN16584924		Red-breasted Parakeet		unknown
 SAMN16604318	Homo sapiens	induction culture		human_unspecified
@@ -6209,7 +6209,7 @@ SAMN17246086	Bovine	feces		animal
 SAMN17256768	not collected	not collected		unknown
 SAMN17256769	not collected	not collected		unknown
 SAMN17265879	not applicable	not applicable		unknown
-SAMN17271112		sputum		human_clinical
+SAMN17271112		sputum		unknown
 SAMN17293201	peafowl	liver		animal
 SAMN17293653	swine	intestinal tract		animal
 SAMN17295277		Rectal swab of live bovine cattle		animal
@@ -6236,16 +6236,16 @@ SAMN17348252	Homo sapiens	blood		human_clinical
 SAMN17348253	Homo sapiens	blood		human_clinical
 SAMN17348254	Homo sapiens	blood		human_clinical
 SAMN17348255	Homo sapiens	not applicable		human_unspecified
-SAMN17348805		medicine "BIOFLOR"		unknown
+SAMN17348805		"medicine ""BIOFLOR"""		unknown
 SAMN17349263		conjugation assay		unknown
 SAMN17349264	Homo sapiens	blood		human_clinical
 SAMN17349266		conjugation assay		unknown
 SAMN17372728	Homo sapiens	sputum		human_clinical
-SAMN17379417		anal swab		human_clinical
-SAMN17379418		anal swab		human_clinical
-SAMN17379471		anal swab		human_clinical
-SAMN17379499		anal swab		human_clinical
-SAMN17379544		anal swab		human_clinical
+SAMN17379417		anal swab		unknown
+SAMN17379418		anal swab		unknown
+SAMN17379471		anal swab		unknown
+SAMN17379499		anal swab		unknown
+SAMN17379544		anal swab		unknown
 SAMN17506720	Homo sapiens	urine		human_clinical
 SAMN17570628	not applicable			unknown
 SAMN17570629	not applicable			unknown
@@ -6322,14 +6322,14 @@ SAMN17983076	Homo sapiens	isolated from contaminated platelets		human_unspecifie
 SAMN17983077	Homo sapiens	isolated from contaminated platelets		human_unspecified
 SAMN18017667	Homo sapiens			human_unspecified
 SAMN18043375	Homo sapiens	lower intestine		human_stool
-SAMN18062621		Outdoors environment of a veterinary clinic		human_clinical
-SAMN18062622		Outdoors environment of a veterinary clinic		human_clinical
-SAMN18062623		Outdoors environment of a veterinary clinic		human_clinical
-SAMN18062624		Outdoors environment of a veterinary clinic		human_clinical
+SAMN18062621		Outdoors environment of a veterinary clinic		environment
+SAMN18062622		Outdoors environment of a veterinary clinic		environment
+SAMN18062623		Outdoors environment of a veterinary clinic		environment
+SAMN18062624		Outdoors environment of a veterinary clinic		environment
 SAMN18085667	Homo sapiens	Calf Swab		human_clinical
 SAMN18092429		missing		unknown
 SAMN18096031	Homo sapiens	blood		human_clinical
-SAMN18103692		blood		human_clinical
+SAMN18103692		blood		unknown
 SAMN18106513	Homo sapiens	sputum		human_clinical
 SAMN18118495	fish			animal
 SAMN18131651	Homo sapiens	urine		human_clinical
@@ -6443,7 +6443,7 @@ SAMN18740316	bovine			animal
 SAMN18747132		pork product		unknown
 SAMN18789105	Homo sapiens	urine		human_clinical
 SAMN18793569	Homo sapiens			human_unspecified
-SAMN18818538		urine		human_clinical
+SAMN18818538		urine		unknown
 SAMN18819224	Chroicocephalus novaehollandiae	cloacal swab		animal
 SAMN18824126		meat		food
 SAMN18825576		Beef Ribs		unknown
@@ -6697,7 +6697,7 @@ SAMN19107302		a feces sample of swine origin		animal
 SAMN19184696	not applicable	agar plate		unknown
 SAMN19237597	Homo sapiens	urine		human_clinical
 SAMN19239046		rice		unknown
-SAMN19239059		Anal Swab		human_clinical
+SAMN19239059		Anal Swab		unknown
 SAMN19296497	Sus scrofa	Pig feces		animal
 SAMN19296499	Homo sapiens	Anal swab		human_clinical
 SAMN19296500	Sus scrofa	Pig feces		animal
@@ -6811,7 +6811,7 @@ SAMN19717179	Capra aegagrus hircus	intestinal tissue		animal
 SAMN19718690	Sus scrofa			animal
 SAMN19718724	Sus scrofa			animal
 SAMN19730657		lake		environment
-SAMN19736494		bile Bronchoalveolar lavage fluid		human_clinical
+SAMN19736494		bile Bronchoalveolar lavage fluid		unknown
 SAMN19769895	Homo sapiens	diarrhea from outbreaks of food poisoning		human_unspecified
 SAMN19769896	Homo sapiens	outbreaks of food poisoning		human_unspecified
 SAMN19770946	Homo sapiens	swab		human_clinical
@@ -6835,9 +6835,9 @@ SAMN19931475	Homo sapiens	sputum		human_clinical
 SAMN20003582	Sus scrofa domesticus	clinical sample		animal
 SAMN20003587	Sus scrofa domesticus	clinical sample		animal
 SAMN20003598	Sus scrofa scrofa	wild boar		animal
-SAMN20035118		urine		human_clinical
+SAMN20035118		urine		unknown
 SAMN20057411	missing	missing		unknown
-SAMN20104198	missing	wound		human_clinical
+SAMN20104198	missing	wound		unknown
 SAMN20114092	Homo sapiens	urine		human_clinical
 SAMN20115014	Homo sapiens	urine		human_clinical
 SAMN20115065	Homo sapiens	urine		human_clinical
@@ -6922,7 +6922,7 @@ SAMN20437425	Homo sapiens	fecal sample from patient		human_stool
 SAMN20445367	Homo sapiens	missing		human_unspecified
 SAMN20518183		food		food
 SAMN20518718		Pig nasal swab		animal
-SAMN20518719		Slaughterhouse environmental swab		human_clinical
+SAMN20518719		Slaughterhouse environmental swab		environment
 SAMN20550080	Homo sapiens			human_unspecified
 SAMN20587845	Homo sapiens			human_unspecified
 SAMN20587847	Homo sapiens			human_unspecified
@@ -7025,7 +7025,7 @@ SAMN21016531	Homo sapiens	blood		human_clinical
 SAMN21016532	Homo sapiens	rectal swab		human_clinical
 SAMN21016533	Homo sapiens	not applicable		human_unspecified
 SAMN21016534	Homo sapiens	urine		human_clinical
-SAMN21016535	Homo sapiens	Tracheobronchial		human_clinical
+SAMN21016535	Homo sapiens	Tracheobronchial		human_unspecified
 SAMN21016539	Homo sapiens	not applicable		human_unspecified
 SAMN21016540	Homo sapiens	urine		human_clinical
 SAMN21016541	Homo sapiens	rectal swab		human_clinical
@@ -7123,7 +7123,7 @@ SAMN22024790	Homo sapiens	liver abscess		human_clinical
 SAMN22024791	Homo sapiens	feces		human_stool
 SAMN22024792	Homo sapiens	feces		human_stool
 SAMN22024793	Homo sapiens	feces		human_stool
-SAMN22024794	Homo sapiens	Urinary tract		human_unspecified
+SAMN22024794	Homo sapiens	Urinary tract		human_clinical
 SAMN22024795	Water			animal
 SAMN22024796	Water			animal
 SAMN22024797	Water			animal
@@ -7217,8 +7217,8 @@ SAMN22488165	Homo sapiens	stool		human_stool
 SAMN22504350	pigeon	organ		animal
 SAMN22513885	Homo sapiens	blood		human_clinical
 SAMN22515629	pigeon	organ		animal
-SAMN22551386		environmental swab veterinary clinic		human_clinical
-SAMN22551388		environmental swab veterinary clinic		human_clinical
+SAMN22551386		environmental swab veterinary clinic		environment
+SAMN22551388		environmental swab veterinary clinic		environment
 SAMN22551429				unknown
 SAMN22551430				unknown
 SAMN22551506				unknown
@@ -7335,7 +7335,7 @@ SAMN23139166		Environment		environment
 SAMN23139167		Environment		environment
 SAMN23139168		Environment		environment
 SAMN23139350	housefly			animal
-SAMN23169805		urine		human_clinical
+SAMN23169805		urine		unknown
 SAMN23170097	chicken	Tissue		animal
 SAMN23175190	chicken	Tissue		animal
 SAMN23175191	chicken	Tissue		animal
@@ -7406,7 +7406,7 @@ SAMN23617031	Milk			animal
 SAMN23617032	Milk			animal
 SAMN23671187	Homo sapiens	stool		human_stool
 SAMN23671188	Homo sapiens	stool		human_stool
-SAMN23672522		hospital		human_clinical
+SAMN23672522		hospital		unknown
 SAMN23701155	Homo sapiens	sputum		human_clinical
 SAMN23701156	Homo sapiens	sputum		human_clinical
 SAMN23701157	Homo sapiens	OP Swab		human_clinical
@@ -7523,7 +7523,7 @@ SAMN25143835	Homo sapiens	isolated from contaminated platelets		human_unspecifie
 SAMN25144898	Homo sapiens	skin		human_clinical
 SAMN25144899	Homo sapiens	skin		human_clinical
 SAMN25209734	Homo sapiens	blood		human_clinical
-SAMN25229634		hospital wastewater		human_clinical
+SAMN25229634		hospital wastewater		environment
 SAMN25236397		river water		environment
 SAMN25236398		river water		environment
 SAMN25236399		river water		environment
@@ -7679,7 +7679,7 @@ SAMN26662412	Homo sapiens	feces		human_stool
 SAMN26664045	Homo sapiens	feces		human_stool
 SAMN26664046	Homo sapiens	feces		human_stool
 SAMN26664047	Homo sapiens	feces		human_stool
-SAMN26665714		sputum		human_clinical
+SAMN26665714		sputum		unknown
 SAMN26668026	Homo sapiens	sputum of human		human_clinical
 SAMN26668071	Homo sapiens	skin swab		human_clinical
 SAMN26668869	Homo sapiens	ear swab		human_clinical
@@ -7698,7 +7698,7 @@ SAMN26755017	Homo sapiens			human_unspecified
 SAMN26796488		wastewater		environment
 SAMN26814915	pig	China		animal
 SAMN26818630	Homo sapiens	feces		human_stool
-SAMN26856952		cerebrospinal fluid		human_clinical
+SAMN26856952		cerebrospinal fluid		unknown
 SAMN26865062		disinfected tableware		unknown
 SAMN26900494	Homo sapiens	hospital		human_clinical
 SAMN26923318	Camel	nasal swab		animal
@@ -7803,7 +7803,7 @@ SAMN27755654	bovine	manure		animal
 SAMN27760537	Homo sapiens	Pus		human_clinical
 SAMN27760538	Homo sapiens	Nose		human_unspecified
 SAMN27760539	Homo sapiens	Nose		human_unspecified
-SAMN27760540	Homo sapiens	Urinairy tract		human_unspecified
+SAMN27760540	Homo sapiens	Urinairy tract		human_clinical
 SAMN27760541	Homo sapiens	Nose		human_unspecified
 SAMN27760542	Homo sapiens	Nose		human_unspecified
 SAMN27760543	Homo sapiens	Nose		human_unspecified
@@ -7919,7 +7919,7 @@ SAMN28416506		Ovis aries		unknown
 SAMN28416573	swine	fecal sample		animal
 SAMN28422337	Homo sapiens	patient		human_clinical
 SAMN28467499	Meles meles	swab (kidney) from post mortem examination		animal
-SAMN28515229		hospital		human_clinical
+SAMN28515229		hospital		unknown
 SAMN28534392	Homo sapiens	implant sonicate		human_unspecified
 SAMN28534393	Homo sapiens	synovial fluid		human_unspecified
 SAMN28534394	Homo sapiens	implant sonicate		human_unspecified
@@ -8047,9 +8047,9 @@ SAMN28928351	Chicken	poultry meats		food
 SAMN28950535		chicken meat		food
 SAMN28950567		chicken meat		food
 SAMN28951059		pig		animal
-SAMN28986224		cerebrospinal fluid		human_clinical
-SAMN28986236		cerebrospinal fluid		human_clinical
-SAMN28986240		blood		human_clinical
+SAMN28986224		cerebrospinal fluid		unknown
+SAMN28986236		cerebrospinal fluid		unknown
+SAMN28986240		blood		unknown
 SAMN29011448	Homo sapiens			human_unspecified
 SAMN29011449	Homo sapiens			human_unspecified
 SAMN29052107	Homo sapiens	Urinary catheter		human_clinical
@@ -8253,7 +8253,7 @@ SAMN30074657	Homo sapiens			human_unspecified
 SAMN30077658	Homo sapiens	blood		human_clinical
 SAMN30088785	Homo sapiens	urine		human_clinical
 SAMN30089067	Homo sapiens	intestinal mucosa		human_stool
-SAMN30114398		blood		human_clinical
+SAMN30114398		blood		unknown
 SAMN30118294	Homo sapiens			human_unspecified
 SAMN30120879	Homo sapiens	human pancreatic cancer tissue		human_clinical
 SAMN30124778	laboratory	Winter laboratory		animal
@@ -8309,7 +8309,7 @@ SAMN30381623	Dog	Small Animal Hospital, Chulalongkorn University		animal
 SAMN30381632	Dog	Small Animal Hospital, Chulalongkorn University		animal
 SAMN30399898	Homo sapiens			human_unspecified
 SAMN30403289	Homo sapiens	blood		human_clinical
-SAMN30403719		urine		human_clinical
+SAMN30403719		urine		unknown
 SAMN30448801	Homo sapiens			human_unspecified
 SAMN30450095		feces		unknown
 SAMN30466956	Bos taurus	feedlot		animal
@@ -8508,7 +8508,7 @@ SAMN31264326	Homo sapiens	urine		human_clinical
 SAMN31264327	Homo sapiens	sputum		human_clinical
 SAMN31265469	cattle	Anal swab		animal
 SAMN31266533	Bovine	Diarrhea feces of calves		animal
-SAMN31269456		clinical		human_clinical
+SAMN31269456		clinical		unknown
 SAMN31300241		meat		food
 SAMN31300510		meat		food
 SAMN31300511		meat		food
@@ -8608,7 +8608,7 @@ SAMN31988394		sink drain		environment
 SAMN31988400		sink drain		environment
 SAMN31988404		bed curtain		unknown
 SAMN31988416		button		unknown
-SAMN31988420		sink countertop		unknown
+SAMN31988420		sink countertop		environment
 SAMN31988445		ICU patient rectal swab		human_clinical
 SAMN31988450		ICU patient rectal swab		human_clinical
 SAMN31988454		ICU patient rectal swab		human_clinical
@@ -8621,12 +8621,12 @@ SAMN31988479		ICU patient rectal swab		human_clinical
 SAMN31988481		ICU patient rectal swab		human_clinical
 SAMN31988482		ICU patient rectal swab		human_clinical
 SAMN31988488		ICU patient oral swab		human_clinical
-SAMN31988492		ICU staff rectal swab		human_clinical
-SAMN31988496		ICU staff rectal swab		human_clinical
-SAMN31988497		ICU staff rectal swab		human_clinical
-SAMN31988516		ICU staff rectal swab		human_clinical
-SAMN31988518		ICU staff rectal swab		human_clinical
-SAMN31988524		ICU staff rectal swab		human_clinical
+SAMN31988492		ICU staff rectal swab		unknown
+SAMN31988496		ICU staff rectal swab		unknown
+SAMN31988497		ICU staff rectal swab		unknown
+SAMN31988516		ICU staff rectal swab		unknown
+SAMN31988518		ICU staff rectal swab		unknown
+SAMN31988524		ICU staff rectal swab		unknown
 SAMN32016857	patient	respiratory tract		human_clinical
 SAMN32080935	Homo sapiens	urine		human_clinical
 SAMN32080938	Homo sapiens	urine		human_clinical
@@ -8753,7 +8753,7 @@ SAMN32676144		Caecal		unknown
 SAMN32676150		Caecal		unknown
 SAMN32691645	Homo sapiens	feces from healthy subject		human_stool
 SAMN32733973	Homo sapiens	urine		human_clinical
-SAMN32736923		Anal swab		human_clinical
+SAMN32736923		Anal swab		unknown
 SAMN32736966	Homo sapiens	patient		human_clinical
 SAMN32741785	Homo sapiens	feces		human_stool
 SAMN32743768	avian	missing		animal
@@ -8761,7 +8761,7 @@ SAMN32746371	Homo sapiens	blood		human_clinical
 SAMN32755849		Pre-treated sample		unknown
 SAMN32755850		Pre-treated sample		unknown
 SAMN32755851		Post-treated (biosolid) sample		unknown
-SAMN32767760		cerebrospinal fluid		human_clinical
+SAMN32767760		cerebrospinal fluid		unknown
 SAMN32781891	Ruminant			animal
 SAMN32781892	Ruminant			animal
 SAMN32781895	Ruminant			animal
@@ -9066,15 +9066,15 @@ SAMN33807011		North West province, South Africa		unknown
 SAMN33818444	Homo sapiens			human_unspecified
 SAMN33818803	Homo sapiens	feces		human_stool
 SAMN33819937	Homo sapiens	feces		human_stool
-SAMN33819949		Hospital wastewater		human_clinical
-SAMN33820436		Hospital wastewater		human_clinical
+SAMN33819949		Hospital wastewater		environment
+SAMN33820436		Hospital wastewater		environment
 SAMN33821370		missing		unknown
-SAMN33824391		Hospital wastewater		human_clinical
-SAMN33824413		Hospital wastewater		human_clinical
+SAMN33824391		Hospital wastewater		environment
+SAMN33824413		Hospital wastewater		environment
 SAMN33824462	Homo sapiens	bronchoalveolar lavage fluid		human_clinical
-SAMN33826306		Hospital wastewater		human_clinical
-SAMN33826312		Hospital wastewater		human_clinical
-SAMN33826337		Hospital wastewater		human_clinical
+SAMN33826306		Hospital wastewater		environment
+SAMN33826312		Hospital wastewater		environment
+SAMN33826337		Hospital wastewater		environment
 SAMN33830320	missing	missing		unknown
 SAMN33830321	missing	missing		unknown
 SAMN33830322	missing	missing		unknown
@@ -9233,42 +9233,42 @@ SAMN34315323		Collected from calf feces		animal
 SAMN34353053		Isolated as a contaminant in the Zeilstra-Ryalls lab, Bowling Green State University.		unknown
 SAMN34359772	Nyctereutes procyonoides	intestine		animal
 SAMN34360949		wastewater		environment
-SAMN34360950		environmental: river near WWTP effluent		human_clinical
+SAMN34360950		environmental: river near WWTP effluent		environment
 SAMN34360951		environmental: river/lake		environment
-SAMN34360952		environmental: river near WWTP effluent		human_clinical
+SAMN34360952		environmental: river near WWTP effluent		environment
 SAMN34360953		wastewater		environment
 SAMN34360954		wastewater		environment
 SAMN34360955		wastewater		environment
 SAMN34360956		environmental: river/lake		environment
-SAMN34360957		environmental: river near WWTP effluent		human_clinical
-SAMN34360958		environmental: river near WWTP effluent		human_clinical
-SAMN34360959		environmental: river near WWTP effluent		human_clinical
-SAMN34360960		environmental: river near WWTP effluent		human_clinical
-SAMN34360961		environmental: river near WWTP effluent		human_clinical
+SAMN34360957		environmental: river near WWTP effluent		environment
+SAMN34360958		environmental: river near WWTP effluent		environment
+SAMN34360959		environmental: river near WWTP effluent		environment
+SAMN34360960		environmental: river near WWTP effluent		environment
+SAMN34360961		environmental: river near WWTP effluent		environment
 SAMN34360962		wastewater efflux		environment
 SAMN34360963		wastewater		environment
 SAMN34360964		wastewater		environment
 SAMN34360965		wastewater		environment
 SAMN34360966		environmental: river/lake		environment
-SAMN34360967		environmental: river near WWTP effluent		human_clinical
-SAMN34360969		environmental: river near WWTP effluent		human_clinical
+SAMN34360967		environmental: river near WWTP effluent		environment
+SAMN34360969		environmental: river near WWTP effluent		environment
 SAMN34360970		wastewater efflux		environment
 SAMN34360971		environmental: river/lake		environment
 SAMN34360972		environmental: river/lake		environment
-SAMN34360973		environmental: river near WWTP effluent		human_clinical
-SAMN34360974		environmental: river near WWTP effluent		human_clinical
-SAMN34360975		environmental: river near WWTP effluent		human_clinical
-SAMN34360976		environmental: river near WWTP effluent		human_clinical
-SAMN34360977		environmental: river near WWTP effluent		human_clinical
+SAMN34360973		environmental: river near WWTP effluent		environment
+SAMN34360974		environmental: river near WWTP effluent		environment
+SAMN34360975		environmental: river near WWTP effluent		environment
+SAMN34360976		environmental: river near WWTP effluent		environment
+SAMN34360977		environmental: river near WWTP effluent		environment
 SAMN34360978		wastewater		environment
 SAMN34360979		wastewater efflux		environment
 SAMN34360980		wastewater		environment
 SAMN34360981		wastewater		environment
-SAMN34360982		environmental: river near WWTP effluent		human_clinical
+SAMN34360982		environmental: river near WWTP effluent		environment
 SAMN34360983		environmental: river/lake		environment
-SAMN34360984		environmental: river near WWTP effluent		human_clinical
-SAMN34360985		environmental: river near WWTP effluent		human_clinical
-SAMN34370925		blood		human_clinical
+SAMN34360984		environmental: river near WWTP effluent		environment
+SAMN34360985		environmental: river near WWTP effluent		environment
+SAMN34370925		blood		unknown
 SAMN34375047		environmental-WWTP		environment
 SAMN34375048		environmental-WWTP		environment
 SAMN34375049		environmental-WWTP		environment
@@ -9407,7 +9407,7 @@ SAMN35361196		chicken breast		food
 SAMN35361197		Chicken Wings		animal
 SAMN35361198		chicken breast		food
 SAMN35361200		chicken breast		food
-SAMN35361201		urine		human_clinical
+SAMN35361201		urine		unknown
 SAMN35361203		Gallbladder		unknown
 SAMN35361204		stool		unknown
 SAMN35361205		stool		unknown
@@ -9440,10 +9440,10 @@ SAMN35621337	Homo sapiens	not collected		human_unspecified
 SAMN35621340	Homo sapiens	not collected		human_unspecified
 SAMN35621341	Homo sapiens	not collected		human_unspecified
 SAMN35628878		food		food
-SAMN35628879		hospital		human_clinical
-SAMN35628880		hospital		human_clinical
+SAMN35628879		hospital		unknown
+SAMN35628880		hospital		unknown
 SAMN35628882		food		food
-SAMN35628883		hospital		human_clinical
+SAMN35628883		hospital		unknown
 SAMN35631498	Homo sapiens	tracheal secretion		human_clinical
 SAMN35632517	Homo sapiens	rectal swab		human_clinical
 SAMN35637330	Coturnix coturnix	feces		animal
@@ -9768,8 +9768,8 @@ SAMN36766262	Homo sapiens	other		human_unspecified
 SAMN36766263	Homo sapiens	blood		human_clinical
 SAMN36766264	Homo sapiens	blood		human_clinical
 SAMN36770491	missing	missing		unknown
-SAMN36776117		sputum		human_clinical
-SAMN36780008		blood		human_clinical
+SAMN36776117		sputum		unknown
+SAMN36780008		blood		unknown
 SAMN36780135		stool		unknown
 SAMN36794655	Homo sapiens	Pus		human_clinical
 SAMN36794656	Homo sapiens	blood		human_clinical
@@ -9920,12 +9920,12 @@ SAMN37447445		lettuce		food
 SAMN37449614		human stool		human_stool
 SAMN37482744	Homo sapiens	stool		human_stool
 SAMN37501184	Homo sapiens	sputum		human_clinical
-SAMN37501185		sputum		human_clinical
-SAMN37501186		blood		human_clinical
-SAMN37501187		sputum		human_clinical
-SAMN37501191		urine		human_clinical
-SAMN37501192		urine		human_clinical
-SAMN37501193		urine		human_clinical
+SAMN37501185		sputum		unknown
+SAMN37501186		blood		unknown
+SAMN37501187		sputum		unknown
+SAMN37501191		urine		unknown
+SAMN37501192		urine		unknown
+SAMN37501193		urine		unknown
 SAMN37505498		vegetable		food
 SAMN37505573		vegetable		food
 SAMN37505775		vegetable		food
@@ -9994,7 +9994,7 @@ SAMN37951969	Homo sapiens	rectal swab		human_clinical
 SAMN37951970	Homo sapiens	rectal swab		human_clinical
 SAMN37951971	Homo sapiens	rectal swab		human_clinical
 SAMN37954806	Homo sapiens	not applicable		human_unspecified
-SAMN37954868	Homo sapiens	Urinary tract		human_unspecified
+SAMN37954868	Homo sapiens	Urinary tract		human_clinical
 SAMN37977521	Chicken			animal
 SAMN37977522	Duck			animal
 SAMN37977554	Chicken			animal
@@ -10091,7 +10091,7 @@ SAMN38251294	Homo sapiens	urine		human_clinical
 SAMN38305598	chicken			animal
 SAMN38305599	chicken			animal
 SAMN38321309		missing		unknown
-SAMN38321313		clinical isolate		human_clinical
+SAMN38321313		clinical isolate		unknown
 SAMN38321314		bovine feces		animal
 SAMN38323294	pig	feces		animal
 SAMN38325668	night heron	feces		animal
@@ -10197,7 +10197,7 @@ SAMN38693953		Klebsiella pneumoniae TIBU2.1 was isolated from Tavira urban sedim
 SAMN38703811	calf	Anal swab		animal
 SAMN38752237	Homo sapiens	blood		human_clinical
 SAMN38754069	Homo sapiens	blood		human_clinical
-SAMN38757442		pus		human_clinical
+SAMN38757442		pus		unknown
 SAMN38759728	Homo sapiens	blood		human_clinical
 SAMN38761804	Homo sapiens	blood		human_clinical
 SAMN38761805	Homo sapiens	blood		human_clinical
@@ -10227,10 +10227,10 @@ SAMN38796483				unknown
 SAMN38796484				unknown
 SAMN38796517	Homo sapiens	Taian		human_unspecified
 SAMN38796888	Homo sapiens	Taian		human_unspecified
-SAMN38811127		sputum		human_clinical
+SAMN38811127		sputum		unknown
 SAMN38836393	Homo sapiens			human_unspecified
 SAMN38843928	Homo sapiens	missing		human_unspecified
-SAMN38878515	Homo sapiens	tracheobronchial tree		human_clinical
+SAMN38878515	Homo sapiens	tracheobronchial tree		human_unspecified
 SAMN38913277	Homo sapiens	blood		human_clinical
 SAMN38918995	Homo sapiens	skin		human_clinical
 SAMN38931008	Homo sapiens	sputum		human_clinical
@@ -10248,7 +10248,7 @@ SAMN39140812	duck	fece		animal
 SAMN39141403	goose	fece		animal
 SAMN39141503	duck	fece		animal
 SAMN39141512	Equus caballus	Surgical wound swab		animal
-SAMN39141515	not applicable	Surfaces - hospitalization		human_clinical
+SAMN39141515	not applicable	Surfaces - hospitalization		environment
 SAMN39171900	not collected	not collected		unknown
 SAMN39181635	Homo sapiens	rectal swab		human_clinical
 SAMN39181636	Homo sapiens	urine		human_clinical
@@ -10256,7 +10256,7 @@ SAMN39202291	Homo sapiens	urine		human_clinical
 SAMN39202292	Homo sapiens	bile		human_unspecified
 SAMN39213409	Homo sapiens	Faecal samples		human_stool
 SAMN39239327	Homo sapiens	Rectal swab		human_clinical
-SAMN39239504		sputum		human_clinical
+SAMN39239504		sputum		unknown
 SAMN39240520	Homo sapiens	missing		human_unspecified
 SAMN39240522	Homo sapiens	missing		human_unspecified
 SAMN39245697		Shanghai		unknown
@@ -10344,7 +10344,7 @@ SAMN39484689	Homo sapiens	blood		human_clinical
 SAMN39484733	Homo sapiens	sputum		human_clinical
 SAMN39489492	Homo sapiens	urine		human_clinical
 SAMN39489714	Homo sapiens	blood		human_clinical
-SAMN39499813		Hospital sewage		human_clinical
+SAMN39499813		Hospital sewage		environment
 SAMN39499960		seawater		environment
 SAMN39500185	Homo sapiens	rectal swab		human_clinical
 SAMN39500198		seawater		environment
@@ -10371,7 +10371,7 @@ SAMN39553014	Homo sapiens	urine		human_clinical
 SAMN39582781	dog			animal
 SAMN39583504	pig			animal
 SAMN39583616	Homo sapiens			human_unspecified
-SAMN39589781		Hospital sewage		human_clinical
+SAMN39589781		Hospital sewage		environment
 SAMN39593715		Human rectal swab		human_clinical
 SAMN39595402	Homo sapiens	Wound/Abscess		human_clinical
 SAMN39598613	missing	soil		environment
@@ -10469,9 +10469,9 @@ SAMN39992791		river water		environment
 SAMN39992792		river water		environment
 SAMN39992795		municipal wastewater		environment
 SAMN39992796		municipal wastewater		environment
-SAMN39992797		hospital wastewater		human_clinical
-SAMN39992798		hospital wastewater		human_clinical
-SAMN39992799		hospital wastewater		human_clinical
+SAMN39992797		hospital wastewater		environment
+SAMN39992798		hospital wastewater		environment
+SAMN39992799		hospital wastewater		environment
 SAMN39992801		river water		environment
 SAMN39992802		river water		environment
 SAMN39992803		river water		environment
@@ -10485,7 +10485,7 @@ SAMN39998267	Homo sapiens	urine		human_clinical
 SAMN39998268	Homo sapiens	urine		human_clinical
 SAMN40026586	Homo sapiens	blood		human_clinical
 SAMN40029558	Homo sapiens	ascites		human_unspecified
-SAMN40101224		urine		human_clinical
+SAMN40101224		urine		unknown
 SAMN40123739	Homo sapiens	bloodstream		human_clinical
 SAMN40123740	Homo sapiens	bloodstream		human_clinical
 SAMN40123741	Homo sapiens	bloodstream		human_clinical
@@ -10530,12 +10530,12 @@ SAMN40199711	Homo sapiens	urine		human_clinical
 SAMN40199712	Homo sapiens	urine		human_clinical
 SAMN40199713	Homo sapiens	urine		human_clinical
 SAMN40199714	Homo sapiens	urine		human_clinical
-SAMN40199718		Hospital Wastewater		human_clinical
-SAMN40199719		Hospital Wastewater		human_clinical
-SAMN40199720		Hospital Wastewater		human_clinical
+SAMN40199718		Hospital Wastewater		environment
+SAMN40199719		Hospital Wastewater		environment
+SAMN40199720		Hospital Wastewater		environment
 SAMN40200543	Homo sapiens			human_unspecified
 SAMN40213193		insect based food (crickets)		food
-SAMN40213284		environmental swab of broiler flock		human_clinical
+SAMN40213284		environmental swab of broiler flock		environment
 SAMN40221275	cat	feces		animal
 SAMN40221514	cat	feces		animal
 SAMN40221516	cat	feces		animal
@@ -10557,9 +10557,9 @@ SAMN40241993	Homo sapiens	Colon		human_stool
 SAMN40242869	Homo sapiens	bone marrow		human_clinical
 SAMN40242870	Homo sapiens	pus		human_clinical
 SAMN40242871	Homo sapiens	bone marrow		human_clinical
-SAMN40243381		clinical		human_clinical
-SAMN40243610		clinical		human_clinical
-SAMN40243988		clinical		human_clinical
+SAMN40243381		clinical		unknown
+SAMN40243610		clinical		unknown
+SAMN40243988		clinical		unknown
 SAMN40254322	Homo sapiens	urine		human_clinical
 SAMN40258144	Homo sapiens	feces		human_stool
 SAMN40261016				unknown
@@ -11012,7 +11012,7 @@ SAMN40945244	not applicable			unknown
 SAMN40945245	not applicable			unknown
 SAMN40945246	not applicable			unknown
 SAMN40949850		pig carcass		food
-SAMN40967704		urine		human_clinical
+SAMN40967704		urine		unknown
 SAMN40976558		Veal		unknown
 SAMN40976559		Veal		unknown
 SAMN40976560		Veal		unknown
@@ -11063,7 +11063,7 @@ SAMN41050900	Sus scrofa domesticus	culture		animal
 SAMN41050901	Bos taurus	culture		animal
 SAMN41050902	Bos taurus	culture		animal
 SAMN41050903	Sus scrofa domesticus	culture		animal
-SAMN41050928		sputum		human_clinical
+SAMN41050928		sputum		unknown
 SAMN41058957		pig carcass		food
 SAMN41071119		all-purpose wheat flour		unknown
 SAMN41071127		bakery environment concentrated whipped topping		environment
@@ -11080,13 +11080,13 @@ SAMN41075473	Homo sapiens	sputum		human_clinical
 SAMN41075543	Homo sapiens	Secretions		human_clinical
 SAMN41075591	Homo sapiens	blood		human_clinical
 SAMN41075592	Homo sapiens	sputum		human_clinical
-SAMN41075781		blood		human_clinical
+SAMN41075781		blood		unknown
 SAMN41076123		drainage fluid		environment
 SAMN41076124		bile		unknown
-SAMN41076125		sputum		human_clinical
+SAMN41076125		sputum		unknown
 SAMN41076126		bile		unknown
-SAMN41076127		blood		human_clinical
-SAMN41076128		sputum		human_clinical
+SAMN41076127		blood		unknown
+SAMN41076128		sputum		unknown
 SAMN41090362	Homo sapiens	Diagnostic sample (Swab)		human_clinical
 SAMN41090363	Homo sapiens	Diagnostic sample (Swab)		human_clinical
 SAMN41090365	Homo sapiens	Diagnostic sample (Swab)		human_clinical
@@ -11125,7 +11125,7 @@ SAMN41315130	Homo sapiens	blood		human_clinical
 SAMN41315461	Homo sapiens	urine		human_clinical
 SAMN41315587	Homo sapiens	urine		human_clinical
 SAMN41315736	Homo sapiens	urine		human_clinical
-SAMN41315737		Broncho-alveolar lavage		human_clinical
+SAMN41315737		Broncho-alveolar lavage		unknown
 SAMN41315744	Homo sapiens	blood		human_clinical
 SAMN41315805	Homo sapiens	urine		human_clinical
 SAMN41316973	Homo sapiens	urine		human_clinical
@@ -11139,7 +11139,7 @@ SAMN41326866	not collected	Implant		unknown
 SAMN41326867	not collected	not applicable		unknown
 SAMN41326868	not collected	Implant		unknown
 SAMN41326869	not collected	not applicable		unknown
-SAMN41326870	not collected	Right knee joint		human_clinical
+SAMN41326870	not collected	Right knee joint		unknown
 SAMN41326871	not collected	not applicable		unknown
 SAMN41327117	Homo sapiens	urine		human_clinical
 SAMN41327119	Homo sapiens	urine		human_clinical
@@ -11201,30 +11201,30 @@ SAMN41579967	Chicken			animal
 SAMN41579968	Chicken			animal
 SAMN41610980	Homo sapiens	mid stream urine		human_clinical
 SAMN41638874	Homo sapiens	sputum		human_clinical
-SAMN41660814		hospital		human_clinical
-SAMN41660818		hospital		human_clinical
-SAMN41660819		hospital		human_clinical
-SAMN41660827		hospital		human_clinical
-SAMN41660828		hospital		human_clinical
-SAMN41660829		hospital		human_clinical
-SAMN41660831		hospital		human_clinical
-SAMN41660832		hospital		human_clinical
-SAMN41660833		hospital		human_clinical
-SAMN41660834		hospital		human_clinical
-SAMN41660835		hospital		human_clinical
-SAMN41660836		hospital		human_clinical
-SAMN41660837		hospital		human_clinical
-SAMN41660839		hospital		human_clinical
-SAMN41660840		hospital		human_clinical
-SAMN41660841		hospital		human_clinical
-SAMN41660845		hospital		human_clinical
-SAMN41660847		hospital		human_clinical
-SAMN41660849		hospital		human_clinical
-SAMN41660851		hospital		human_clinical
-SAMN41660855		hospital		human_clinical
-SAMN41660859		hospital		human_clinical
-SAMN41660860		hospital		human_clinical
-SAMN41660861		hospital		human_clinical
+SAMN41660814		hospital		unknown
+SAMN41660818		hospital		unknown
+SAMN41660819		hospital		unknown
+SAMN41660827		hospital		unknown
+SAMN41660828		hospital		unknown
+SAMN41660829		hospital		unknown
+SAMN41660831		hospital		unknown
+SAMN41660832		hospital		unknown
+SAMN41660833		hospital		unknown
+SAMN41660834		hospital		unknown
+SAMN41660835		hospital		unknown
+SAMN41660836		hospital		unknown
+SAMN41660837		hospital		unknown
+SAMN41660839		hospital		unknown
+SAMN41660840		hospital		unknown
+SAMN41660841		hospital		unknown
+SAMN41660845		hospital		unknown
+SAMN41660847		hospital		unknown
+SAMN41660849		hospital		unknown
+SAMN41660851		hospital		unknown
+SAMN41660855		hospital		unknown
+SAMN41660859		hospital		unknown
+SAMN41660860		hospital		unknown
+SAMN41660861		hospital		unknown
 SAMN41679878	Homo sapiens	feces		human_stool
 SAMN41685778	Homo sapiens			human_unspecified
 SAMN41685785	Homo sapiens			human_unspecified
@@ -11468,7 +11468,7 @@ SAMN42720447	Homo sapiens	feces specimen		human_stool
 SAMN42746835	Homo sapiens	ICU patient		human_clinical
 SAMN42746836	Homo sapiens	ICU patient		human_clinical
 SAMN42760310	pig	nasal mucosal swab		animal
-SAMN42768047		sputum		human_clinical
+SAMN42768047		sputum		unknown
 SAMN42768431	Homo sapiens	ascites		human_unspecified
 SAMN42768480	Homo sapiens	blood		human_clinical
 SAMN42768481	Homo sapiens	sputum		human_clinical
@@ -11681,11 +11681,11 @@ SAMN43274017	Homo sapiens	liver abscess		human_clinical
 SAMN43275162	Homo sapiens	blood		human_clinical
 SAMN43275165	Homo sapiens	blood		human_clinical
 SAMN43275173	Homo sapiens	blood		human_clinical
-SAMN43275202	Homo sapiens	Urinary tract		human_unspecified
+SAMN43275202	Homo sapiens	Urinary tract		human_clinical
 SAMN43275224	Homo sapiens	blood		human_clinical
 SAMN43275231	Homo sapiens	blood		human_clinical
 SAMN43275264	Homo sapiens	blood		human_clinical
-SAMN43275331	Homo sapiens	Urinary tract isolate 1		human_unspecified
+SAMN43275331	Homo sapiens	Urinary tract isolate 1		human_clinical
 SAMN43288858	Homo sapiens	midstream urine specimen		human_clinical
 SAMN43289509	Sus scrofa domesticus	milk		food
 SAMN43296733		dog		animal
@@ -11708,7 +11708,7 @@ SAMN43296749		cat		animal
 SAMN43296750		cat		animal
 SAMN43296751		dog		animal
 SAMN43299329		Domestic shorthair cat- abscess in the cat lung		animal
-SAMN43299558		urine		human_clinical
+SAMN43299558		urine		unknown
 SAMN43305047	Homo sapiens			human_unspecified
 SAMN43318620	Cattle	Cattle nasal swabs		animal
 SAMN43318621	Cattle	Cattle nasal swabs		animal
@@ -11756,7 +11756,7 @@ SAMN43586368	Homo sapiens	missing		human_unspecified
 SAMN43667309	Hono sapiens	rectal swab		animal
 SAMN43730492		not applicable		unknown
 SAMN43759859	Homo sapiens	sputum		human_clinical
-SAMN43764415		sputum		human_clinical
+SAMN43764415		sputum		unknown
 SAMN43766655	Homo sapiens	BALF		human_unspecified
 SAMN43766656	Homo sapiens	urine		human_clinical
 SAMN43766657	Homo sapiens	BALF		human_unspecified
@@ -12013,19 +12013,19 @@ SAMN44451542		Chicken wings		animal
 SAMN44451543		Chicken drumsticks		animal
 SAMN44451545		Chicken liver		animal
 SAMN44451546		Chicken liver		animal
-SAMN44451548		Beef liver		human_clinical
+SAMN44451548		Beef liver		unknown
 SAMN44451549		Calf liver		animal
-SAMN44451550		Beef liver		human_clinical
-SAMN44451551		Veal liver		human_clinical
+SAMN44451550		Beef liver		unknown
+SAMN44451551		Veal liver		unknown
 SAMN44451552		chicken breast		food
 SAMN44451553		Chicken thighs		animal
 SAMN44451554		Chicken wings		animal
 SAMN44451555		Calf liver		animal
 SAMN44451556		Calf liver		animal
-SAMN44451557		Beef liver		human_clinical
+SAMN44451557		Beef liver		unknown
 SAMN44451558		Calf liver		animal
-SAMN44451559		Beef liver		human_clinical
-SAMN44451560		Beef liver		human_clinical
+SAMN44451559		Beef liver		unknown
+SAMN44451560		Beef liver		unknown
 SAMN44451561		Chicken drumsticks		animal
 SAMN44459445	Homo sapiens	Abscess		human_clinical
 SAMN44460564		wastewater treatment		environment
@@ -12054,7 +12054,7 @@ SAMN44473494	porcine	enteric canal		animal
 SAMN44480233	Homo sapiens			human_unspecified
 SAMN44480235	Homo sapiens			human_unspecified
 SAMN44481729	Homo sapiens	missing		human_unspecified
-SAMN44484674		porcin nasal		human_clinical
+SAMN44484674		porcin nasal		unknown
 SAMN44486293	Homo sapiens	clinical		human_clinical
 SAMN44486294	Homo sapiens	clinical		human_clinical
 SAMN44486295	Homo sapiens	clinical		human_clinical
@@ -12151,8 +12151,8 @@ SAMN44831116	Environment	Chicken slaughterhouse environment		animal
 SAMN44831148	Chicken	Chicken meat		food
 SAMN44831156	Chicken	Broiler chicken in slaughterhouse		animal
 SAMN44842636	Homo sapiens	blood		human_clinical
-SAMN44847764		Rectal swab		human_clinical
-SAMN44848293		Rectal swab		human_clinical
+SAMN44847764		Rectal swab		unknown
+SAMN44848293		Rectal swab		unknown
 SAMN45020885		lab stock		unknown
 SAMN45029351		cell culture		unknown
 SAMN45032261	Equus caballus	Veterinary/diagnostic sample		animal
@@ -12299,15 +12299,15 @@ SAMN46041071	Homo sapiens			human_unspecified
 SAMN46041078	Homo sapiens			human_unspecified
 SAMN46041272		physical		unknown
 SAMN46041382	Homo sapiens	bronchoalveolar lavage fluids		human_clinical
-SAMN46073074		blood stream		human_clinical
-SAMN46073226		blood stream		human_clinical
-SAMN46073277		blood stream		human_clinical
-SAMN46073280		blood stream		human_clinical
-SAMN46073297		blood stream		human_clinical
+SAMN46073074		blood stream		unknown
+SAMN46073226		blood stream		unknown
+SAMN46073277		blood stream		unknown
+SAMN46073280		blood stream		unknown
+SAMN46073297		blood stream		unknown
 SAMN46077581	Homo sapiens			human_unspecified
 SAMN46082882		physical		unknown
 SAMN46106154	Homo sapiens	lower respiratory tract specimen		human_clinical
-SAMN46170152		sputum		human_clinical
+SAMN46170152		sputum		unknown
 SAMN46172185	not applicable			unknown
 SAMN46172186	not applicable			unknown
 SAMN46172187	not applicable			unknown
@@ -12404,7 +12404,7 @@ SAMN46400298				unknown
 SAMN46400425				unknown
 SAMN46401058	Homo sapiens			human_unspecified
 SAMN46451454	Homo sapiens	missing		human_unspecified
-SAMN46481299		sputum		human_clinical
+SAMN46481299		sputum		unknown
 SAMN46484890	Homo sapiens	ascitic fluid		human_unspecified
 SAMN46484920	Homo sapiens	urine		human_clinical
 SAMN46495600	Homo sapiens	blood		human_clinical
@@ -12519,7 +12519,7 @@ SAMN46863024	Grown in Blood agar culture medium.	Bacterial culture		animal
 SAMN46866420		aquaculture water		environment
 SAMN46866422		aquaculture water		environment
 SAMN46870967	Homo sapiens			human_unspecified
-SAMN46871571		urine		human_clinical
+SAMN46871571		urine		unknown
 SAMN46872394		BeNa Culture Collection		unknown
 SAMN46897905	Homo sapiens	renal abscess aspirate		human_clinical
 SAMN46904229		Retail Chicken meat		food
@@ -12538,12 +12538,12 @@ SAMN46998006	Homo sapiens	sputum		human_clinical
 SAMN46998556	Homo sapiens	Urethral secretions		human_clinical
 SAMN46998594	Homo sapiens	Ear canal secretions		human_clinical
 SAMN47101733	Homo sapiens			human_unspecified
-SAMN47118713	missing	urine		human_clinical
-SAMN47118715	missing	blood		human_clinical
-SAMN47118716	missing	urine		human_clinical
-SAMN47118719	missing	sputum		human_clinical
-SAMN47118725	missing	sputum		human_clinical
-SAMN47118729	missing	Rectal swab		human_clinical
+SAMN47118713	missing	urine		unknown
+SAMN47118715	missing	blood		unknown
+SAMN47118716	missing	urine		unknown
+SAMN47118719	missing	sputum		unknown
+SAMN47118725	missing	sputum		unknown
+SAMN47118729	missing	Rectal swab		unknown
 SAMN47118732	missing	Puncture fluid		unknown
 SAMN47131017	Homo sapiens			human_unspecified
 SAMN47132551	yak	feces		animal
@@ -12629,8 +12629,8 @@ SAMN47164901	Homo sapiens	blood		human_clinical
 SAMN47164902	Homo sapiens	blood		human_clinical
 SAMN47182323	Homo sapiens	Blood culture		human_clinical
 SAMN47182324	Homo sapiens	Blood culture		human_clinical
-SAMN47190801		hospital		human_clinical
-SAMN47190802		clinical		human_clinical
+SAMN47190801		hospital		unknown
+SAMN47190802		clinical		unknown
 SAMN47195525				unknown
 SAMN47195526				unknown
 SAMN47195527				unknown
@@ -12795,7 +12795,7 @@ SAMN47813006	Homo sapiens			human_unspecified
 SAMN47813007	Homo sapiens			human_unspecified
 SAMN47823685		Sewage treatment plant		environment
 SAMN47823843		Sewage treatment plant		environment
-SAMN47826204		clinical isolate		human_clinical
+SAMN47826204		clinical isolate		unknown
 SAMN47851739		human sputum		human_clinical
 SAMN47868485	Homo sapiens	blood		human_clinical
 SAMN47891187		Chicken meat		food
@@ -12958,11 +12958,11 @@ SAMN48528241	Homo sapiens	blood		human_clinical
 SAMN48529848	Homo sapiens			human_unspecified
 SAMN48529849	Homo sapiens			human_unspecified
 SAMN48529850	Homo sapiens			human_unspecified
-SAMN48536204		clinical sample		human_clinical
+SAMN48536204		clinical sample		unknown
 SAMN48536919	chicken			animal
-SAMN48537013		Rectal swab		human_clinical
-SAMN48537162		clinical isolate		human_clinical
-SAMN48537165		deep wound (hip)		human_clinical
+SAMN48537013		Rectal swab		unknown
+SAMN48537162		clinical isolate		unknown
+SAMN48537165		deep wound (hip)		unknown
 SAMN48537170		Tracheostoma		unknown
 SAMN48538969	not applicable			unknown
 SAMN48538970	not applicable			unknown
@@ -13025,18 +13025,18 @@ SAMN48718403	Homo sapiens	pus		human_clinical
 SAMN48718406	Homo sapiens	pus		human_clinical
 SAMN48731282		missing		unknown
 SAMN48737535	Homo sapiens	Perianal screening culture		human_unspecified
-SAMN48737536		Homogenized tissue		human_clinical
-SAMN48737537		Homogenized tissue		human_clinical
-SAMN48737538		Homogenized tissue		human_clinical
-SAMN48737539		Homogenized tissue		human_clinical
-SAMN48737540		Homogenized tissue		human_clinical
-SAMN48737541		Homogenized tissue		human_clinical
-SAMN48737542		Homogenized tissue		human_clinical
-SAMN48737543		Homogenized tissue		human_clinical
-SAMN48737544		Homogenized tissue		human_clinical
-SAMN48737545		Homogenized tissue		human_clinical
-SAMN48737546		Homogenized tissue		human_clinical
-SAMN48737547		Homogenized tissue		human_clinical
+SAMN48737536		Homogenized tissue		unknown
+SAMN48737537		Homogenized tissue		unknown
+SAMN48737538		Homogenized tissue		unknown
+SAMN48737539		Homogenized tissue		unknown
+SAMN48737540		Homogenized tissue		unknown
+SAMN48737541		Homogenized tissue		unknown
+SAMN48737542		Homogenized tissue		unknown
+SAMN48737543		Homogenized tissue		unknown
+SAMN48737544		Homogenized tissue		unknown
+SAMN48737545		Homogenized tissue		unknown
+SAMN48737546		Homogenized tissue		unknown
+SAMN48737547		Homogenized tissue		unknown
 SAMN48742924	Homo sapiens	feces		human_stool
 SAMN48755055		swine		animal
 SAMN48755257		Comminuted pork product		unknown
@@ -13215,14 +13215,14 @@ SAMN50004055	Homo sapiens			human_unspecified
 SAMN50004179	Homo sapiens			human_unspecified
 SAMN50011365	pig	feces		animal
 SAMN50013769	Homo sapiens	feces		human_stool
-SAMN50019101		blood		human_clinical
-SAMN50019102		urine		human_clinical
-SAMN50019103		pharyngeal swab		human_clinical
-SAMN50019104		blood		human_clinical
-SAMN50019105		urine		human_clinical
-SAMN50019106		blood		human_clinical
-SAMN50019107		cerebrospinal fluid		human_clinical
-SAMN50019108		pharyngeal swab		human_clinical
+SAMN50019101		blood		unknown
+SAMN50019102		urine		unknown
+SAMN50019103		pharyngeal swab		unknown
+SAMN50019104		blood		unknown
+SAMN50019105		urine		unknown
+SAMN50019106		blood		unknown
+SAMN50019107		cerebrospinal fluid		unknown
+SAMN50019108		pharyngeal swab		unknown
 SAMN50024667	Homo sapiens	rectal swab		human_clinical
 SAMN50024670	Homo sapiens	rectal swab		human_clinical
 SAMN50024680	missing	Bedside table		unknown
@@ -13323,9 +13323,9 @@ SAMN50652830		Examination table		unknown
 SAMN50652831		Infusion pump button		unknown
 SAMN50652832		Room floor		unknown
 SAMN50652833		Weighing machine		unknown
-SAMN50652834		Sink tap		unknown
+SAMN50652834		Sink tap		environment
 SAMN50652835		Infusion pump button		unknown
-SAMN50652836		Blood pressure cuff		human_clinical
+SAMN50652836		Blood pressure cuff		unknown
 SAMN50652837	dog	urine		animal
 SAMN50652839	dog	Feces/rectal swab		animal
 SAMN50652840	dog	Feces/rectal swab		animal
@@ -13333,7 +13333,7 @@ SAMN50652841	dog	Feces/rectal swab		animal
 SAMN50652842		Room floor		unknown
 SAMN50652843		Room floor		unknown
 SAMN50652844	dog	urine		animal
-SAMN50657210		clinical isolate		human_clinical
+SAMN50657210		clinical isolate		unknown
 SAMN50676040	Homo sapiens	urine		human_clinical
 SAMN50676041	Homo sapiens	urine		human_clinical
 SAMN50676042	Homo sapiens	urine		human_clinical
@@ -13466,9 +13466,9 @@ SAMN51025295		Pork		unknown
 SAMN51047864		vegetable		food
 SAMN51047865	Pet Dog	urine		animal
 SAMN51064567	Pet Dog	Uterus		animal
-SAMN51152089		hospital		human_clinical
+SAMN51152089		hospital		unknown
 SAMN51153105	Homo sapiens	feces		human_stool
-SAMN51155644	missing	hospital		human_clinical
+SAMN51155644	missing	hospital		unknown
 SAMN51173163	Gallus gallus	meat		food
 SAMN51178262	Gallus gallus	meat		food
 SAMN51178348	Gallus gallus	meat		food
@@ -13608,7 +13608,7 @@ SAMN51724184		stool		unknown
 SAMN51724185		stool		unknown
 SAMN51724217		stool		unknown
 SAMN51733667	Homo sapiens	Hot summers, chilly winters, plenty of rain, little sunshine, high humidity, and rather indistinct seasons		human_unspecified
-SAMN51736587		anal swab		human_clinical
+SAMN51736587		anal swab		unknown
 SAMN51795696		seawater		environment
 SAMN51795697		seawater		environment
 SAMN51795698		seawater		environment
@@ -13694,10 +13694,10 @@ SAMN52642892	Homo sapiens	missing		human_unspecified
 SAMN52642893	Homo sapiens	missing		human_unspecified
 SAMN52649658	Bubalus bubalis	Subclinical buffalo mastitis milk		food
 SAMN52655145		Imported pork		unknown
-SAMN52665849		environmental swabs		human_clinical
+SAMN52665849		environmental swabs		environment
 SAMN52665850		chicken meat		food
-SAMN52666330	not collected	blood		human_clinical
-SAMN52666331	not collected	blood		human_clinical
+SAMN52666330	not collected	blood		unknown
+SAMN52666331	not collected	blood		unknown
 SAMN52753067	Homo sapiens	Tissue		human_clinical
 SAMN52753081	Homo sapiens	sputum		human_clinical
 SAMN52753082	Homo sapiens	blood		human_clinical
@@ -13709,7 +13709,7 @@ SAMN52828730	Homo sapiens	Wound exudate		human_clinical
 SAMN52828731	Homo sapiens	feces		human_stool
 SAMN52831850	sheep	fecal sample		animal
 SAMN52845745		meat		food
-SAMN52845802		hospital		human_clinical
+SAMN52845802		hospital		unknown
 SAMN52855605	Homo sapiens	stool		human_stool
 SAMN52855606	Homo sapiens	stool		human_stool
 SAMN52856924	Homo sapiens	blood		human_clinical
@@ -13962,7 +13962,7 @@ SAMN54294571	Homo sapiens	stool		human_stool
 SAMN54305793	cow	milk		food
 SAMN54306991	Homo sapiens	clinical		human_clinical
 SAMN54306992	Homo sapiens	clinical		human_clinical
-SAMN54316571		Clinical specimen		human_clinical
+SAMN54316571		Clinical specimen		unknown
 SAMN54316735	Cercopithecus ascanius	missing		animal
 SAMN54316737	Cercopithecus ascanius	missing		animal
 SAMN54316738	Cercopithecus ascanius	missing		animal
@@ -13984,7 +13984,7 @@ SAMN54320938	Homo sapiens	urine		human_clinical
 SAMN54320990	Homo sapiens	urine		human_clinical
 SAMN54321100	Homo sapiens	sputum		human_clinical
 SAMN54321460	Homo sapiens	urine		human_clinical
-SAMN54325313	Homo sapiens	urinary tract		human_unspecified
+SAMN54325313	Homo sapiens	urinary tract		human_clinical
 SAMN54325314	Homo sapiens	skin and soft tissue		human_clinical
 SAMN54328373	missing	laboratory		unknown
 SAMN54361568	Mink	missing		animal
@@ -14188,9 +14188,9 @@ SAMN55147854	Homo sapiens	sputum		human_clinical
 SAMN55147855	Homo sapiens	sputum		human_clinical
 SAMN55147856	Homo sapiens	sputum		human_clinical
 SAMN55192483		River's water		environment
-SAMN55192510		Hospital wastewater		human_clinical
-SAMN55192511		Hospital wastewater		human_clinical
-SAMN55192512		Hospital wastewater		human_clinical
+SAMN55192510		Hospital wastewater		environment
+SAMN55192511		Hospital wastewater		environment
+SAMN55192512		Hospital wastewater		environment
 SAMN55215568	Homo sapiens	blood		human_clinical
 SAMN55234559		meat		food
 SAMN55285589	dog	Rectal swab		animal
@@ -14373,11 +14373,11 @@ SAMN56449243	Homo sapiens	feces		human_stool
 SAMN56449244	Homo sapiens	feces		human_stool
 SAMN56449245	Homo sapiens	feces		human_stool
 SAMN56451282	Homo sapiens	feces		human_stool
-SAMN56482604		blood		human_clinical
-SAMN56482715		blood		human_clinical
+SAMN56482604		blood		unknown
+SAMN56482715		blood		unknown
 SAMN56483788		Lab bacteria culture		unknown
 SAMN56533963	Gallus gallus			animal
-SAMN56537050		hospital sewage		human_clinical
+SAMN56537050		hospital sewage		environment
 SAMN56537114	Homo sapiens	human blood		human_clinical
 SAMN56537187		patient sample		human_clinical
 SAMN56537188		patient sample		human_clinical
@@ -14388,20 +14388,20 @@ SAMN56553274		swine		animal
 SAMN56562537		wastewater		environment
 SAMN56562538		wastewater		environment
 SAMN56562539		wastewater		environment
-SAMN56562540		surgical material - pus		human_clinical
-SAMN56562541		urine		human_clinical
-SAMN56562542		urine		human_clinical
-SAMN56562543		right sacroiliac joint, ilium and sacrum (S1-S2 level)		human_clinical
-SAMN56562544		fecal swab		human_clinical
+SAMN56562540		surgical material - pus		unknown
+SAMN56562541		urine		unknown
+SAMN56562542		urine		unknown
+SAMN56562543		right sacroiliac joint, ilium and sacrum (S1-S2 level)		unknown
+SAMN56562544		fecal swab		unknown
 SAMN56562545		wastewater		environment
 SAMN56562546		wastewater		environment
-SAMN56562547		fecal swab		human_clinical
-SAMN56562548		fecal swab		human_clinical
-SAMN56562549		fecal swab		human_clinical
-SAMN56562550		enviromental swab - sink		human_clinical
-SAMN56562551		fecal swab		human_clinical
-SAMN56562552		fecal swab		human_clinical
-SAMN56562553		fecal swab		human_clinical
+SAMN56562547		fecal swab		unknown
+SAMN56562548		fecal swab		unknown
+SAMN56562549		fecal swab		unknown
+SAMN56562550		enviromental swab - sink		environment
+SAMN56562551		fecal swab		unknown
+SAMN56562552		fecal swab		unknown
+SAMN56562553		fecal swab		unknown
 SAMN56585016		spoiled ready-to-eat salad		unknown
 SAMN56587174		traditionally fermented mare's milk (koumiss)		food
 SAMN56646523	swine	missing		animal
@@ -14618,10 +14618,10 @@ SAMN57400928	not collected	not collected		unknown
 SAMN57400929	not collected	not collected		unknown
 SAMN57400930	not collected	not collected		unknown
 SAMN57420212		wastewater		environment
-SAMN57420326		bloodstream		human_clinical
+SAMN57420326		bloodstream		unknown
 SAMN57421239	Homo sapiens	laboratory strain (USA300 LAC reference strain)		human_unspecified
 SAMN57428066		Lab bacteria culture		unknown
-SAMN57443460		Wound swab		human_clinical
+SAMN57443460		Wound swab		unknown
 SAMN57522991	Tibetan Pig	feces		animal
 SAMN57556880		retail chicken liver		food
 SAMN57556881		retail chicken liver		food
@@ -14758,7 +14758,7 @@ SAMN59734948	Healthy human	fingertip		human_unspecified
 SAMN59735302	Healthy human	fingertip		human_unspecified
 SAMN59747580	Bos taurus	milk from cow with mastitis		food
 SAMN59748651	Homo sapiens	sputum		human_clinical
-SAMN60155632		cloacal swab		human_clinical
+SAMN60155632		cloacal swab		unknown
 SAMN60170610		laboratory stock		unknown
 SAMN60210862	pig	missing		animal
 SAMN60210863	pig	missing		animal
@@ -14784,8 +14784,8 @@ SAMN60353577	Homo sapiens	ascites		human_unspecified
 SAMN60370237		Laboratory culture		unknown
 SAMN60371537		Raw mussels		unknown
 SAMN60385051		bovine milk		food
-SAMN60385257		phage-resistant derivative of methicillin-resistant Staphylococcus aureus clinical isolate		human_clinical
-SAMN60385730		phage-resistant derivative of methicillin-resistant Staphylococcus aureus clinical isolate		human_clinical
+SAMN60385257		phage-resistant derivative of methicillin-resistant Staphylococcus aureus clinical isolate		unknown
+SAMN60385730		phage-resistant derivative of methicillin-resistant Staphylococcus aureus clinical isolate		unknown
 SAMN60394095	canine	Abdominal fluid (abdominocentesis)		animal
 SAMN60394096	canine	Urine (cystocentesis)		animal
 SAMN60394097	African Green Monkey	swab		animal
@@ -15068,7 +15068,7 @@ SAMN61579185		Farm professional		environment
 SAMN61579186		Slaughterhouse professional		unknown
 SAMN61579187		pig		animal
 SAMN61579188		pig		animal
-SAMN61579189		Clinic		human_clinical
+SAMN61579189		Clinic		unknown
 SAMN61579190		Pig(pork)		animal
 SAMN61579191		Pig(pork)		animal
 SAMN61579192		Farm professional		environment
@@ -15080,9 +15080,9 @@ SAMN61600669		Farm professional		environment
 SAMN61600670		pig		animal
 SAMN61600671		pig		animal
 SAMN61600672		pig		animal
-SAMN61600673		Clinic		human_clinical
-SAMN61600674		Clinic		human_clinical
-SAMN61600675		Clinic		human_clinical
+SAMN61600673		Clinic		unknown
+SAMN61600674		Clinic		unknown
+SAMN61600675		Clinic		unknown
 SAMN61600676		Pig(pork)		animal
 SAMN61600677		Pig(pork)		animal
 SAMN61600678		Farm professional		environment
@@ -15141,7 +15141,7 @@ SAMN62002252	Homo sapiens	Right hip		human_unspecified
 SAMN62002253	Homo sapiens	Right hip		human_unspecified
 SAMN62002254	Homo sapiens	Right hip		human_unspecified
 SAMN62002255	Homo sapiens	Right hip		human_unspecified
-SAMN62003744		liver		human_clinical
+SAMN62003744		liver		unknown
 SAMN62009317	Homo sapiens	blood		human_clinical
 SAMN62022626	Homo sapiens	blood		human_clinical
 SAMN62023556	Homo sapiens	blood		human_clinical
@@ -15301,14 +15301,14 @@ SAMN63281502	chicken	feces		animal
 SAMN63281777	chicken	feces		animal
 SAMN63304538	pig	feces		animal
 SAMN63304539	pig	feces		animal
-SAMN63626988		urine		human_clinical
-SAMN63626989		urine		human_clinical
-SAMN63626990		sputum		human_clinical
-SAMN63626991		sputum		human_clinical
-SAMN63626992		sputum		human_clinical
-SAMN63626993		sputum		human_clinical
-SAMN63626994		sputum		human_clinical
-SAMN63626995		sputum		human_clinical
+SAMN63626988		urine		unknown
+SAMN63626989		urine		unknown
+SAMN63626990		sputum		unknown
+SAMN63626991		sputum		unknown
+SAMN63626992		sputum		unknown
+SAMN63626993		sputum		unknown
+SAMN63626994		sputum		unknown
+SAMN63626995		sputum		unknown
 SAMN63682860		Environment		environment
 SAMN63682861		food		food
 SAMN63682862		food		food
@@ -15424,18 +15424,18 @@ SAMN64237094	Homo sapiens	blood		human_clinical
 SAMN64266236	Leopard			animal
 SAMN64266974	Leopard			animal
 SAMN64267006	Leopard			animal
-SAMN64267042		environmental swab from enclosure railing		human_clinical
-SAMN64267171		environmental swab from enclosure railing		human_clinical
+SAMN64267042		environmental swab from enclosure railing		environment
+SAMN64267171		environmental swab from enclosure railing		environment
 SAMN64267195	wolf			animal
 SAMN64267220	wolf			animal
 SAMN64267329	Tiger			animal
 SAMN64267362	Tiger			animal
 SAMN64267363	Tiger			animal
 SAMN64267364	Tiger			animal
-SAMN64267839		environmental swab from enclosure railing		human_clinical
-SAMN64267840		environmental swab from enclosure railing		human_clinical
+SAMN64267839		environmental swab from enclosure railing		environment
+SAMN64267840		environmental swab from enclosure railing		environment
 SAMN64267905		water		environment
-SAMN64267954		environmental swab from enclosure railing		human_clinical
+SAMN64267954		environmental swab from enclosure railing		environment
 SAMN64267956	Alpaca			animal
 SAMN64285427		animal		unknown
 SAMN64489327		Drainage fluid		environment
@@ -15475,7 +15475,7 @@ SAMN65133188	Homo sapiens	liver abscess		human_clinical
 SAMN65133772	Homo sapiens	liver abscess		human_clinical
 SAMN65133774	Homo sapiens	liver abscess		human_clinical
 SAMN65133817	Homo sapiens	liver abscess		human_clinical
-SAMN65209710		hospital		human_clinical
+SAMN65209710		hospital		unknown
 SAMN65209729	Homo sapiens			human_unspecified
 SAMN65329490	Homo sapiens	neonatal feces, NICU		human_stool
 SAMN65695588		chicken		animal
