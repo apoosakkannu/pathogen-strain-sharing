@@ -19,9 +19,9 @@ os.makedirs(OUT, exist_ok=True)
 
 T = [("S1", "S01_runs", "Runs: accession, study, host, group, country, sequencing depth"),
      ("S2", "S02_genomes", "Metagenome-derived genomes: completeness, contamination, size, species"),
-     ("S3", "S03_studies", "Studies: title, host group and management category"),
+     ("S3", "S03_studies", "Studies: title, host group and management category (unclear: domestic, managed and unknown-host studies are grouped as 'unclear' in the Methods and in Fig. 1a)"),
      ("S4", "S04_pairs_by_species", "Pair counts by species, threshold and host group"),
-     ("S5", "S05_pairs_by_management_category", "Pair counts by management category, with and without the infant cystic fibrosis study"),
+     ("S5", "S05_pairs_by_management_category", "Pair counts by management category, with and without the infant cystic fibrosis study (unclear: domestic, managed and unknown-host studies are grouped as 'unclear' in the Methods and in Fig. 1a)"),
      ("S6a", "S06a_cross_pairs_995", "Genome pairs between host groups at 99.5% ANI or more"),
      ("S6b", "S06b_marker_genes_closest", "Marker genes of the five genomes in the two closest pairs"),
      ("S6c", "S06c_typing_closest", "Sequence type (seven alleles) and phylogroup of the five closest genomes"),
@@ -43,6 +43,33 @@ for k, f, t in T:
     with open(os.path.join(R, "tables", f + ".tsv"), newline="") as fh:
         r = list(csv.reader(fh, delimiter="\t"))
     rows[k] = [x for x in r if len(x) == len(r[0])]
+
+# Readable management category labels for the workbook and PDF (tables/ keeps the codes the figure scripts read)
+CAT = {"human": "human", "free_living": "free-living", "managed": "managed", "laboratory": "laboratory",
+       "domestic_experimental": "domestic in experiments", "domestic_pet_or_farm": "domestic pet or farm",
+       "domestic_unclear": "unclear (domestic)", "managed_or_unclear": "unclear (managed)",
+       "unknown": "unclear (host unknown)"}
+
+
+def cat_pair(x):
+    if x == "genomes_per_management_category":
+        return x
+    return " vs ".join(CAT.get(c, c) for c in x.split("_vs_"))
+
+
+def cat_counts(x):
+    out = []
+    for tok in x.split(" "):
+        c, eq, n = tok.partition("=")
+        out.append(CAT.get(c, c) + eq + n if eq else tok)
+    return "; ".join(out)
+
+
+h3 = rows["S3"][0].index("management_category")
+rows["S3"] = [rows["S3"][0]] + [r[:h3] + [CAT.get(r[h3], r[h3])] + r[h3 + 1:] for r in rows["S3"][1:]]
+h5 = rows["S5"][0].index("management_category_pair")
+last = len(rows["S5"][0]) - 1
+rows["S5"] = [rows["S5"][0]] + [[cat_counts(v) if (j == last and r[h5] == "genomes_per_management_category") else (cat_pair(v) if j == h5 else v) for j, v in enumerate(r)] for r in rows["S5"][1:]]
 
 
 def num(x):
